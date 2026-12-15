@@ -1,0 +1,72 @@
+{
+  "model_name": "random_forest",
+  "family": "classical_ml",
+  "categories": [
+    "phishing",
+    "ransomware",
+    "malware",
+    "vulnerability_exploitation"
+  ],
+  "features": "TF-IDF word(1-2) + char_wb(3-5)",
+  "preprocessing": "clean_for_classification",
+  "training": {
+    "cv": "StratifiedGroupKFold(n_splits=5) on training groups",
+    "grid": {
+      "clf__min_samples_leaf": [
+        "1",
+        "3"
+      ],
+      "clf__max_features": [
+        "sqrt",
+        "0.05"
+      ]
+    },
+    "best_params": {
+      "clf__max_features": "0.05",
+      "clf__min_samples_leaf": "3"
+    },
+    "best_cv_macro_f1": 0.9201648843492289,
+    "cv_results": [
+      {
+        "params": {
+          "clf__max_features": "sqrt",
+          "clf__min_samples_leaf": "1"
+        },
+        "mean_macro_f1": 0.911299759354877,
+        "std": 0.013412961906042492
+      },
+      {
+        "params": {
+          "clf__max_features": "sqrt",
+          "clf__min_samples_leaf": "3"
+        },
+        "mean_macro_f1": 0.9170323140666637,
+        "std": 0.01321526307672941
+      },
+      {
+        "params": {
+          "clf__max_features": "0.05",
+          "clf__min_samples_leaf": "1"
+        },
+        "mean_macro_f1": 0.912595302828666,
+        "std": 0.019704723971416534
+      },
+      {
+        "params": {
+          "clf__max_features": "0.05",
+          "clf__min_samples_leaf": "3"
+        },
+        "mean_macro_f1": 0.9201648843492289,
+        "std": 0.0191342156733447
+      }
+    ],
+    "tuning_time_s": 16.298243999990518,
+    "final_fit_time_s": 12.942806299994118,
+    "calibration": "temperature scaling (T=0.656) fitted on out-of-fold logits of the same group folds",
+    "temperature": 0.6560570376001833
+  },
+  "sklearn_version": "1.9.1",
+  "python": "3.11.2",
+  "artefact": "random_forest.joblib",
+  "sha256": "825de940f3da264482fb09f479e5979ce8699bc6c126976a9af5a5503e6f6565"
+}

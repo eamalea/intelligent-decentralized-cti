@@ -1,0 +1,146 @@
+{
+  "model_name": "textcnn_securebert_s42",
+  "family": "deep_learning",
+  "config": {
+    "arch": "textcnn",
+    "embedding_init": "securebert",
+    "embedding_dim": 768,
+    "hidden_dim": 128,
+    "num_filters": 128,
+    "kernel_sizes": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "dropout": 0.5,
+    "max_len": 256,
+    "batch_size": 32,
+    "lr": 0.001,
+    "embedding_lr": 0.0001,
+    "weight_decay": 0.0001,
+    "max_epochs": 30,
+    "patience": 5,
+    "seed": 42,
+    "tokenizer_dir": "pretrained/SecureBERT",
+    "vocab_size": 50265,
+    "pad_id": 1
+  },
+  "categories": [
+    "phishing",
+    "ransomware",
+    "malware",
+    "vulnerability_exploitation"
+  ],
+  "history": {
+    "epochs": [
+      {
+        "epoch": 1,
+        "train_loss": 0.8971914263406188,
+        "train_accuracy": 0.6809403862300588,
+        "val_loss": 0.39403557777404785,
+        "val_accuracy": 0.9289340101522843,
+        "val_macro_f1": 0.9049918675851512,
+        "elapsed_s": 77.323822499995
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.26161967245447443,
+        "train_accuracy": 0.9311502938706969,
+        "val_loss": 0.2800183892250061,
+        "val_accuracy": 0.9543147208121827,
+        "val_macro_f1": 0.9334408402507011,
+        "elapsed_s": 165.68425180000486
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.13208039551910786,
+        "train_accuracy": 0.9538203190596137,
+        "val_loss": 0.14029040932655334,
+        "val_accuracy": 0.9390862944162437,
+        "val_macro_f1": 0.9258055582105202,
+        "elapsed_s": 299.05003939999733
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0630408079307886,
+        "train_accuracy": 0.9773299748110831,
+        "val_loss": 0.1709040254354477,
+        "val_accuracy": 0.949238578680203,
+        "val_macro_f1": 0.9309941148176443,
+        "elapsed_s": 379.01508929999545
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.031622334442075614,
+        "train_accuracy": 0.9932829554995802,
+        "val_loss": 0.1478119045495987,
+        "val_accuracy": 0.9441624365482234,
+        "val_macro_f1": 0.926029336384985,
+        "elapsed_s": 454.06804319999355
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.019153391968968734,
+        "train_accuracy": 0.9958018471872376,
+        "val_loss": 0.13362611830234528,
+        "val_accuracy": 0.9593908629441624,
+        "val_macro_f1": 0.9469838440426676,
+        "elapsed_s": 528.963537100004
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.013314808569113488,
+        "train_accuracy": 0.9991603694374476,
+        "val_loss": 0.14199452102184296,
+        "val_accuracy": 0.949238578680203,
+        "val_macro_f1": 0.9309941148176443,
+        "elapsed_s": 606.2648693999945
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.007868974458654572,
+        "train_accuracy": 1.0,
+        "val_loss": 0.16851146519184113,
+        "val_accuracy": 0.9441624365482234,
+        "val_macro_f1": 0.926029336384985,
+        "elapsed_s": 669.2352877999947
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.0074599629442428815,
+        "train_accuracy": 0.9991603694374476,
+        "val_loss": 0.2061637043952942,
+        "val_accuracy": 0.949238578680203,
+        "val_macro_f1": 0.9330713268213268,
+        "elapsed_s": 721.5552423000045
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.004690035663076538,
+        "train_accuracy": 1.0,
+        "val_loss": 0.16313165426254272,
+        "val_accuracy": 0.9441624365482234,
+        "val_macro_f1": 0.926029336384985,
+        "elapsed_s": 804.0583729999926
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.004187943144661541,
+        "train_accuracy": 1.0,
+        "val_loss": 0.1828664243221283,
+        "val_accuracy": 0.949238578680203,
+        "val_macro_f1": 0.9309941148176443,
+        "elapsed_s": 923.1369875999953
+      }
+    ],
+    "best_epoch": 6,
+    "best_val_macro_f1": 0.9469838440426676,
+    "train_time_s": 923.1893943000032,
+    "temperature": 0.8392679286279596
+  },
+  "artefact": "textcnn_securebert_s42.pt",
+  "sha256": "140b6f53d0986ccddeb57254df4a24d6c6180f41d30a53c5617a9a4c9e6c5f4d",
+  "n_parameters": 39982340,
+  "torch_version": "2.15.0+cpu"
+}

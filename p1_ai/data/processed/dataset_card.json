@@ -1,0 +1,134 @@
+{
+  "name": "P1 CTI corpus",
+  "categories": [
+    "phishing",
+    "ransomware",
+    "malware",
+    "vulnerability_exploitation"
+  ],
+  "attack_version": "20.1",
+  "attack_sources": [
+    {
+      "file": "enterprise-attack-20.1.json",
+      "sha256": "539a843a7b53ed9749740b2123dddae3726b1a4831841c32aca740b011b910b5"
+    },
+    {
+      "file": "mobile-attack-20.1.json",
+      "sha256": "632e2ec40848394f9873a7a3485fc32f92b861a4e7271f7e88e0cb02f11bb6af"
+    },
+    {
+      "file": "ics-attack-20.1.json",
+      "sha256": "3f6448369f9135ade84ff6437479441530d0b262f910dca991879a7146b524ff"
+    }
+  ],
+  "entity_label_status": {
+    "not_software": 340,
+    "silver_attack_type": 776,
+    "ambiguous": 17,
+    "excluded": 23,
+    "silver_rule_description": 53,
+    "reviewed_override": 6
+  },
+  "entity_label_categories": {
+    "None": 380,
+    "malware": 782,
+    "ransomware": 53
+  },
+  "n_exact_duplicate_docs_removed": 5,
+  "n_near_duplicate_pairs_ge_0.8": 4,
+  "n_procedures_dropped_cited_external_test": 330,
+  "n_groups": 554,
+  "n_exclusive_software_links": 438,
+  "n_cross_entity_near_duplicate_pairs": 4,
+  "splits": {
+    "train": {
+      "n_docs": 1191,
+      "n_groups": 415,
+      "categories": {
+        "phishing": 203,
+        "vulnerability_exploitation": 174,
+        "malware": 692,
+        "ransomware": 122
+      },
+      "annotation_status": {
+        "mitre_technique_mapping": 279,
+        "silver_attack_type": 540,
+        "silver_rule_description": 87,
+        "reviewed_override": 2,
+        "definition_training_only": 283
+      }
+    },
+    "val": {
+      "n_docs": 197,
+      "n_groups": 83,
+      "categories": {
+        "vulnerability_exploitation": 28,
+        "phishing": 33,
+        "malware": 117,
+        "ransomware": 19
+      },
+      "annotation_status": {
+        "mitre_technique_mapping": 61,
+        "silver_attack_type": 114,
+        "silver_rule_description": 19,
+        "reviewed_override": 3
+      }
+    },
+    "test": {
+      "n_docs": 197,
+      "n_groups": 82,
+      "categories": {
+        "vulnerability_exploitation": 28,
+        "phishing": 33,
+        "malware": 117,
+        "ransomware": 19
+      },
+      "annotation_status": {
+        "mitre_technique_mapping": 61,
+        "silver_attack_type": 116,
+        "silver_rule_description": 19,
+        "reviewed_override": 1
+      }
+    }
+  },
+  "leakage_checks": {
+    "val": {
+      "n_docs": 197,
+      "group_overlap_with_train": 0,
+      "entity_overlap_with_train": 0,
+      "max_cosine_to_train_p50": 0.2731378961537538,
+      "max_cosine_to_train_p95": 0.582954895524545,
+      "n_docs_cosine_ge_0.8": 0
+    },
+    "test": {
+      "n_docs": 197,
+      "group_overlap_with_train": 0,
+      "entity_overlap_with_train": 0,
+      "max_cosine_to_train_p50": 0.2561381677677644,
+      "max_cosine_to_train_p95": 0.5592559551569758,
+      "n_docs_cosine_ge_0.8": 0
+    }
+  },
+  "external_test_cisa": {
+    "n_advisories": 142,
+    "n_with_category": 94,
+    "categories": {
+      "vulnerability_exploitation": 37,
+      "ransomware": 37,
+      "None": 48,
+      "phishing": 6,
+      "malware": 14
+    },
+    "n_with_gold_techniques": 102,
+    "n_with_stix_iocs": 77
+  },
+  "synthetic_ioc_cases": 25,
+  "file_sha256": {
+    "corpus_attack.jsonl": "ece93f566af24524509dc138bc2dede15e927f6792c2f6bc9f92dfdafa2f730c",
+    "train.jsonl": "efc98922658a7da619918c2ca27e56e50cbd63621674b3deb67335f965454090",
+    "val.jsonl": "6bdb7cbd2d501317dc2e8bc44b6ca2236f4380179e5e8703b204ff1f596c2ff5",
+    "test.jsonl": "d9a74f3561b049a1018bd3e8e2d3b3f1c2571dfa9c0f25225a4ae50091b5a3c4",
+    "external_test_cisa.jsonl": "9d32d57e5988b5fe8bcec946860b29092f8ad183cafb4aebed13ec12d286bdca",
+    "ioc_synthetic.jsonl": "f803a3e6923397aa151658b00a3aaadcc62a02b519ce7e9c16adc452bd66ad5c"
+  }
+}

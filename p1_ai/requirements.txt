@@ -1,0 +1,22 @@
+# P1 (IA, NLP & MITRE ATT&CK) — versions used to produce reports/BENCHMARK.md (Python 3.11)
+# CPU PyTorch:  pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.1.1
+scikit-learn==1.9.1
+joblib==1.6.0
+lightgbm==4.7.0
+torch==2.15.0
+transformers==5.23.0
+tokenizers==0.23.3
+safetensors==0.8.0
+accelerate==1.16.0
+tldextract==5.4.0
+pydantic==2.14.4
+jsonschema==4.26.0
+shap==0.51.0
+lime==0.2.0.1
+psutil==7.2.2
+matplotlib==3.11.2
+PyYAML==6.0.3
+pytest==9.2.0

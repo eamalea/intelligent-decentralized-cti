@@ -1,0 +1,155 @@
+{
+  "model_name": "bilstm_attention_securebert_s21",
+  "family": "deep_learning",
+  "config": {
+    "arch": "bilstm_attention",
+    "embedding_init": "securebert",
+    "embedding_dim": 768,
+    "hidden_dim": 128,
+    "num_filters": 128,
+    "kernel_sizes": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "dropout": 0.5,
+    "max_len": 256,
+    "batch_size": 32,
+    "lr": 0.001,
+    "embedding_lr": 0.0001,
+    "weight_decay": 0.0001,
+    "max_epochs": 30,
+    "patience": 5,
+    "seed": 21,
+    "tokenizer_dir": "pretrained/SecureBERT",
+    "vocab_size": 50265,
+    "pad_id": 1
+  },
+  "categories": [
+    "phishing",
+    "ransomware",
+    "malware",
+    "vulnerability_exploitation"
+  ],
+  "history": {
+    "epochs": [
+      {
+        "epoch": 1,
+        "train_loss": 1.1948300855786333,
+        "train_accuracy": 0.5927791771620488,
+        "val_loss": 0.6032215356826782,
+        "val_accuracy": 0.4263959390862944,
+        "val_macro_f1": 0.5652799856951541,
+        "elapsed_s": 15.760684399996535
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.5446460968701405,
+        "train_accuracy": 0.6481947942905122,
+        "val_loss": 0.4470704197883606,
+        "val_accuracy": 0.7817258883248731,
+        "val_macro_f1": 0.7899362300735363,
+        "elapsed_s": 31.58450409999932
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.4248435505041047,
+        "train_accuracy": 0.7590260285474392,
+        "val_loss": 0.34523990750312805,
+        "val_accuracy": 0.9086294416243654,
+        "val_macro_f1": 0.8712962606913903,
+        "elapsed_s": 47.278198100000736
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.33306970830465643,
+        "train_accuracy": 0.852225020990764,
+        "val_loss": 0.35846129059791565,
+        "val_accuracy": 0.868020304568528,
+        "val_macro_f1": 0.8492739398503827,
+        "elapsed_s": 63.870951799995964
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.19400369953348495,
+        "train_accuracy": 0.9235936188077246,
+        "val_loss": 0.21659494936466217,
+        "val_accuracy": 0.9238578680203046,
+        "val_macro_f1": 0.9023032588564328,
+        "elapsed_s": 79.96715250000125
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.12897710132902906,
+        "train_accuracy": 0.9496221662468514,
+        "val_loss": 0.24988004565238953,
+        "val_accuracy": 0.934010152284264,
+        "val_macro_f1": 0.9165607237711861,
+        "elapsed_s": 95.68664699999499
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.10360714749415115,
+        "train_accuracy": 0.9638958858102435,
+        "val_loss": 0.1651470810174942,
+        "val_accuracy": 0.9543147208121827,
+        "val_macro_f1": 0.9436564533312038,
+        "elapsed_s": 111.07427569999709
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.06289484341864221,
+        "train_accuracy": 0.9756507136859782,
+        "val_loss": 0.17508059740066528,
+        "val_accuracy": 0.9543147208121827,
+        "val_macro_f1": 0.9436988309429095,
+        "elapsed_s": 127.15756139998848
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.050476118571912414,
+        "train_accuracy": 0.982367758186398,
+        "val_loss": 0.2732236087322235,
+        "val_accuracy": 0.9390862944162437,
+        "val_macro_f1": 0.9226851087691372,
+        "elapsed_s": 143.35829799999192
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.04843066699234386,
+        "train_accuracy": 0.9865659109991604,
+        "val_loss": 0.2862399220466614,
+        "val_accuracy": 0.9441624365482234,
+        "val_macro_f1": 0.9274740766256838,
+        "elapsed_s": 159.4338737999933
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.02249460681759941,
+        "train_accuracy": 0.9932829554995802,
+        "val_loss": 0.49580878019332886,
+        "val_accuracy": 0.934010152284264,
+        "val_macro_f1": 0.8988585513420758,
+        "elapsed_s": 187.06608009999036
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.03633808759983401,
+        "train_accuracy": 0.9882451721242653,
+        "val_loss": 0.3494398593902588,
+        "val_accuracy": 0.9238578680203046,
+        "val_macro_f1": 0.9056670407712688,
+        "elapsed_s": 235.18015059999016
+      }
+    ],
+    "best_epoch": 7,
+    "best_val_macro_f1": 0.9436564533312038,
+    "train_time_s": 235.19913459999952,
+    "temperature": 0.8273224917303247
+  },
+  "artefact": "bilstm_attention_securebert_s21.pt",
+  "sha256": "351176c2af137314ddcb6016be7e8d0454ee8455e4f135bfb2ba89356f5627e2",
+  "n_parameters": 39524357,
+  "torch_version": "2.15.0+cpu"
+}

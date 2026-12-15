@@ -1,0 +1,137 @@
+{
+  "model_name": "textcnn_securebert_s21",
+  "family": "deep_learning",
+  "config": {
+    "arch": "textcnn",
+    "embedding_init": "securebert",
+    "embedding_dim": 768,
+    "hidden_dim": 128,
+    "num_filters": 128,
+    "kernel_sizes": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "dropout": 0.5,
+    "max_len": 256,
+    "batch_size": 32,
+    "lr": 0.001,
+    "embedding_lr": 0.0001,
+    "weight_decay": 0.0001,
+    "max_epochs": 30,
+    "patience": 5,
+    "seed": 21,
+    "tokenizer_dir": "pretrained/SecureBERT",
+    "vocab_size": 50265,
+    "pad_id": 1
+  },
+  "categories": [
+    "phishing",
+    "ransomware",
+    "malware",
+    "vulnerability_exploitation"
+  ],
+  "history": {
+    "epochs": [
+      {
+        "epoch": 1,
+        "train_loss": 0.8970531596044449,
+        "train_accuracy": 0.6893366918555835,
+        "val_loss": 0.4127711355686188,
+        "val_accuracy": 0.934010152284264,
+        "val_macro_f1": 0.9076448013415892,
+        "elapsed_s": 69.9179756000085
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.2683832650045504,
+        "train_accuracy": 0.9345088161209067,
+        "val_loss": 0.18329575657844543,
+        "val_accuracy": 0.9441624365482234,
+        "val_macro_f1": 0.9286794812284187,
+        "elapsed_s": 140.09943080000812
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.11579974422131224,
+        "train_accuracy": 0.9697732997481109,
+        "val_loss": 0.18935662508010864,
+        "val_accuracy": 0.9543147208121827,
+        "val_macro_f1": 0.9334408402507011,
+        "elapsed_s": 212.45332889999554
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.0554822925998228,
+        "train_accuracy": 0.9815281276238456,
+        "val_loss": 0.17159682512283325,
+        "val_accuracy": 0.9543147208121827,
+        "val_macro_f1": 0.9334408402507011,
+        "elapsed_s": 282.9944872000051
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.027059237679543238,
+        "train_accuracy": 0.9958018471872376,
+        "val_loss": 0.11213325709104538,
+        "val_accuracy": 0.9644670050761421,
+        "val_macro_f1": 0.9555107466499871,
+        "elapsed_s": 353.7246523000067
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.01905700520907101,
+        "train_accuracy": 0.9949622166246851,
+        "val_loss": 0.1183408573269844,
+        "val_accuracy": 0.9644670050761421,
+        "val_macro_f1": 0.951144847440688,
+        "elapsed_s": 425.7607539000019
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.019614357104029204,
+        "train_accuracy": 0.9924433249370277,
+        "val_loss": 0.14232604205608368,
+        "val_accuracy": 0.9593908629441624,
+        "val_macro_f1": 0.9454198851257675,
+        "elapsed_s": 510.5733024000074
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.009324387567059944,
+        "train_accuracy": 1.0,
+        "val_loss": 0.12663839757442474,
+        "val_accuracy": 0.9543147208121827,
+        "val_macro_f1": 0.9380364715092748,
+        "elapsed_s": 2483.9037295000016
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.006893253101287746,
+        "train_accuracy": 0.9991603694374476,
+        "val_loss": 0.15292055904865265,
+        "val_accuracy": 0.9593908629441624,
+        "val_macro_f1": 0.9454198851257675,
+        "elapsed_s": 2522.975774899998
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.007450299806784178,
+        "train_accuracy": 0.9991603694374476,
+        "val_loss": 0.10712607949972153,
+        "val_accuracy": 0.9543147208121827,
+        "val_macro_f1": 0.9367184503260454,
+        "elapsed_s": 2598.8734197000013
+      }
+    ],
+    "best_epoch": 5,
+    "best_val_macro_f1": 0.9555107466499871,
+    "train_time_s": 2598.903055700008,
+    "temperature": 0.6094036257048141
+  },
+  "artefact": "textcnn_securebert_s21.pt",
+  "sha256": "79138099775d2d026e36f8811c13454484a1b6fd29372cde389dc20edd1e6f07",
+  "n_parameters": 39982340,
+  "torch_version": "2.15.0+cpu"
+}

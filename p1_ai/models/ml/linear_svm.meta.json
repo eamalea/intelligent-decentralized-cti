@@ -1,0 +1,57 @@
+{
+  "model_name": "linear_svm",
+  "family": "classical_ml",
+  "categories": [
+    "phishing",
+    "ransomware",
+    "malware",
+    "vulnerability_exploitation"
+  ],
+  "features": "TF-IDF word(1-2) + char_wb(3-5)",
+  "preprocessing": "clean_for_classification",
+  "training": {
+    "cv": "StratifiedGroupKFold(n_splits=5) on training groups",
+    "grid": {
+      "clf__C": [
+        "0.05",
+        "0.2",
+        "1.0"
+      ]
+    },
+    "best_params": {
+      "clf__C": "1.0"
+    },
+    "best_cv_macro_f1": 0.9488482915868055,
+    "cv_results": [
+      {
+        "params": {
+          "clf__C": "0.05"
+        },
+        "mean_macro_f1": 0.9337093377118029,
+        "std": 0.008933588698329418
+      },
+      {
+        "params": {
+          "clf__C": "0.2"
+        },
+        "mean_macro_f1": 0.9480693503394069,
+        "std": 0.014425430777670563
+      },
+      {
+        "params": {
+          "clf__C": "1.0"
+        },
+        "mean_macro_f1": 0.9488482915868055,
+        "std": 0.016199380462502026
+      }
+    ],
+    "tuning_time_s": 1.7220562000002246,
+    "final_fit_time_s": 3.425608400008059,
+    "calibration": "temperature scaling (T=0.247) fitted on out-of-fold logits of the same group folds",
+    "temperature": 0.24712869278534047
+  },
+  "sklearn_version": "1.9.1",
+  "python": "3.11.2",
+  "artefact": "linear_svm.joblib",
+  "sha256": "f4c5bd9f98276da74b5ad3801a918e6cd889c7d3ce943a101c28ad9550676440"
+}

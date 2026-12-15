@@ -1,0 +1,11 @@
+{
+  "n_sentences": 13649,
+  "n_classes": 541,
+  "min_examples": 3,
+  "train_time_s": 9.769210200000089,
+  "model": "TF-IDF word(1-2)+char(3-5) + SGD log-loss OvR",
+  "excluded_heldout_entity_procedures": 5202,
+  "excluded_cisa_citing_procedures": 272,
+  "attack_version": "20.1",
+  "sha256": "f271575ab31316339442b1134faf213e3076ff362bea2159291f9cbca9b285b4"
+}

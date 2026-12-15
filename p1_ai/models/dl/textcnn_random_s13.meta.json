@@ -1,0 +1,137 @@
+{
+  "model_name": "textcnn_random_s13",
+  "family": "deep_learning",
+  "config": {
+    "arch": "textcnn",
+    "embedding_init": "random",
+    "embedding_dim": 200,
+    "hidden_dim": 128,
+    "num_filters": 128,
+    "kernel_sizes": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "dropout": 0.5,
+    "max_len": 256,
+    "batch_size": 32,
+    "lr": 0.001,
+    "embedding_lr": 0.0001,
+    "weight_decay": 0.0001,
+    "max_epochs": 30,
+    "patience": 5,
+    "seed": 13,
+    "tokenizer_dir": "pretrained/SecureBERT",
+    "vocab_size": 50265,
+    "pad_id": 1
+  },
+  "categories": [
+    "phishing",
+    "ransomware",
+    "malware",
+    "vulnerability_exploitation"
+  ],
+  "history": {
+    "epochs": [
+      {
+        "epoch": 1,
+        "train_loss": 1.2374785340302736,
+        "train_accuracy": 0.4802686817800168,
+        "val_loss": 0.4916130602359772,
+        "val_accuracy": 0.7817258883248731,
+        "val_macro_f1": 0.7733764461169166,
+        "elapsed_s": 5.687348599996767
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.5748762663525758,
+        "train_accuracy": 0.7170445004198153,
+        "val_loss": 0.3864594101905823,
+        "val_accuracy": 0.9086294416243654,
+        "val_macro_f1": 0.8676124144672531,
+        "elapsed_s": 10.398609299998498
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.3895369596485327,
+        "train_accuracy": 0.8245172124265323,
+        "val_loss": 0.3121309280395508,
+        "val_accuracy": 0.8984771573604061,
+        "val_macro_f1": 0.8683671514957257,
+        "elapsed_s": 16.03724130000046
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.2285833840581372,
+        "train_accuracy": 0.9093198992443325,
+        "val_loss": 0.2736526131629944,
+        "val_accuracy": 0.9238578680203046,
+        "val_macro_f1": 0.8974342621664051,
+        "elapsed_s": 21.826310099990224
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.19105774409424647,
+        "train_accuracy": 0.9252728799328296,
+        "val_loss": 0.1962963491678238,
+        "val_accuracy": 0.9543147208121827,
+        "val_macro_f1": 0.9447223612117228,
+        "elapsed_s": 38.29217639999115
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.11963999317998049,
+        "train_accuracy": 0.9487825356842989,
+        "val_loss": 0.19127091765403748,
+        "val_accuracy": 0.9289340101522843,
+        "val_macro_f1": 0.9066794630353953,
+        "elapsed_s": 58.62814939999953
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.11948570617146971,
+        "train_accuracy": 0.9622166246851386,
+        "val_loss": 0.25232526659965515,
+        "val_accuracy": 0.9289340101522843,
+        "val_macro_f1": 0.9062961758249821,
+        "elapsed_s": 79.05669829998806
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.08425369816202762,
+        "train_accuracy": 0.9773299748110831,
+        "val_loss": 0.32359451055526733,
+        "val_accuracy": 0.9187817258883249,
+        "val_macro_f1": 0.8920680958385876,
+        "elapsed_s": 99.94389239999873
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.07542700620757542,
+        "train_accuracy": 0.9773299748110831,
+        "val_loss": 0.2133786380290985,
+        "val_accuracy": 0.9289340101522843,
+        "val_macro_f1": 0.9117173339269247,
+        "elapsed_s": 121.15260339999804
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.056304191299389635,
+        "train_accuracy": 0.982367758186398,
+        "val_loss": 0.24381135404109955,
+        "val_accuracy": 0.9441624365482234,
+        "val_macro_f1": 0.9266851620408106,
+        "elapsed_s": 142.05618259999028
+      }
+    ],
+    "best_epoch": 5,
+    "best_val_macro_f1": 0.9447223612117228,
+    "train_time_s": 142.06507739999506,
+    "temperature": 0.6324714098407381
+  },
+  "artefact": "textcnn_random_s13.pt",
+  "sha256": "c85c68297553332ec32f6addaae0d872be2dabf117238fb1fcbe21ad9603df55",
+  "n_parameters": 10413964,
+  "torch_version": "2.15.0+cpu"
+}

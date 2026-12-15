@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cti-ai-p1"
+version = "1.0.0"
+description = "P1 of the Intelligent Decentralized CTI project: IOC extraction, threat classification, MITRE ATT&CK mapping"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26", "scipy>=1.11", "scikit-learn>=1.5", "joblib>=1.3", "tldextract>=5.0",
+  "pydantic>=2.5", "jsonschema>=4.20", "psutil>=5.9",
+]
+
+[project.optional-dependencies]
+dl = ["torch>=2.2", "transformers>=4.40", "tokenizers>=0.15", "safetensors>=0.4"]
+boost = ["lightgbm>=4.0"]
+explain = ["shap>=0.44", "lime>=0.2"]
+dev = ["pytest>=8", "matplotlib>=3.8", "pandas>=2.0"]
+
+[tool.setuptools.packages.find]
+include = ["cti_ai*"]
+
+[tool.setuptools.package-data]
+cti_ai = ["schemas/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning", "ignore::UserWarning"]

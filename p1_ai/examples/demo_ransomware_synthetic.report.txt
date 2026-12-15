@@ -1,0 +1,9 @@
+[SYNTHETIC DEMO REPORT - written for P1 integration tests, not real threat intelligence]
+The threat actor gained initial access through spearphishing emails with a malicious attachment; victims who
+enabled macros executed a PowerShell loader. The loader beaconed to hxxps://update-check[.]net/api/v2/ping and to
+45.137.21[.]9 over HTTPS for command and control. The operators used Mimikatz to dump credentials from LSASS memory
+and moved laterally with PsExec and RDP. Before encryption, they deleted volume shadow copies with vssadmin and
+exfiltrated data to MEGA using rclone. Files were then encrypted and a ransom note demanding payment was dropped.
+Payload SHA256: 9f2c3a1b7d4e5f60718293a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4
+Dropper MD5: 5d41402abc4b2a76b9719d911017c592
+Internal host 10.0.0.5 was also used for staging.

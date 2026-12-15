@@ -1,0 +1,65 @@
+{
+  "model_name": "logreg",
+  "family": "classical_ml",
+  "categories": [
+    "phishing",
+    "ransomware",
+    "malware",
+    "vulnerability_exploitation"
+  ],
+  "features": "TF-IDF word(1-2) + char_wb(3-5)",
+  "preprocessing": "clean_for_classification",
+  "training": {
+    "cv": "StratifiedGroupKFold(n_splits=5) on training groups",
+    "grid": {
+      "clf__C": [
+        "1.0",
+        "4.0",
+        "16.0",
+        "64.0"
+      ]
+    },
+    "best_params": {
+      "clf__C": "4.0"
+    },
+    "best_cv_macro_f1": 0.9559600138819837,
+    "cv_results": [
+      {
+        "params": {
+          "clf__C": "1.0"
+        },
+        "mean_macro_f1": 0.9533482908362947,
+        "std": 0.011926128998155393
+      },
+      {
+        "params": {
+          "clf__C": "4.0"
+        },
+        "mean_macro_f1": 0.9559600138819837,
+        "std": 0.010322791742171846
+      },
+      {
+        "params": {
+          "clf__C": "16.0"
+        },
+        "mean_macro_f1": 0.9536631318577016,
+        "std": 0.013087342205812917
+      },
+      {
+        "params": {
+          "clf__C": "64.0"
+        },
+        "mean_macro_f1": 0.95023083509092,
+        "std": 0.012628880952991403
+      }
+    ],
+    "tuning_time_s": 5.304456800004118,
+    "final_fit_time_s": 4.882178300002124,
+    "calibration": "temperature scaling (T=0.467) fitted on out-of-fold logits of the same group folds",
+    "temperature": 0.46722852277930516
+  },
+  "sklearn_version": "1.9.1",
+  "python": "3.11.2",
+  "artefact": "logreg.joblib",
+  "sha256": "6b401bf567db1da10f85823fa087a87f6ea1d8b659da4ec94ed90cfb7405eb4a"
+}

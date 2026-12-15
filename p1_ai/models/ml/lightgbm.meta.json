@@ -1,0 +1,72 @@
+{
+  "model_name": "lightgbm",
+  "family": "classical_ml",
+  "categories": [
+    "phishing",
+    "ransomware",
+    "malware",
+    "vulnerability_exploitation"
+  ],
+  "features": "TF-IDF word(1-2) + char_wb(3-5)",
+  "preprocessing": "clean_for_classification",
+  "training": {
+    "cv": "StratifiedGroupKFold(n_splits=5) on training groups",
+    "grid": {
+      "clf__gbm__num_leaves": [
+        "15",
+        "31"
+      ],
+      "clf__gbm__min_child_samples": [
+        "10",
+        "30"
+      ]
+    },
+    "best_params": {
+      "clf__gbm__min_child_samples": "10",
+      "clf__gbm__num_leaves": "31"
+    },
+    "best_cv_macro_f1": 0.9395345358065906,
+    "cv_results": [
+      {
+        "params": {
+          "clf__gbm__min_child_samples": "10",
+          "clf__gbm__num_leaves": "15"
+        },
+        "mean_macro_f1": 0.9338873080129847,
+        "std": 0.009992486042601884
+      },
+      {
+        "params": {
+          "clf__gbm__min_child_samples": "10",
+          "clf__gbm__num_leaves": "31"
+        },
+        "mean_macro_f1": 0.9395345358065906,
+        "std": 0.007546048163233353
+      },
+      {
+        "params": {
+          "clf__gbm__min_child_samples": "30",
+          "clf__gbm__num_leaves": "15"
+        },
+        "mean_macro_f1": 0.9369283751419688,
+        "std": 0.00852893656331615
+      },
+      {
+        "params": {
+          "clf__gbm__min_child_samples": "30",
+          "clf__gbm__num_leaves": "31"
+        },
+        "mean_macro_f1": 0.9363574801375055,
+        "std": 0.005692790460576069
+      }
+    ],
+    "tuning_time_s": 82.2845709000103,
+    "final_fit_time_s": 74.46476220000477,
+    "calibration": "temperature scaling (T=2.181) fitted on out-of-fold logits of the same group folds",
+    "temperature": 2.1809914552485163
+  },
+  "sklearn_version": "1.9.1",
+  "python": "3.11.2",
+  "artefact": "lightgbm.joblib",
+  "sha256": "ef66b1a6b1f9f4e0459f54382266829d754d9a841102199dd14d08283d6b0101"
+}
