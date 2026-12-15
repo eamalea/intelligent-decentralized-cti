@@ -1,0 +1,39 @@
+{
+  "name": "logreg",
+  "method": "soft_voting",
+  "members": [
+    {
+      "family": "ml",
+      "name": "logreg"
+    }
+  ],
+  "weights": null,
+  "thresholds": {
+    "min_confidence": 0.95,
+    "min_margin": 0.0,
+    "long_min_confidence": 0.6,
+    "long_min_margin": 0.0,
+    "long_doc_chars": 2500
+  },
+  "threshold_selection": {
+    "short_reports_from_val": {
+      "min_confidence": 0.95,
+      "min_margin": 0.0,
+      "coverage": 0.8426395939086294,
+      "selective_accuracy": 1.0,
+      "selective_macro_f1": 1.0,
+      "rule": "max selective accuracy s.t. coverage >= 0.7",
+      "base_accuracy_no_abstention": 0.9593908629441624
+    },
+    "long_reports_from_cisa_dev": {
+      "min_confidence": 0.6,
+      "min_margin": 0.0,
+      "coverage": 0.7592592592592593,
+      "selective_accuracy": 1.0,
+      "selective_macro_f1": 1.0,
+      "rule": "max selective accuracy s.t. coverage >= 0.7",
+      "base_accuracy_no_abstention": 0.9259259259259259
+    }
+  },
+  "selection_rationale": "highest validation macro-F1 (0.9504; fitted fusions scored by 5-fold CV within validation); simplest/fastest among candidates within 0.01 of the best (0.9504); restricted to models small enough to be versioned in Git (best overall: securebert_s13, 0.9847)"
+}

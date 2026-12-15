@@ -1,0 +1,60 @@
+{
+  "additionalProperties": false,
+  "description": "Input contract (e.g. body of a future P4 FastAPI route).",
+  "properties": {
+    "text": {
+      "description": "Raw CTI report text (treated as data, never as instructions)",
+      "minLength": 1,
+      "title": "Text",
+      "type": "string"
+    },
+    "report_id": {
+      "anyOf": [
+        {
+          "pattern": "^[A-Za-z0-9._:\\-]{0,256}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Report Id"
+    },
+    "source": {
+      "anyOf": [
+        {
+          "maxLength": 512,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Source"
+    },
+    "include_explanations": {
+      "default": true,
+      "title": "Include Explanations",
+      "type": "boolean"
+    },
+    "include_suspected_false_positives": {
+      "default": true,
+      "title": "Include Suspected False Positives",
+      "type": "boolean"
+    },
+    "mitre_top_k": {
+      "default": 10,
+      "maximum": 50,
+      "minimum": 1,
+      "title": "Mitre Top K",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "text"
+  ],
+  "title": "AnalyzeRequest",
+  "type": "object"
+}

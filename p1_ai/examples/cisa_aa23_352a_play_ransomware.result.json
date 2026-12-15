@@ -1,0 +1,1899 @@
+{
+  "schema_version": "1.0",
+  "report_id": "cisa-aa23-352a",
+  "predicted_category": "ransomware",
+  "category_probabilities": {
+    "phishing": 0.0046111961499514425,
+    "ransomware": 0.6122827207576198,
+    "malware": 0.3686226882253697,
+    "vulnerability_exploitation": 0.014483394867059022
+  },
+  "classification_confidence": 0.6122827207576198,
+  "classification": {
+    "top_category": "ransomware",
+    "margin": 0.2436600325322501,
+    "normalized_entropy": 0.544169603646647,
+    "uncertain": false,
+    "uncertainty_reasons": [],
+    "members_disagree": false,
+    "member_predictions": {
+      "logreg": {
+        "category": "ransomware",
+        "probabilities": {
+          "phishing": 0.0046111961499514425,
+          "ransomware": 0.6122827207576198,
+          "malware": 0.3686226882253697,
+          "vulnerability_exploitation": 0.014483394867059022
+        }
+      }
+    },
+    "member_std_of_top_class": 0.0,
+    "fusion_method": "soft_voting"
+  },
+  "extracted_iocs": [
+    {
+      "type": "domain",
+      "value": "stopransomware.gov",
+      "raw": "stopransomware.gov",
+      "start": 569,
+      "end": 587,
+      "context": "rs of compromise (IOCs) to help organizations protect against ransomware. Visit stopransomware.gov to see all #StopRansomware advisories and to learn more about other ransomware",
+      "confidence": 0.0,
+      "defanged": false,
+      "flags": [
+        "common_benign_domain",
+        "context_cue",
+        "government_domain",
+        "mixed_case_identifier",
+        "not_defanged_in_defanged_report"
+      ],
+      "suspected_false_positive": true,
+      "false_positive_reasons": [
+        "common_benign_domain",
+        "government_domain",
+        "not_defanged_in_defanged_report"
+      ],
+      "attributes": {
+        "registered_domain": "stopransomware.gov",
+        "public_suffix": "gov",
+        "subdomain": "",
+        "distinct_surface_forms": 2
+      },
+      "occurrences": [
+        {
+          "start": 569,
+          "end": 587,
+          "raw": "stopransomware.gov"
+        },
+        {
+          "start": 32190,
+          "end": 32208,
+          "raw": "Stopransomware.gov"
+        }
+      ],
+      "count": 2,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 569,
+        "char_end": 587
+      },
+      "enrichment": {
+        "sentence": "Visit stopransomware.gov to see all #StopRansomware advisories and to learn more about other ransomware threats and no-cost resources.",
+        "sentence_index": 6,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "ransomware"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "domain",
+      "value": "gmx.de",
+      "raw": "gmx.de",
+      "start": 2761,
+      "end": 2767,
+      "context": "cts victims to contact the Play ransomware group at an email address ending in @gmx[.]de or @web[.]de. Ransom payments are paid in cryptocurrency to wallet addresses pr",
+      "confidence": 0.4,
+      "defanged": true,
+      "flags": [
+        "context_cue",
+        "defanged",
+        "from_email",
+        "not_defanged_in_defanged_report",
+        "webmail_provider"
+      ],
+      "suspected_false_positive": true,
+      "false_positive_reasons": [
+        "from_email",
+        "webmail_provider"
+      ],
+      "attributes": {
+        "registered_domain": "gmx.de",
+        "public_suffix": "de",
+        "subdomain": "",
+        "distinct_surface_forms": 2
+      },
+      "occurrences": [
+        {
+          "start": 2761,
+          "end": 2767,
+          "raw": "gmx.de"
+        },
+        {
+          "start": 7344,
+          "end": 7352,
+          "raw": "gmx[.]de"
+        }
+      ],
+      "count": 2,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 2761,
+        "char_end": 2767
+      },
+      "enrichment": {
+        "sentence": "Each victim receives a unique @gmx.de or @web[.]de email for communications.",
+        "sentence_index": 26,
+        "inferred_roles": [],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "domain",
+      "value": "web.de",
+      "raw": "web[.]de",
+      "start": 2772,
+      "end": 2780,
+      "context": "ors via email.  Update June 4, 2025:  Each victim receives a unique @gmx.de or @web[.]de email for communications. A portion of victims are contacted via telephone and",
+      "confidence": 0.8,
+      "defanged": true,
+      "flags": [
+        "context_cue",
+        "defanged",
+        "from_email"
+      ],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "registered_domain": "web.de",
+        "public_suffix": "de",
+        "subdomain": "",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 2772,
+          "end": 2780,
+          "raw": "web[.]de"
+        },
+        {
+          "start": 7357,
+          "end": 7365,
+          "raw": "web[.]de"
+        }
+      ],
+      "count": 2,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 2772,
+        "char_end": 2780
+      },
+      "enrichment": {
+        "sentence": "Each victim receives a unique @gmx.de or @web[.]de email for communications.",
+        "sentence_index": 26,
+        "inferred_roles": [],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "sha256",
+      "value": "47b7b2dd88959cd7224a5542ae8d5bce928bfc986bf0d0321532a7515c244a1e",
+      "raw": "47B7B2DD88959CD7224A5542AE8D5BCE928BFC986BF0D0321532A7515C244A1E",
+      "start": 11873,
+      "end": 11937,
+      "context": "ated with Play Ransomware Actors  | Hashes (SHA 256 and SHA 1) | Description  | 47B7B2DD88959CD7224A5542AE8D5BCE928BFC986BF0D0321532A7515C244A1E  SVCHost.dll  Backdoor  75B525B220169F07AECFB3B1991702FBD9A1E170CAF0040D1FCB07C",
+      "confidence": 1.0,
+      "defanged": false,
+      "flags": [
+        "context_cue"
+      ],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "algorithm": "sha256",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 11873,
+          "end": 11937,
+          "raw": "47B7B2DD88959CD7224A5542AE8D5BCE928BFC986BF0D0321532A7515C244A1E"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 11873,
+        "char_end": 11937
+      },
+      "enrichment": {
+        "sentence": "| 47B7B2DD88959CD7224A5542AE8D5BCE928BFC986BF0D0321532A7515C244A1E",
+        "sentence_index": 115,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "sha256 file hash"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "sha256",
+      "value": "75b525b220169f07aecfb3b1991702fbd9a1e170caf0040d1fcb07c3e819f54a",
+      "raw": "75B525B220169F07AECFB3B1991702FBD9A1E170CAF0040D1FCB07C3E819F54A",
+      "start": 11962,
+      "end": 12026,
+      "context": "8959CD7224A5542AE8D5BCE928BFC986BF0D0321532A7515C244A1E  SVCHost.dll  Backdoor  75B525B220169F07AECFB3B1991702FBD9A1E170CAF0040D1FCB07C3E819F54A  453257C3494ADDAFB39CB6815862403E827947A1E7737EB8168CD10522465DEB  C59F3C8D61D9",
+      "confidence": 1.0,
+      "defanged": false,
+      "flags": [
+        "context_cue"
+      ],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "algorithm": "sha256",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 11962,
+          "end": 12026,
+          "raw": "75B525B220169F07AECFB3B1991702FBD9A1E170CAF0040D1FCB07C3E819F54A"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 11962,
+        "char_end": 12026
+      },
+      "enrichment": {
+        "sentence": "75B525B220169F07AECFB3B1991702FBD9A1E170CAF0040D1FCB07C3E819F54A",
+        "sentence_index": 118,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "sha256 file hash"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "sha256",
+      "value": "453257c3494addafb39cb6815862403e827947a1e7737eb8168cd10522465deb",
+      "raw": "453257C3494ADDAFB39CB6815862403E827947A1E7737EB8168CD10522465DEB",
+      "start": 12028,
+      "end": 12092,
+      "context": "ll  Backdoor  75B525B220169F07AECFB3B1991702FBD9A1E170CAF0040D1FCB07C3E819F54A  453257C3494ADDAFB39CB6815862403E827947A1E7737EB8168CD10522465DEB  C59F3C8D61D940B56436C14BC148C1FE98862921B8F7BAD97FBC96B31D71193C  GRIXBA  Gt_n",
+      "confidence": 0.95,
+      "defanged": false,
+      "flags": [],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "algorithm": "sha256",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 12028,
+          "end": 12092,
+          "raw": "453257C3494ADDAFB39CB6815862403E827947A1E7737EB8168CD10522465DEB"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 12028,
+        "char_end": 12092
+      },
+      "enrichment": {
+        "sentence": "453257C3494ADDAFB39CB6815862403E827947A1E7737EB8168CD10522465DEB",
+        "sentence_index": 119,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "sha256 file hash"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "sha256",
+      "value": "c59f3c8d61d940b56436c14bc148c1fe98862921b8f7bad97fbc96b31d71193c",
+      "raw": "C59F3C8D61D940B56436C14BC148C1FE98862921B8F7BAD97FBC96B31D71193C",
+      "start": 12094,
+      "end": 12158,
+      "context": "07C3E819F54A  453257C3494ADDAFB39CB6815862403E827947A1E7737EB8168CD10522465DEB  C59F3C8D61D940B56436C14BC148C1FE98862921B8F7BAD97FBC96B31D71193C  GRIXBA  Gt_net.exe  Custom data gathering tool  | 1409E010675BF4A40DB0A845B60D",
+      "confidence": 0.95,
+      "defanged": false,
+      "flags": [],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "algorithm": "sha256",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 12094,
+          "end": 12158,
+          "raw": "C59F3C8D61D940B56436C14BC148C1FE98862921B8F7BAD97FBC96B31D71193C"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 12094,
+        "char_end": 12158
+      },
+      "enrichment": {
+        "sentence": "C59F3C8D61D940B56436C14BC148C1FE98862921B8F7BAD97FBC96B31D71193C",
+        "sentence_index": 120,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "sha256 file hash"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "sha256",
+      "value": "1409e010675bf4a40db0a845b60db3aae5b302834e80adeec884aebc55eccbf7",
+      "raw": "1409E010675BF4A40DB0A845B60DB3AAE5B302834E80ADEEC884AEBC55ECCBF7",
+      "start": 12210,
+      "end": 12274,
+      "context": "2921B8F7BAD97FBC96B31D71193C  GRIXBA  Gt_net.exe  Custom data gathering tool  | 1409E010675BF4A40DB0A845B60DB3AAE5B302834E80ADEEC884AEBC55ECCBF7  PSexesvc.exe  Custom Play “psexesvc”  | 0E408AED1ACF902A9F97ABF71CF0DD35402410",
+      "confidence": 0.95,
+      "defanged": false,
+      "flags": [],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "algorithm": "sha256",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 12210,
+          "end": 12274,
+          "raw": "1409E010675BF4A40DB0A845B60DB3AAE5B302834E80ADEEC884AEBC55ECCBF7"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 12210,
+        "char_end": 12274
+      },
+      "enrichment": {
+        "sentence": "| 1409E010675BF4A40DB0A845B60DB3AAE5B302834E80ADEEC884AEBC55ECCBF7",
+        "sentence_index": 124,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "sha256 file hash"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "sha256",
+      "value": "0e408aed1acf902a9f97abf71cf0dd354024109c5d52a79054c421be35d93549",
+      "raw": "0E408AED1ACF902A9F97ABF71CF0DD354024109C5D52A79054C421BE35D93549",
+      "start": 12316,
+      "end": 12380,
+      "context": "0DB3AAE5B302834E80ADEEC884AEBC55ECCBF7  PSexesvc.exe  Custom Play “psexesvc”  | 0E408AED1ACF902A9F97ABF71CF0DD354024109C5D52A79054C421BE35D93549  HRsword.exe  Disables endpoint protection  | 90040340EE101CAC7831D7035230AC8AD",
+      "confidence": 0.95,
+      "defanged": false,
+      "flags": [],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "algorithm": "sha256",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 12316,
+          "end": 12380,
+          "raw": "0E408AED1ACF902A9F97ABF71CF0DD354024109C5D52A79054C421BE35D93549"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 12316,
+        "char_end": 12380
+      },
+      "enrichment": {
+        "sentence": "| 0E408AED1ACF902A9F97ABF71CF0DD354024109C5D52A79054C421BE35D93549",
+        "sentence_index": 127,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "sha256 file hash"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "sha256",
+      "value": "90040340ee101cac7831d7035230ac8ad4224d432e5636f34f13aa1c4a0c2041",
+      "raw": "90040340EE101CAC7831D7035230AC8AD4224D432E5636F34F13AA1C4A0C2041",
+      "start": 12427,
+      "end": 12491,
+      "context": "54024109C5D52A79054C421BE35D93549  HRsword.exe  Disables endpoint protection  | 90040340EE101CAC7831D7035230AC8AD4224D432E5636F34F13AA1C4A0C2041  Usysdiag.exe  Associated with HRsword; changes settings of System certificates",
+      "confidence": 0.95,
+      "defanged": false,
+      "flags": [],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "algorithm": "sha256",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 12427,
+          "end": 12491,
+          "raw": "90040340EE101CAC7831D7035230AC8AD4224D432E5636F34F13AA1C4A0C2041"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 12427,
+        "char_end": 12491
+      },
+      "enrichment": {
+        "sentence": "| 90040340EE101CAC7831D7035230AC8AD4224D432E5636F34F13AA1C4A0C2041",
+        "sentence_index": 130,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "sha256 file hash"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "sha256",
+      "value": "6de8dd5757f9a3ac5e2ac28e8a77682d7a29be25c106f785a061dcf582a20dc6",
+      "raw": "6DE8DD5757F9A3AC5E2AC28E8A77682D7A29BE25C106F785A061DCF582A20DC6",
+      "start": 12632,
+      "end": 12696,
+      "context": "System certificates  | 3D86555ACAA19AEDDB5896071D1E3711B062EDBE | fThe9C.exe  | 6DE8DD5757F9A3AC5E2AC28E8A77682D7A29BE25C106F785A061DCF582A20DC6  Hi.exe  Associated with ransomware  | 75404543DE25513B376F097CEB383E8EFB9C9B95",
+      "confidence": 1.0,
+      "defanged": false,
+      "flags": [
+        "context_cue"
+      ],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "algorithm": "sha256",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 12632,
+          "end": 12696,
+          "raw": "6DE8DD5757F9A3AC5E2AC28E8A77682D7A29BE25C106F785A061DCF582A20DC6"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 12632,
+        "char_end": 12696
+      },
+      "enrichment": {
+        "sentence": "| 6DE8DD5757F9A3AC5E2AC28E8A77682D7A29BE25C106F785A061DCF582A20DC6",
+        "sentence_index": 134,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "sha256 file hash"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "sha256",
+      "value": "75404543de25513b376f097ceb383e8efb9c9b95da8945fd4aa37c7b2f226212",
+      "raw": "75404543DE25513B376F097CEB383E8EFB9C9B95DA8945FD4AA37C7B2F226212",
+      "start": 12736,
+      "end": 12800,
+      "context": "8A77682D7A29BE25C106F785A061DCF582A20DC6  Hi.exe  Associated with ransomware  | 75404543DE25513B376F097CEB383E8EFB9C9B95DA8945FD4AA37C7B2F226212 | SystemBC Malware EXE  7A42F96599DF8090CF89D6E3CE4316D24C6C00E499C8557A2E09D61",
+      "confidence": 1.0,
+      "defanged": false,
+      "flags": [
+        "context_cue"
+      ],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "algorithm": "sha256",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 12736,
+          "end": 12800,
+          "raw": "75404543DE25513B376F097CEB383E8EFB9C9B95DA8945FD4AA37C7B2F226212"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 12736,
+        "char_end": 12800
+      },
+      "enrichment": {
+        "sentence": "| 75404543DE25513B376F097CEB383E8EFB9C9B95DA8945FD4AA37C7B2F226212\n| SystemBC Malware EXE",
+        "sentence_index": 137,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "Malware"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "sha256",
+      "value": "7a42f96599df8090cf89d6e3ce4316d24c6c00e499c8557a2e09d61c00c11986",
+      "raw": "7A42F96599DF8090CF89D6E3CE4316D24C6C00E499C8557A2E09D61C00C11986",
+      "start": 12825,
+      "end": 12889,
+      "context": "E25513B376F097CEB383E8EFB9C9B95DA8945FD4AA37C7B2F226212 | SystemBC Malware EXE  7A42F96599DF8090CF89D6E3CE4316D24C6C00E499C8557A2E09D61C00C11986  7DEA671BE77A2CA5772B86CF8831B02BFF0567BCE6A3AE023825AA40354F8ACA  | SystemBC m",
+      "confidence": 0.95,
+      "defanged": false,
+      "flags": [],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "algorithm": "sha256",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 12825,
+          "end": 12889,
+          "raw": "7A42F96599DF8090CF89D6E3CE4316D24C6C00E499C8557A2E09D61C00C11986"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 12825,
+        "char_end": 12889
+      },
+      "enrichment": {
+        "sentence": "7A42F96599DF8090CF89D6E3CE4316D24C6C00E499C8557A2E09D61C00C11986",
+        "sentence_index": 138,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "sha256 file hash"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "sha256",
+      "value": "7dea671be77a2ca5772b86cf8831b02bff0567bce6a3ae023825aa40354f8aca",
+      "raw": "7DEA671BE77A2CA5772B86CF8831B02BFF0567BCE6A3AE023825AA40354F8ACA",
+      "start": 12891,
+      "end": 12955,
+      "context": "Malware EXE  7A42F96599DF8090CF89D6E3CE4316D24C6C00E499C8557A2E09D61C00C11986  7DEA671BE77A2CA5772B86CF8831B02BFF0567BCE6A3AE023825AA40354F8ACA  | SystemBC malware DLL  | 967DAFF362E63FF45526F585B7944488ACE1BB5BB5B30FA40D56",
+      "confidence": 0.95,
+      "defanged": false,
+      "flags": [],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "algorithm": "sha256",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 12891,
+          "end": 12955,
+          "raw": "7DEA671BE77A2CA5772B86CF8831B02BFF0567BCE6A3AE023825AA40354F8ACA"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 12891,
+        "char_end": 12955
+      },
+      "enrichment": {
+        "sentence": "7DEA671BE77A2CA5772B86CF8831B02BFF0567BCE6A3AE023825AA40354F8ACA",
+        "sentence_index": 139,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "sha256 file hash"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "sha256",
+      "value": "967daff362e63ff45526f585b7944488ace1bb5bb5b30fa40d56557f1c538d09",
+      "raw": "967DAFF362E63FF45526F585B7944488ACE1BB5BB5B30FA40D56557F1C538D09",
+      "start": 12983,
+      "end": 13047,
+      "context": "2CA5772B86CF8831B02BFF0567BCE6A3AE023825AA40354F8ACA  | SystemBC malware DLL  | 967DAFF362E63FF45526F585B7944488ACE1BB5BB5B30FA40D56557F1C538D09  SHA256  Hash of public ECDSA key  | 859165041D75FBA3759C5533E324225F355C8A07B4",
+      "confidence": 1.0,
+      "defanged": false,
+      "flags": [
+        "context_cue"
+      ],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "algorithm": "sha256",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 12983,
+          "end": 13047,
+          "raw": "967DAFF362E63FF45526F585B7944488ACE1BB5BB5B30FA40D56557F1C538D09"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 12983,
+        "char_end": 13047
+      },
+      "enrichment": {
+        "sentence": "| 967DAFF362E63FF45526F585B7944488ACE1BB5BB5B30FA40D56557F1C538D09",
+        "sentence_index": 141,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "sha256 file hash"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "sha256",
+      "value": "859165041d75fba3759c5533e324225f355c8a07b4645b984192ad6bef06db1a",
+      "raw": "859165041D75FBA3759C5533E324225F355C8A07B4645B984192AD6BEF06DB1A",
+      "start": 13085,
+      "end": 13149,
+      "context": "85B7944488ACE1BB5BB5B30FA40D56557F1C538D09  SHA256  Hash of public ECDSA key  | 859165041D75FBA3759C5533E324225F355C8A07B4645B984192AD6BEF06DB1A  SHA-256  Hash of public ED25519 Key for WinSCP Server  | 511F63455CA4F83B0347B",
+      "confidence": 1.0,
+      "defanged": false,
+      "flags": [
+        "context_cue",
+        "hash_label_match"
+      ],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "algorithm": "sha256",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 13085,
+          "end": 13149,
+          "raw": "859165041D75FBA3759C5533E324225F355C8A07B4645B984192AD6BEF06DB1A"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 13085,
+        "char_end": 13149
+      },
+      "enrichment": {
+        "sentence": "| 859165041D75FBA3759C5533E324225F355C8A07B4645B984192AD6BEF06DB1A",
+        "sentence_index": 144,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "sha256 file hash"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "sha256",
+      "value": "511f63455ca4f83b0347b65dda17585ad02591a9f23d8e234e5ce1321aa3381a",
+      "raw": "511F63455CA4F83B0347B65DDA17585AD02591A9F23D8E234E5CE1321AA3381A",
+      "start": 13208,
+      "end": 13272,
+      "context": "45B984192AD6BEF06DB1A  SHA-256  Hash of public ED25519 Key for WinSCP Server  | 511F63455CA4F83B0347B65DDA17585AD02591A9F23D8E234E5CE1321AA3381A  SHA-256  Hash of public ED25519 Key WinSCP Server  | 372F7B45A141BB0709D578BC7",
+      "confidence": 1.0,
+      "defanged": false,
+      "flags": [
+        "context_cue"
+      ],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "algorithm": "sha256",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 13208,
+          "end": 13272,
+          "raw": "511F63455CA4F83B0347B65DDA17585AD02591A9F23D8E234E5CE1321AA3381A"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 13208,
+        "char_end": 13272
+      },
+      "enrichment": {
+        "sentence": "| 511F63455CA4F83B0347B65DDA17585AD02591A9F23D8E234E5CE1321AA3381A",
+        "sentence_index": 147,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "sha256 file hash"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "sha256",
+      "value": "372f7b45a141bb0709d578bc716cbca03104258822c4290ccbeb600223850158",
+      "raw": "372F7B45A141BB0709D578BC716CBCA03104258822C4290CCBEB600223850158",
+      "start": 13327,
+      "end": 13391,
+      "context": "9F23D8E234E5CE1321AA3381A  SHA-256  Hash of public ED25519 Key WinSCP Server  | 372F7B45A141BB0709D578BC716CBCA03104258822C4290CCBEB600223850158  SHA-256  Hash of public ED25519 Key WinSCP Server  End Update  MITRE ATT&CK Ta",
+      "confidence": 1.0,
+      "defanged": false,
+      "flags": [
+        "context_cue"
+      ],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "algorithm": "sha256",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 13327,
+          "end": 13391,
+          "raw": "372F7B45A141BB0709D578BC716CBCA03104258822C4290CCBEB600223850158"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 13327,
+        "char_end": 13391
+      },
+      "enrichment": {
+        "sentence": "| 372F7B45A141BB0709D578BC716CBCA03104258822C4290CCBEB600223850158",
+        "sentence_index": 150,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "sha256 file hash"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "ipv4",
+      "value": "1.1.3.0",
+      "raw": "1.1.3.0",
+      "start": 18095,
+      "end": 18102,
+      "context": "ba:  rule GRXBA  {  meta:  description = \"Detects the infostealer GRXBA version 1.1.3.0\"  date = \"2025-01\"  filetype = \"pe\"  maltype = \"infostealer\"  strings:  $GRB_NE",
+      "confidence": 0.0,
+      "defanged": false,
+      "flags": [
+        "small_octets",
+        "version_like"
+      ],
+      "suspected_false_positive": true,
+      "false_positive_reasons": [
+        "small_octets",
+        "version_like"
+      ],
+      "attributes": {
+        "ip_class": "public",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 18095,
+          "end": 18102,
+          "raw": "1.1.3.0"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 18095,
+        "char_end": 18102
+      },
+      "enrichment": {
+        "sentence": "description = \"Detects the infostealer GRXBA version 1.1.3.0\"",
+        "sentence_index": 234,
+        "inferred_roles": [],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "domain",
+      "value": "cisa.gov",
+      "raw": "cisa.gov",
+      "start": 33065,
+      "end": 33073,
+      "context": "Crime Complaint Center (IC3), or CISA via CISA’s 24/7 Operations Center (report@cisa.gov or 1-844-Say-CISA).  Australian organizations that have been impacted or requir",
+      "confidence": 0.0,
+      "defanged": false,
+      "flags": [
+        "common_benign_domain",
+        "from_email",
+        "government_domain",
+        "not_defanged_in_defanged_report"
+      ],
+      "suspected_false_positive": true,
+      "false_positive_reasons": [
+        "common_benign_domain",
+        "from_email",
+        "government_domain",
+        "not_defanged_in_defanged_report"
+      ],
+      "attributes": {
+        "registered_domain": "cisa.gov",
+        "public_suffix": "gov",
+        "subdomain": "",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 33065,
+          "end": 33073,
+          "raw": "cisa.gov"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 33065,
+        "char_end": 33073
+      },
+      "enrichment": {
+        "sentence": "Regardless of whether you or your organization have decided to pay the ransom, FBI and CISA urge you to promptly report ransomware incidents to a local FBI Field Office, FBI’s Internet Crime Complaint Center (IC3), or CISA via CISA’s 24/7 Operations Center (report@cisa.gov or 1-844-Say-CISA).",
+        "sentence_index": 333,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "ransomware"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "domain",
+      "value": "cyber.gov.au",
+      "raw": "cyber.gov.au",
+      "start": 33285,
+      "end": 33297,
+      "context": "contact ASD's ACSC via 1300 CYBER1 (1300 292 371), or by submitting a report to cyber.gov.au.  Disclaimer  The information in this report is being provided “as is” for info",
+      "confidence": 0.0,
+      "defanged": false,
+      "flags": [
+        "common_benign_domain",
+        "government_domain",
+        "mixed_case_identifier",
+        "not_defanged_in_defanged_report"
+      ],
+      "suspected_false_positive": true,
+      "false_positive_reasons": [
+        "common_benign_domain",
+        "government_domain",
+        "not_defanged_in_defanged_report"
+      ],
+      "attributes": {
+        "registered_domain": "cyber.gov.au",
+        "public_suffix": "gov.au",
+        "subdomain": "",
+        "distinct_surface_forms": 2
+      },
+      "occurrences": [
+        {
+          "start": 33285,
+          "end": 33297,
+          "raw": "cyber.gov.au"
+        },
+        {
+          "start": 34553,
+          "end": 34565,
+          "raw": "Cyber.gov.au"
+        },
+        {
+          "start": 34627,
+          "end": 34639,
+          "raw": "Cyber.gov.au"
+        },
+        {
+          "start": 34707,
+          "end": 34719,
+          "raw": "Cyber.gov.au"
+        }
+      ],
+      "count": 4,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 33285,
+        "char_end": 33297
+      },
+      "enrichment": {
+        "sentence": "Australian organizations that have been impacted or require assistance in regard to a ransomware incident can contact ASD's ACSC via 1300 CYBER1 (1300 292 371), or by submitting a report to cyber.gov.au.",
+        "sentence_index": 334,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "ransomware"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "url",
+      "value": "https://www.security.com/threat-intelligence/play-ransomware-volume-shadow-copy",
+      "raw": "https://www.security.com/threat-intelligence/play-ransomware-volume-shadow-copy",
+      "start": 33933,
+      "end": 34012,
+      "context": "tom Data-Gathering Tools,” Symantec Enterprise Blogs, Symantec, April 19, 2023, https://www.security.com/threat-intelligence/play-ransomware-volume-shadow-copy.  [2] Trend Micro Research, “Play,” Trend Micro, July 21, 2023, https://www.tre",
+      "confidence": 0.55,
+      "defanged": false,
+      "flags": [
+        "not_defanged_in_defanged_report"
+      ],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "scheme": "https",
+        "host": "www.security.com",
+        "port": null,
+        "host_type": "domain",
+        "registered_domain": "security.com",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 33933,
+          "end": 34012,
+          "raw": "https://www.security.com/threat-intelligence/play-ransomware-volume-shadow-copy"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 33933,
+        "char_end": 34012
+      },
+      "enrichment": {
+        "sentence": "[1] Threat Hunter Team, “Play Ransomware Group Using New Custom Data-Gathering Tools,” Symantec Enterprise Blogs, Symantec, April 19, 2023, https://www.security.com/threat-intelligence/play-ransomware-volume-shadow-copy.",
+        "sentence_index": 340,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "Ransomware"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "url",
+      "value": "https://www.trendmicro.com/vinfo/us/security/news/ransomware-spotlight/ransomware-spotlight-play",
+      "raw": "https://www.trendmicro.com/vinfo/us/security/news/ransomware-spotlight/ransomware-spotlight-play",
+      "start": 34077,
+      "end": 34173,
+      "context": "ume-shadow-copy.  [2] Trend Micro Research, “Play,” Trend Micro, July 21, 2023, https://www.trendmicro.com/vinfo/us/security/news/ransomware-spotlight/ransomware-spotlight-play.  [3] Trend Micro Research, “Play.”  [4] Aleksandar Milenkoski, “Crimeware Tren",
+      "confidence": 0.1,
+      "defanged": false,
+      "flags": [
+        "host_common_benign_domain",
+        "not_defanged_in_defanged_report"
+      ],
+      "suspected_false_positive": true,
+      "false_positive_reasons": [
+        "host_common_benign_domain",
+        "not_defanged_in_defanged_report"
+      ],
+      "attributes": {
+        "scheme": "https",
+        "host": "www.trendmicro.com",
+        "port": null,
+        "host_type": "domain",
+        "registered_domain": "trendmicro.com",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 34077,
+          "end": 34173,
+          "raw": "https://www.trendmicro.com/vinfo/us/security/news/ransomware-spotlight/ransomware-spotlight-play"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 34077,
+        "char_end": 34173
+      },
+      "enrichment": {
+        "sentence": "[2] Trend Micro Research, “Play,” Trend Micro, July 21, 2023, https://www.trendmicro.com/vinfo/us/security/news/ransomware-spotlight/ransomware-spotlight-play.",
+        "sentence_index": 341,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "ransomware"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    },
+    {
+      "type": "url",
+      "value": "https://www.sentinelone.com/labs/crimeware-trends-ransomware-developers-turn-to-intermittent-encryption-to-evade-detection/",
+      "raw": "https://www.sentinelone.com/labs/crimeware-trends-ransomware-developers-turn-to-intermittent-encryption-to-evade-detection/",
+      "start": 34366,
+      "end": 34489,
+      "context": "o Intermittent Encryption to Evade Detection,” SentinelLabs, September 8, 2022, https://www.sentinelone.com/labs/crimeware-trends-ransomware-developers-turn-to-intermittent-encryption-to-evade-detection/.  [5] See also Protect Yourself: Multi-Factor Authentication – Cyber.gov.au.  [",
+      "confidence": 0.1,
+      "defanged": false,
+      "flags": [
+        "host_common_benign_domain",
+        "not_defanged_in_defanged_report"
+      ],
+      "suspected_false_positive": true,
+      "false_positive_reasons": [
+        "host_common_benign_domain",
+        "not_defanged_in_defanged_report"
+      ],
+      "attributes": {
+        "scheme": "https",
+        "host": "www.sentinelone.com",
+        "port": null,
+        "host_type": "domain",
+        "registered_domain": "sentinelone.com",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 34366,
+          "end": 34489,
+          "raw": "https://www.sentinelone.com/labs/crimeware-trends-ransomware-developers-turn-to-intermittent-encryption-to-evade-detection/"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "cisa-aa23-352a",
+        "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 34366,
+        "char_end": 34489
+      },
+      "enrichment": {
+        "sentence": "[4] Aleksandar Milenkoski, “Crimeware Trends | Ransomware Developers Turn to Intermittent Encryption to Evade Detection,” SentinelLabs, September 8, 2022, https://www.sentinelone.com/labs/crimeware-trends-ransomware-developers-turn-to-intermittent-encryption-to-evade-detection/.",
+        "sentence_index": 343,
+        "inferred_roles": [
+          {
+            "role": "malware_sample",
+            "cue": "Ransomware"
+          }
+        ],
+        "related_techniques": [],
+        "relation_basis": null
+      }
+    }
+  ],
+  "ioc_inconsistencies": [
+    {
+      "code": "mixed_defanging",
+      "ioc": "gmx.de",
+      "type": "domain",
+      "message": "indicator appears both defanged and live in the report"
+    }
+  ],
+  "ioc_clusters": [],
+  "mitre_suggestions": [
+    {
+      "technique_id": "T1059.001",
+      "technique_name": "Command and Scripting Interpreter: PowerShell",
+      "tactics": [
+        "Execution"
+      ],
+      "description": "Adversaries may abuse PowerShell commands and scripts for execution. PowerShell is a powerful interactive command-line interface and scripting environment included in the Windows operating system. PowerShell can also be installed on Linux and macOS. Adversaries can use PowerShell to perform a number of actions, including discovery of information and execution of code. Examples include the Start-Pr",
+      "url": "https://attack.mitre.org/techniques/T1059/001",
+      "confidence": 0.9999,
+      "status": "confirmed",
+      "match_types": [
+        "expert_rule",
+        "explicit_id",
+        "ml_model",
+        "technique_name"
+      ],
+      "evidence": [
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "Multiple ransomware groups, including initial access brokers with ties to Play ransomware operators, exploited CVE-2024-57727 in remote monitoring and management (RMM) tool SimpleHelp [T1190] to conduct remote code execution [T1059.001] at many U.S.-based entities following the vulnerabilities’ disc",
+          "char_start": 4637,
+          "char_end": 4963,
+          "detail": "cites T1059.001"
+        },
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "| T1059.001",
+          "char_start": 14170,
+          "char_end": 14181,
+          "detail": "cites T1059.001"
+        },
+        {
+          "source": "ml_model",
+          "score": 0.862,
+          "text": "Play ransomware actors leveraged PowerShell commands to achieve RCE with a newly disclosed vulnerability.",
+          "char_start": 14183,
+          "char_end": 14288,
+          "detail": "sentence classifier p=0.86"
+        }
+      ],
+      "justification": "Confirmed by explicit_id: cites T1059.001; ml_model: sentence classifier p=0.86; expert_rule: PowerShell (matched 'PowerShell', high precision rule); technique_name: official technique name 'PowerShell' mentioned.",
+      "parent_technique_id": "T1059",
+      "mitre_source": {
+        "name": "MITRE ATT&CK",
+        "version": "20.1",
+        "url": "https://attack.mitre.org/techniques/T1059/001"
+      }
+    },
+    {
+      "technique_id": "T1685.005",
+      "technique_name": "Disable or Modify Tools: Clear Windows Event Logs",
+      "tactics": [
+        "Defense Impairment"
+      ],
+      "description": "Adversaries may clear Windows Event Logs to hide the activity of an intrusion. Windows Event Logs are a record of a computer's alerts and notifications. There are three system-defined sources of events: System, Application, and Security, with five event types: Error, Warning, Information, Success Audit, and Failure Audit. With administrator privileges, the event logs can be cleared with the follow",
+      "url": "https://attack.mitre.org/techniques/T1685/005",
+      "confidence": 0.9999,
+      "status": "confirmed",
+      "match_types": [
+        "description_similarity",
+        "expert_rule",
+        "explicit_id",
+        "ml_model",
+        "technique_name"
+      ],
+      "evidence": [
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "Actors also use tools like GMER, IOBit, and PowerTool to disable anti-virus software [T1562.001] and remove log files [T1070.001].",
+          "char_start": 5218,
+          "char_end": 5348,
+          "detail": "cites T1070.001 (revoked in ATT&CK v20.1, now T1685.005)"
+        },
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "| Indicator Removal: Clear Windows Event Logs\n| T1070.001\n| Play ransomware actors delete logs or other indicators of compromise to hide intrusion activity.",
+          "char_start": 14909,
+          "char_end": 15065,
+          "detail": "cites T1070.001 (revoked in ATT&CK v20.1, now T1685.005)"
+        },
+        {
+          "source": "ml_model",
+          "score": 0.851,
+          "text": "| Indicator Removal: Clear Windows Event Logs\n| T1070.001\n| Play ransomware actors delete logs or other indicators of compromise to hide intrusion activity.",
+          "char_start": 14909,
+          "char_end": 15065,
+          "detail": "sentence classifier p=0.85"
+        }
+      ],
+      "justification": "Confirmed by explicit_id: cites T1070.001 (revoked in ATT&CK v20.1, now T1685.005); ml_model: sentence classifier p=0.85; expert_rule: clearing Windows event logs (matched 'Clear Windows Event Logs', high precision rule); technique_name: official technique name 'Clear Windows Event Logs' mentioned; description_similarity: cosine=0.28 with the official ATT&CK description.",
+      "parent_technique_id": "T1685",
+      "mitre_source": {
+        "name": "MITRE ATT&CK",
+        "version": "20.1",
+        "url": "https://attack.mitre.org/techniques/T1685/005"
+      }
+    },
+    {
+      "technique_id": "T1560.001",
+      "technique_name": "Archive Collected Data: Archive via Utility",
+      "tactics": [
+        "Collection"
+      ],
+      "description": "Adversaries may use utilities to compress and/or encrypt collected data prior to exfiltration. Many utilities include functionalities to compress, encrypt, or otherwise package data into a format that is easier/more secure to transport. Adversaries may abuse various utilities to compress or encrypt data before exfiltration. Some third party utilities may be preinstalled, such as tar on Linux and m",
+      "url": "https://attack.mitre.org/techniques/T1560/001",
+      "confidence": 0.9999,
+      "status": "confirmed",
+      "match_types": [
+        "expert_rule",
+        "explicit_id",
+        "ml_model",
+        "technique_name"
+      ],
+      "evidence": [
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "Play ransomware actors often split compromised data into segments and use tools like WinRAR to compress files [T1560.001] into .RAR format for exfiltration.",
+          "char_start": 6433,
+          "char_end": 6589,
+          "detail": "cites T1560.001"
+        },
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "| Archive Collected Data: Archive via Utility\n| T1560.001\n| Play ransomware actors use tools like WinRAR to compress files.",
+          "char_start": 15970,
+          "char_end": 16093,
+          "detail": "cites T1560.001"
+        },
+        {
+          "source": "ml_model",
+          "score": 0.934,
+          "text": "Play ransomware actors often split compromised data into segments and use tools like WinRAR to compress files [T1560.001] into .RAR format for exfiltration.",
+          "char_start": 6433,
+          "char_end": 6589,
+          "detail": "sentence classifier p=0.93"
+        }
+      ],
+      "justification": "Confirmed by explicit_id: cites T1560.001; ml_model: sentence classifier p=0.93; expert_rule: archive via utility (matched 'WinRAR', high precision rule); technique_name: official technique name 'Archive via Utility' mentioned.",
+      "parent_technique_id": "T1560",
+      "mitre_source": {
+        "name": "MITRE ATT&CK",
+        "version": "20.1",
+        "url": "https://attack.mitre.org/techniques/T1560/001"
+      }
+    },
+    {
+      "technique_id": "T1133",
+      "technique_name": "External Remote Services",
+      "tactics": [
+        "Persistence",
+        "Initial Access"
+      ],
+      "description": "Adversaries may leverage external-facing remote services to initially access and/or persist within a network. Remote services such as VPNs, Citrix, and other access mechanisms allow users to connect to internal enterprise network resources from external locations. There are often remote service gateways that manage connections and credential authentication for these services. Services such as Wind",
+      "url": "https://attack.mitre.org/techniques/T1133",
+      "confidence": 0.9998,
+      "status": "confirmed",
+      "match_types": [
+        "expert_rule",
+        "explicit_id",
+        "ml_model",
+        "technique_name"
+      ],
+      "evidence": [
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "Play ransomware actors have been observed using external-facing services [T1133] such as Remote Desktop Protocol (RDP) and Virtual Private Networks (VPN) for initial access.",
+          "char_start": 4440,
+          "char_end": 4613,
+          "detail": "cites T1133"
+        },
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "| External Remote Services\n| T1133\n| Play ransomware actors have used remote access services, such as RDP/VPN connection to gain initial access.",
+          "char_start": 13955,
+          "char_end": 14099,
+          "detail": "cites T1133"
+        },
+        {
+          "source": "ml_model",
+          "score": 0.906,
+          "text": "Play ransomware actors have been observed using external-facing services [T1133] such as Remote Desktop Protocol (RDP) and Virtual Private Networks (VPN) for initial access.",
+          "char_start": 4440,
+          "char_end": 4613,
+          "detail": "sentence classifier p=0.91"
+        }
+      ],
+      "justification": "Confirmed by explicit_id: cites T1133; ml_model: sentence classifier p=0.91; expert_rule: access through external remote services (VPN, Citrix, RDP gateways) (matched 'VPN, and accounts that access', medium precision rule); technique_name: official technique name 'External Remote Services' mentioned.",
+      "parent_technique_id": null,
+      "mitre_source": {
+        "name": "MITRE ATT&CK",
+        "version": "20.1",
+        "url": "https://attack.mitre.org/techniques/T1133"
+      }
+    },
+    {
+      "technique_id": "T1190",
+      "technique_name": "Exploit Public-Facing Application",
+      "tactics": [
+        "Initial Access"
+      ],
+      "description": "Adversaries may attempt to exploit a weakness in an Internet-facing host or system to initially access a network. The weakness in the system can be a software bug, a temporary glitch, or a misconfiguration. Exploited applications are often websites/web servers, but can also include databases (like SQL), standard services (like SMB or SSH), network device administration and management protocols (li",
+      "url": "https://attack.mitre.org/techniques/T1190",
+      "confidence": 0.9998,
+      "status": "confirmed",
+      "match_types": [
+        "expert_rule",
+        "explicit_id",
+        "ml_model"
+      ],
+      "evidence": [
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "The Play ransomware group gains initial access to victim networks through the abuse of valid accounts, likely purchased on the dark web [T1078], and exploitation of public-facing applications [T1190], specifically through known FortiOS (CVE-2018-13379 and CVE-2020-12812) and Microsoft Exchange (Prox",
+          "char_start": 4076,
+          "char_end": 4439,
+          "detail": "cites T1190"
+        },
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "Multiple ransomware groups, including initial access brokers with ties to Play ransomware operators, exploited CVE-2024-57727 in remote monitoring and management (RMM) tool SimpleHelp [T1190] to conduct remote code execution [T1059.001] at many U.S.-based entities following the vulnerabilities’ disc",
+          "char_start": 4637,
+          "char_end": 4963,
+          "detail": "cites T1190"
+        },
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "| Exploit Public Facing Application\n| T1190\n| Play ransomware actors exploit vulnerabilities in internet-facing systems to gain access to networks.",
+          "char_start": 13806,
+          "char_end": 13953,
+          "detail": "cites T1190"
+        }
+      ],
+      "justification": "Confirmed by explicit_id: cites T1190; ml_model: sentence classifier p=0.96; expert_rule: exploitation of a vulnerability in an Internet-facing system (matched 'exploitation of public-facing', medium precision rule).",
+      "parent_technique_id": null,
+      "mitre_source": {
+        "name": "MITRE ATT&CK",
+        "version": "20.1",
+        "url": "https://attack.mitre.org/techniques/T1190"
+      }
+    },
+    {
+      "technique_id": "T1016",
+      "technique_name": "System Network Configuration Discovery",
+      "tactics": [
+        "Discovery"
+      ],
+      "description": "Adversaries may look for details about the network configuration and settings, such as IP and/or MAC addresses, of systems they access or through information discovery of remote systems. Several operating system administration utilities exist that can be used to gather this information. Examples include Arp, ipconfig/ifconfig, nbtstat, and route. Adversaries may also leverage a Network Device CLI ",
+      "url": "https://attack.mitre.org/techniques/T1016",
+      "confidence": 0.9998,
+      "status": "confirmed",
+      "match_types": [
+        "expert_rule",
+        "explicit_id",
+        "ml_model",
+        "technique_name"
+      ],
+      "evidence": [
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "Play ransomware actors use tools like AdFind to run Active Directory queries [TA0007] and Grixba,1 an information-stealer, to enumerate network information [T1016] and scan for anti-virus software [T1518.001].",
+          "char_start": 5008,
+          "char_end": 5217,
+          "detail": "cites T1016"
+        },
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "| System Network Configuration Discovery\n| T1016\n| Play ransomware actors use tools like GRIXBA to identify network configurations and settings.",
+          "char_start": 14394,
+          "char_end": 14538,
+          "detail": "cites T1016"
+        },
+        {
+          "source": "ml_model",
+          "score": 0.902,
+          "text": "| System Network Configuration Discovery\n| T1016\n| Play ransomware actors use tools like GRIXBA to identify network configurations and settings.",
+          "char_start": 14394,
+          "char_end": 14538,
+          "detail": "sentence classifier p=0.90"
+        }
+      ],
+      "justification": "Confirmed by explicit_id: cites T1016; ml_model: sentence classifier p=0.90; expert_rule: network configuration discovery (matched 'Network Configuration', medium precision rule); technique_name: official technique name 'System Network Configuration Discovery' mentioned.",
+      "parent_technique_id": null,
+      "mitre_source": {
+        "name": "MITRE ATT&CK",
+        "version": "20.1",
+        "url": "https://attack.mitre.org/techniques/T1016"
+      }
+    },
+    {
+      "technique_id": "T1486",
+      "technique_name": "Data Encrypted for Impact",
+      "tactics": [
+        "Impact"
+      ],
+      "description": "Adversaries may encrypt data on target systems or on large numbers of systems in a network to interrupt availability to system and network resources. They can attempt to render stored data inaccessible by encrypting files or data on local and remote drives and withholding access to a decryption key. This may be done in order to extract monetary compensation from a victim in exchange for decryption",
+      "url": "https://attack.mitre.org/techniques/T1486",
+      "confidence": 0.9997,
+      "status": "confirmed",
+      "match_types": [
+        "description_similarity",
+        "expert_rule",
+        "explicit_id",
+        "ml_model",
+        "technique_name"
+      ],
+      "evidence": [
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "Following exfiltration, files are encrypted [T1486] with AES-RSA hybrid encryption using intermittent encryption, encrypting every other file portion of 0x100000 bytes.4 (Note: System files are skipped during the encryption process.) A .PLAY extension is added to file names once encrypted.",
+          "char_start": 6699,
+          "char_end": 6989,
+          "detail": "cites T1486"
+        },
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "| Data Encrypted for Impact\n| T1486\n| Play ransomware actors encrypt data on target systems to interrupt availability to system and network resources.",
+          "char_start": 16410,
+          "char_end": 16560,
+          "detail": "cites T1486"
+        },
+        {
+          "source": "ml_model",
+          "score": 0.797,
+          "text": "Following exfiltration, files are encrypted [T1486] with AES-RSA hybrid encryption using intermittent encryption, encrypting every other file portion of 0x100000 bytes.4 (Note: System files are skipped during the encryption process.) A .PLAY extension is added to file names once encrypted.",
+          "char_start": 6699,
+          "char_end": 6989,
+          "detail": "sentence classifier p=0.80"
+        }
+      ],
+      "justification": "Confirmed by explicit_id: cites T1486; ml_model: sentence classifier p=0.80; expert_rule: encryption of victim data (matched 'encrypting systems after exfiltrating data', medium precision rule); technique_name: official technique name 'Data Encrypted for Impact' mentioned; description_similarity: cosine=0.25 with the official ATT&CK description.",
+      "parent_technique_id": null,
+      "mitre_source": {
+        "name": "MITRE ATT&CK",
+        "version": "20.1",
+        "url": "https://attack.mitre.org/techniques/T1486"
+      }
+    },
+    {
+      "technique_id": "T1685",
+      "technique_name": "Disable or Modify Tools",
+      "tactics": [
+        "Defense Impairment"
+      ],
+      "description": "Adversaries may disable, degrade, or tamper with security tools or applications (e.g., endpoint detection and response (EDR) tools, intrusion detection systems (IDS), antivirus, logging agents, sensors, etc.) to impair or reduce visibility of defensive capabilities. This may include stopping specific services, killing processes, modifying or deleting tool configuration files and Registry keys, or ",
+      "url": "https://attack.mitre.org/techniques/T1685",
+      "confidence": 0.9997,
+      "status": "confirmed",
+      "match_types": [
+        "expert_rule",
+        "explicit_id",
+        "ml_model",
+        "technique_name"
+      ],
+      "evidence": [
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "Actors also use tools like GMER, IOBit, and PowerTool to disable anti-virus software [T1562.001] and remove log files [T1070.001].",
+          "char_start": 5218,
+          "char_end": 5348,
+          "detail": "cites T1562.001 (revoked in ATT&CK v20.1, now T1685)"
+        },
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "| Impair Defenses: Disable or Modify Tools\n| T1562.001\n| Play ransomware actors use tools like GMER, IOBit, and PowerTool to disable antivirus software.",
+          "char_start": 14755,
+          "char_end": 14907,
+          "detail": "cites T1562.001 (revoked in ATT&CK v20.1, now T1685)"
+        },
+        {
+          "source": "ml_model",
+          "score": 0.853,
+          "text": "Actors also use tools like GMER, IOBit, and PowerTool to disable anti-virus software [T1562.001] and remove log files [T1070.001].",
+          "char_start": 5218,
+          "char_end": 5348,
+          "detail": "sentence classifier p=0.85"
+        }
+      ],
+      "justification": "Confirmed by explicit_id: cites T1562.001 (revoked in ATT&CK v20.1, now T1685); ml_model: sentence classifier p=0.85; expert_rule: disabling or modifying security tools (matched 'disable anti-virus', medium precision rule); technique_name: official technique name 'Disable or Modify Tools' mentioned.",
+      "parent_technique_id": null,
+      "mitre_source": {
+        "name": "MITRE ATT&CK",
+        "version": "20.1",
+        "url": "https://attack.mitre.org/techniques/T1685"
+      }
+    },
+    {
+      "technique_id": "T1484.001",
+      "technique_name": "Domain or Tenant Policy Modification: Group Policy Modification",
+      "tactics": [
+        "Defense Impairment",
+        "Privilege Escalation"
+      ],
+      "description": "Adversaries may modify Group Policy Objects (GPOs) to subvert the intended discretionary access controls for a domain, usually with the intention of escalating privileges on the domain. Group policy allows for centralized management of user and computer settings in Active Directory (AD). GPOs are containers for group policy settings made up of files stored within a predictable network path `\\<DOMA",
+      "url": "https://attack.mitre.org/techniques/T1484/001",
+      "confidence": 0.9996,
+      "status": "confirmed",
+      "match_types": [
+        "expert_rule",
+        "explicit_id",
+        "ml_model",
+        "technique_name"
+      ],
+      "evidence": [
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "Actors then distribute executables [T1570] via Group Policy Objects [T1484.001].",
+          "char_start": 6094,
+          "char_end": 6174,
+          "detail": "cites T1484.001"
+        },
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "| Domain Policy Modification: Group Policy Modification\n| T1484.001\n| Play ransomware actors distribute executables via Group Policy Objects.",
+          "char_start": 15734,
+          "char_end": 15875,
+          "detail": "cites T1484.001"
+        },
+        {
+          "source": "ml_model",
+          "score": 0.794,
+          "text": "| Domain Policy Modification: Group Policy Modification\n| T1484.001\n| Play ransomware actors distribute executables via Group Policy Objects.",
+          "char_start": 15734,
+          "char_end": 15875,
+          "detail": "sentence classifier p=0.79"
+        }
+      ],
+      "justification": "Confirmed by explicit_id: cites T1484.001; ml_model: sentence classifier p=0.79; expert_rule: group policy modification (matched 'Group Policy Objects', medium precision rule); technique_name: official technique name 'Group Policy Modification' mentioned.",
+      "parent_technique_id": "T1484",
+      "mitre_source": {
+        "name": "MITRE ATT&CK",
+        "version": "20.1",
+        "url": "https://attack.mitre.org/techniques/T1484/001"
+      }
+    },
+    {
+      "technique_id": "T1518.001",
+      "technique_name": "Software Discovery: Security Software Discovery",
+      "tactics": [
+        "Discovery"
+      ],
+      "description": "Adversaries may attempt to get a listing of security software, configurations, defensive tools, and sensors that are installed on a system or in a cloud environment. This may include things such as cloud monitoring agents and anti-virus. Adversaries may use the information from Security Software Discovery during automated discovery to shape follow-on behaviors, including whether or not the adversa",
+      "url": "https://attack.mitre.org/techniques/T1518/001",
+      "confidence": 0.9995,
+      "status": "confirmed",
+      "match_types": [
+        "expert_rule",
+        "explicit_id",
+        "ml_model",
+        "technique_name"
+      ],
+      "evidence": [
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "Play ransomware actors use tools like AdFind to run Active Directory queries [TA0007] and Grixba,1 an information-stealer, to enumerate network information [T1016] and scan for anti-virus software [T1518.001].",
+          "char_start": 5008,
+          "char_end": 5217,
+          "detail": "cites T1518.001"
+        },
+        {
+          "source": "explicit_id",
+          "score": 0.99,
+          "text": "| Software Discovery: Security Software Discovery\n| T1518.001\n| Play ransomware actors scan for antivirus software.",
+          "char_start": 14540,
+          "char_end": 14655,
+          "detail": "cites T1518.001"
+        },
+        {
+          "source": "ml_model",
+          "score": 0.72,
+          "text": "| Software Discovery: Security Software Discovery\n| T1518.001\n| Play ransomware actors scan for antivirus software.",
+          "char_start": 14540,
+          "char_end": 14655,
+          "detail": "sentence classifier p=0.72"
+        }
+      ],
+      "justification": "Confirmed by explicit_id: cites T1518.001; ml_model: sentence classifier p=0.72; expert_rule: security software discovery (matched 'detection for antivirus', medium precision rule); technique_name: official technique name 'Security Software Discovery' mentioned.",
+      "parent_technique_id": "T1518",
+      "mitre_source": {
+        "name": "MITRE ATT&CK",
+        "version": "20.1",
+        "url": "https://attack.mitre.org/techniques/T1518/001"
+      }
+    }
+  ],
+  "explanations": {
+    "mitre": "each suggestion carries its evidence sentences, sources and justification",
+    "classification": {
+      "category": "ransomware",
+      "methods": [
+        {
+          "method": "exact_linear_contributions",
+          "class": "ransomware",
+          "top_supporting_features": [
+            {
+              "feature": "ransomware",
+              "group": "word",
+              "contribution": 0.1693640530236949
+            },
+            {
+              "feature": "encryption",
+              "group": "word",
+              "contribution": 0.06982705881765089
+            },
+            {
+              "feature": "services",
+              "group": "word",
+              "contribution": 0.05920922831967014
+            },
+            {
+              "feature": "ransom",
+              "group": "word",
+              "contribution": 0.05526333234927934
+            },
+            {
+              "feature": "encrypt",
+              "group": "word",
+              "contribution": 0.042913304797532095
+            },
+            {
+              "feature": "all",
+              "group": "word",
+              "contribution": 0.03520213478350257
+            },
+            {
+              "feature": "set",
+              "group": "word",
+              "contribution": 0.03266476727721704
+            },
+            {
+              "feature": "disable",
+              "group": "word",
+              "contribution": 0.03201009884446848
+            },
+            {
+              "feature": "note",
+              "group": "word",
+              "contribution": 0.03195316686726153
+            },
+            {
+              "feature": "copies",
+              "group": "word",
+              "contribution": 0.031419387551278294
+            },
+            {
+              "feature": "stop",
+              "group": "word",
+              "contribution": 0.030240848403981894
+            },
+            {
+              "feature": "nsom",
+              "group": "char",
+              "contribution": 0.02950034133068086
+            }
+          ],
+          "top_opposing_features": [
+            {
+              "feature": "access",
+              "group": "word",
+              "contribution": -0.024036111793420297
+            },
+            {
+              "feature": "credentials",
+              "group": "word",
+              "contribution": -0.013531516252044554
+            },
+            {
+              "feature": "initial",
+              "group": "word",
+              "contribution": -0.01325862312543328
+            },
+            {
+              "feature": "this",
+              "group": "word",
+              "contribution": -0.012710944378469756
+            },
+            {
+              "feature": "used to",
+              "group": "word",
+              "contribution": -0.012696083538890556
+            },
+            {
+              "feature": "into",
+              "group": "word",
+              "contribution": -0.012647267336995296
+            }
+          ],
+          "logit_share": {
+            "word_ngrams": 1.186399598889206,
+            "char_ngrams": 1.8257844061422033
+          },
+          "note": "contribution = tf-idf value x class weight (exact decomposition of the linear logit)"
+        },
+        {
+          "method": "sentence_occlusion",
+          "class": "ransomware",
+          "base_probability": 0.6122827207576198,
+          "passages": [],
+          "note": "probability drop of the predicted class when the passage is removed (model-agnostic, faithful)"
+        }
+      ],
+      "explained_model": "logreg"
+    },
+    "category_definition": "Ransomware and data-extortion operations: encryption of victim data for ransom, inhibition of recovery, double extortion, ransomware-as-a-service."
+  },
+  "model_metadata": {
+    "p1_version": "1.0.0",
+    "classifier": {
+      "name": "logreg",
+      "fusion_method": "soft_voting",
+      "members": [
+        "logreg"
+      ],
+      "weights": null,
+      "selection": "highest validation macro-F1 (0.9504; fitted fusions scored by 5-fold CV within validation); simplest/fastest among candidates within 0.01 of the best (0.9504); restricted to models small enough to be versioned in Git (best overall: securebert_s13, 0.9847)",
+      "thresholds": {
+        "min_confidence": 0.95,
+        "min_margin": 0.0,
+        "long_min_confidence": 0.6,
+        "long_min_margin": 0.0,
+        "long_doc_chars": 2500
+      }
+    },
+    "ioc_extractor": "ioc-hybrid-1.0",
+    "mitre": {
+      "attack_version": "20.1",
+      "sentence_model": {
+        "n_sentences": 13649,
+        "n_classes": 541,
+        "min_examples": 3,
+        "train_time_s": 9.769210200000089,
+        "model": "TF-IDF word(1-2)+char(3-5) + SGD log-loss OvR",
+        "excluded_heldout_entity_procedures": 5202,
+        "excluded_cisa_citing_procedures": 272,
+        "attack_version": "20.1",
+        "sha256": "f271575ab31316339442b1134faf213e3076ff362bea2159291f9cbca9b285b4"
+      }
+    }
+  },
+  "analysis_metadata": {
+    "analyzed_at": "2026-12-15T19:31:34.607753+00:00",
+    "processing_time_ms": 1470.9,
+    "input_chars": 34720,
+    "truncated": false,
+    "security_flags": [],
+    "input_sha256": "a9b68e66750211769c1fbeae05ec9dcf9f76577ee72eda2d71da0bd044799f6e",
+    "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-352a",
+    "ioc_stats": {
+      "n_candidates": 30,
+      "n_unique": 24,
+      "by_type": {
+        "ipv4": 1,
+        "domain": 5,
+        "url": 3,
+        "md5": 0,
+        "sha256": 15
+      },
+      "n_suspected_false_positives": 7,
+      "extractor_version": "ioc-hybrid-1.0"
+    },
+    "warnings": [],
+    "content_policy": "report content is treated as data only; nothing in it is executed or followed"
+  }
+}

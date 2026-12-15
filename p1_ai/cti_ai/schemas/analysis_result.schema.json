@@ -1,0 +1,482 @@
+{
+  "$defs": {
+    "ClassificationDetails": {
+      "properties": {
+        "top_category": {
+          "title": "Top Category",
+          "type": "string"
+        },
+        "margin": {
+          "title": "Margin",
+          "type": "number"
+        },
+        "normalized_entropy": {
+          "title": "Normalized Entropy",
+          "type": "number"
+        },
+        "uncertain": {
+          "title": "Uncertain",
+          "type": "boolean"
+        },
+        "uncertainty_reasons": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Uncertainty Reasons",
+          "type": "array"
+        },
+        "members_disagree": {
+          "title": "Members Disagree",
+          "type": "boolean"
+        },
+        "member_predictions": {
+          "additionalProperties": true,
+          "title": "Member Predictions",
+          "type": "object"
+        },
+        "member_std_of_top_class": {
+          "title": "Member Std Of Top Class",
+          "type": "number"
+        },
+        "fusion_method": {
+          "title": "Fusion Method",
+          "type": "string"
+        }
+      },
+      "required": [
+        "top_category",
+        "margin",
+        "normalized_entropy",
+        "uncertain",
+        "uncertainty_reasons",
+        "members_disagree",
+        "member_predictions",
+        "member_std_of_top_class",
+        "fusion_method"
+      ],
+      "title": "ClassificationDetails",
+      "type": "object"
+    },
+    "Evidence": {
+      "properties": {
+        "source": {
+          "enum": [
+            "explicit_id",
+            "expert_rule",
+            "technique_name",
+            "ml_model",
+            "description_similarity"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "score": {
+          "title": "Score",
+          "type": "number"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "char_start": {
+          "title": "Char Start",
+          "type": "integer"
+        },
+        "char_end": {
+          "title": "Char End",
+          "type": "integer"
+        },
+        "detail": {
+          "title": "Detail",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source",
+        "score",
+        "text",
+        "char_start",
+        "char_end",
+        "detail"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "IOCEnrichment": {
+      "properties": {
+        "sentence": {
+          "title": "Sentence",
+          "type": "string"
+        },
+        "sentence_index": {
+          "title": "Sentence Index",
+          "type": "integer"
+        },
+        "inferred_roles": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Inferred Roles",
+          "type": "array"
+        },
+        "related_techniques": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Related Techniques",
+          "type": "array"
+        },
+        "relation_basis": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Relation Basis"
+        }
+      },
+      "required": [
+        "sentence",
+        "sentence_index",
+        "inferred_roles",
+        "related_techniques"
+      ],
+      "title": "IOCEnrichment",
+      "type": "object"
+    },
+    "IOCOut": {
+      "properties": {
+        "type": {
+          "enum": [
+            "ipv4",
+            "domain",
+            "url",
+            "md5",
+            "sha256"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value",
+          "type": "string"
+        },
+        "raw": {
+          "title": "Raw",
+          "type": "string"
+        },
+        "start": {
+          "title": "Start",
+          "type": "integer"
+        },
+        "end": {
+          "title": "End",
+          "type": "integer"
+        },
+        "context": {
+          "title": "Context",
+          "type": "string"
+        },
+        "confidence": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "defanged": {
+          "title": "Defanged",
+          "type": "boolean"
+        },
+        "flags": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Flags",
+          "type": "array"
+        },
+        "suspected_false_positive": {
+          "title": "Suspected False Positive",
+          "type": "boolean"
+        },
+        "false_positive_reasons": {
+          "items": {
+            "type": "string"
+          },
+          "title": "False Positive Reasons",
+          "type": "array"
+        },
+        "attributes": {
+          "additionalProperties": true,
+          "title": "Attributes",
+          "type": "object"
+        },
+        "occurrences": {
+          "items": {
+            "$ref": "#/$defs/Occurrence"
+          },
+          "title": "Occurrences",
+          "type": "array"
+        },
+        "count": {
+          "title": "Count",
+          "type": "integer"
+        },
+        "provenance": {
+          "additionalProperties": true,
+          "title": "Provenance",
+          "type": "object"
+        },
+        "enrichment": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/IOCEnrichment"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "type",
+        "value",
+        "raw",
+        "start",
+        "end",
+        "context",
+        "confidence",
+        "defanged",
+        "flags",
+        "suspected_false_positive",
+        "false_positive_reasons",
+        "attributes",
+        "occurrences",
+        "count",
+        "provenance"
+      ],
+      "title": "IOCOut",
+      "type": "object"
+    },
+    "MitreSuggestion": {
+      "properties": {
+        "technique_id": {
+          "title": "Technique Id",
+          "type": "string"
+        },
+        "technique_name": {
+          "title": "Technique Name",
+          "type": "string"
+        },
+        "tactics": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Tactics",
+          "type": "array"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "url": {
+          "title": "Url",
+          "type": "string"
+        },
+        "confidence": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "status": {
+          "enum": [
+            "confirmed",
+            "suggested"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "match_types": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Match Types",
+          "type": "array"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "title": "Evidence",
+          "type": "array"
+        },
+        "justification": {
+          "title": "Justification",
+          "type": "string"
+        },
+        "parent_technique_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parent Technique Id"
+        },
+        "mitre_source": {
+          "additionalProperties": true,
+          "title": "Mitre Source",
+          "type": "object"
+        }
+      },
+      "required": [
+        "technique_id",
+        "technique_name",
+        "tactics",
+        "description",
+        "url",
+        "confidence",
+        "status",
+        "match_types",
+        "evidence",
+        "justification",
+        "mitre_source"
+      ],
+      "title": "MitreSuggestion",
+      "type": "object"
+    },
+    "Occurrence": {
+      "properties": {
+        "start": {
+          "title": "Start",
+          "type": "integer"
+        },
+        "end": {
+          "title": "End",
+          "type": "integer"
+        },
+        "raw": {
+          "title": "Raw",
+          "type": "string"
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "raw"
+      ],
+      "title": "Occurrence",
+      "type": "object"
+    }
+  },
+  "description": "Output contract of ``analyze_report`` (P1 -> P4 / P2).",
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "report_id": {
+      "title": "Report Id",
+      "type": "string"
+    },
+    "predicted_category": {
+      "enum": [
+        "phishing",
+        "ransomware",
+        "malware",
+        "vulnerability_exploitation",
+        "uncertain"
+      ],
+      "title": "Predicted Category",
+      "type": "string"
+    },
+    "category_probabilities": {
+      "additionalProperties": {
+        "type": "number"
+      },
+      "title": "Category Probabilities",
+      "type": "object"
+    },
+    "classification_confidence": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Classification Confidence",
+      "type": "number"
+    },
+    "classification": {
+      "$ref": "#/$defs/ClassificationDetails"
+    },
+    "extracted_iocs": {
+      "items": {
+        "$ref": "#/$defs/IOCOut"
+      },
+      "title": "Extracted Iocs",
+      "type": "array"
+    },
+    "ioc_inconsistencies": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Ioc Inconsistencies",
+      "type": "array"
+    },
+    "ioc_clusters": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Ioc Clusters",
+      "type": "array"
+    },
+    "mitre_suggestions": {
+      "items": {
+        "$ref": "#/$defs/MitreSuggestion"
+      },
+      "title": "Mitre Suggestions",
+      "type": "array"
+    },
+    "explanations": {
+      "additionalProperties": true,
+      "title": "Explanations",
+      "type": "object"
+    },
+    "model_metadata": {
+      "additionalProperties": true,
+      "title": "Model Metadata",
+      "type": "object"
+    },
+    "analysis_metadata": {
+      "additionalProperties": true,
+      "title": "Analysis Metadata",
+      "type": "object"
+    }
+  },
+  "required": [
+    "report_id",
+    "predicted_category",
+    "category_probabilities",
+    "classification_confidence",
+    "classification",
+    "extracted_iocs",
+    "ioc_inconsistencies",
+    "ioc_clusters",
+    "mitre_suggestions",
+    "explanations",
+    "model_metadata",
+    "analysis_metadata"
+  ],
+  "title": "AnalysisResult",
+  "type": "object"
+}

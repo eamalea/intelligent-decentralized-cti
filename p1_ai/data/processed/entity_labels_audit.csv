@@ -1,0 +1,1216 @@
+attack_id,name,type,category,annotation_status,rule,evidence
+C0001,Frankenstein,campaign,,not_software,only malware objects carry a software label,{}
+C0002,Night Dragon,campaign,,not_software,only malware objects carry a software label,{}
+C0004,CostaRicto,campaign,,not_software,only malware objects carry a software label,{}
+C0005,Operation Spalax,campaign,,not_software,only malware objects carry a software label,{}
+C0006,Operation Honeybee,campaign,,not_software,only malware objects carry a software label,{}
+C0007,FunnyDream,campaign,,not_software,only malware objects carry a software label,{}
+C0010,C0010,campaign,,not_software,only malware objects carry a software label,{}
+C0011,C0011,campaign,,not_software,only malware objects carry a software label,{}
+C0012,Operation CuckooBees,campaign,,not_software,only malware objects carry a software label,{}
+C0013,Operation Sharpshooter,campaign,,not_software,only malware objects carry a software label,{}
+C0014,Operation Wocao,campaign,,not_software,only malware objects carry a software label,{}
+C0015,C0015,campaign,,not_software,only malware objects carry a software label,{}
+C0016,Operation Dust Storm,campaign,,not_software,only malware objects carry a software label,{}
+C0017,C0017,campaign,,not_software,only malware objects carry a software label,{}
+C0018,C0018,campaign,,not_software,only malware objects carry a software label,{}
+C0020,Maroochy Water Breach,campaign,,not_software,only malware objects carry a software label,{}
+C0021,C0021,campaign,,not_software,only malware objects carry a software label,{}
+C0022,Operation Dream Job,campaign,,not_software,only malware objects carry a software label,{}
+C0023,Operation Ghost,campaign,,not_software,only malware objects carry a software label,{}
+C0024,SolarWinds Compromise,campaign,,not_software,only malware objects carry a software label,{}
+C0025,2016 Ukraine Electric Power Attack,campaign,,not_software,only malware objects carry a software label,{}
+C0026,C0026,campaign,,not_software,only malware objects carry a software label,{}
+C0027,C0027,campaign,,not_software,only malware objects carry a software label,{}
+C0028,2015 Ukraine Electric Power Attack,campaign,,not_software,only malware objects carry a software label,{}
+C0029,Cutting Edge,campaign,,not_software,only malware objects carry a software label,{}
+C0030,Triton Safety Instrumented System Attack,campaign,,not_software,only malware objects carry a software label,{}
+C0031,Unitronics Defacement Campaign,campaign,,not_software,only malware objects carry a software label,{}
+C0032,C0032,campaign,,not_software,only malware objects carry a software label,{}
+C0033,C0033,campaign,,not_software,only malware objects carry a software label,{}
+C0034,2022 Ukraine Electric Power Attack,campaign,,not_software,only malware objects carry a software label,{}
+C0035,KV Botnet Activity,campaign,,not_software,only malware objects carry a software label,{}
+C0036,Pikabot Distribution February 2024,campaign,,not_software,only malware objects carry a software label,{}
+C0037,Water Curupira Pikabot Distribution,campaign,,not_software,only malware objects carry a software label,{}
+C0038,HomeLand Justice,campaign,,not_software,only malware objects carry a software label,{}
+C0039,Versa Director Zero Day Exploitation,campaign,,not_software,only malware objects carry a software label,{}
+C0040,APT41 DUST,campaign,,not_software,only malware objects carry a software label,{}
+C0041,FrostyGoop Incident,campaign,,not_software,only malware objects carry a software label,{}
+C0042,Outer Space,campaign,,not_software,only malware objects carry a software label,{}
+C0043,Indian Critical Infrastructure Intrusions,campaign,,not_software,only malware objects carry a software label,{}
+C0044,Juicy Mix,campaign,,not_software,only malware objects carry a software label,{}
+C0045,ShadowRay,campaign,,not_software,only malware objects carry a software label,{}
+C0046,ArcaneDoor,campaign,,not_software,only malware objects carry a software label,{}
+C0047,RedDelta Modified PlugX Infection Chain Operations,campaign,,not_software,only malware objects carry a software label,{}
+C0048,Operation MidnightEclipse,campaign,,not_software,only malware objects carry a software label,{}
+C0049,Leviathan Australian Intrusions,campaign,,not_software,only malware objects carry a software label,{}
+C0050,J-magic Campaign,campaign,,not_software,only malware objects carry a software label,{}
+C0051,APT28 Nearest Neighbor Campaign,campaign,,not_software,only malware objects carry a software label,{}
+C0052,SPACEHOP Activity,campaign,,not_software,only malware objects carry a software label,{}
+C0053,FLORAHOX Activity,campaign,,not_software,only malware objects carry a software label,{}
+C0054,Operation Triangulation,campaign,,not_software,only malware objects carry a software label,{}
+C0055,Quad7 Activity,campaign,,not_software,only malware objects carry a software label,{}
+C0056,RedPenguin,campaign,,not_software,only malware objects carry a software label,{}
+C0057,3CX Supply Chain Attack,campaign,,not_software,only malware objects carry a software label,{}
+C0058,SharePoint ToolShell Exploitation,campaign,,not_software,only malware objects carry a software label,{}
+C0059,Salesforce Data Exfiltration,campaign,,not_software,only malware objects carry a software label,{}
+C0060,Operation AkaiRyū,campaign,,not_software,only malware objects carry a software label,{}
+C0061,Operation Digital Eye,campaign,,not_software,only malware objects carry a software label,{}
+C0062,Anthropic AI-orchestrated Campaign,campaign,,not_software,only malware objects carry a software label,{}
+C0063,2025 Poland Wiper Attacks,campaign,,not_software,only malware objects carry a software label,{}
+C0064,AI-Assisted Breach of Mexico's Government Infrastructure,campaign,,not_software,only malware objects carry a software label,{}
+C0066,2026 U.S. Water Utilities Attacks,campaign,,not_software,only malware objects carry a software label,{}
+G0001,Axiom,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0002,Moafee,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0003,Cleaver,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0004,Ke3chang,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0005,APT12,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0006,APT1,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0007,APT28,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0008,Carbanak,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0009,Deep Panda,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0010,Turla,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0011,PittyTiger,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0012,Darkhotel,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0013,APT30,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0016,APT29,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0017,DragonOK,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0018,admin@338,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0019,Naikon,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0020,Equation,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0021,Molerats,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0022,APT3,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0023,APT16,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0024,Putter Panda,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0025,APT17,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0026,APT18,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0027,Threat Group-3390,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0028,Threat Group-1314,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0029,Scarlet Mimic,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0030,Lotus Blossom,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0032,Lazarus Group,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0033,Poseidon Group,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0034,Sandworm Team,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0035,Dragonfly,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0036,GCMAN,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0037,FIN6,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0038,Stealth Falcon,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0039,Suckfly,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0040,Patchwork,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0041,Strider,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0043,Group5,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0044,Winnti Group,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0045,menuPass,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0046,FIN7,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0047,Gamaredon Group,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0048,RTM,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0049,OilRig,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0050,APT32,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0051,FIN10,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0052,CopyKittens,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0053,FIN5,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0054,Sowbug,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0055,NEODYMIUM,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0056,PROMETHIUM,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0059,Magic Hound,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0060,BRONZE BUTLER,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0061,FIN8,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0062,TA459,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0063,BlackOasis,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0064,APT33,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0065,Leviathan,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0066,Elderwood,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0067,APT37,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0068,PLATINUM,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0069,MuddyWater,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0070,Dark Caracal,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0071,Orangeworm,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0073,APT19,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0075,Rancor,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0076,Thrip,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0077,Leafminer,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0078,Gorgon Group,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0079,DarkHydrus,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0080,Cobalt Group,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0081,Tropic Trooper,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0082,APT38,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0083,SilverTerrier,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0084,Gallmaker,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0085,FIN4,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0087,APT39,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0088,TEMP.Veles,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0089,The White Company,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0090,WIRTE,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0091,Silence,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0092,TA505,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0093,GALLIUM,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0094,Kimsuky,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0095,Machete,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0096,APT41,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0097,Bouncing Golf,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0098,BlackTech,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0099,APT-C-36,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0100,Inception,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0102,Wizard Spider,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0103,Mofang,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0105,DarkVishnya,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0106,Rocke,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0107,Whitefly,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0108,Blue Mockingbird,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0112,Windshift,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0114,Chimera,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0115,GOLD SOUTHFIELD,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0117,Fox Kitten,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0119,Indrik Spider,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0120,Evilnum,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0121,Sidewinder,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0122,Silent Librarian,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0123,Volatile Cedar,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0124,Windigo,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0125,HAFNIUM,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0126,Higaisa,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0127,TA551,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0128,ZIRCONIUM,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0129,Mustang Panda,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0130,Ajax Security Team,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0131,Tonto Team,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0133,Nomadic Octopus,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0134,Transparent Tribe,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0135,BackdoorDiplomacy,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0136,IndigoZebra,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0137,Ferocious Kitten,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0138,Andariel,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0139,TeamTNT,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0140,LazyScripter,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0142,Confucius,intrusion-set,,not_software,only malware objects carry a software label,{}
+G0143,Aquatic Panda,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1000,ALLANITE,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1001,HEXANE,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1002,BITTER,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1003,Ember Bear,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1004,LAPSUS$,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1005,POLONIUM,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1006,Earth Lusca,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1007,Aoqin Dragon,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1008,SideCopy,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1009,Moses Staff,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1011,EXOTIC LILY,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1012,CURIUM,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1013,Metador,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1014,LuminousMoth,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1015,Scattered Spider,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1016,FIN13,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1017,Volt Typhoon,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1018,TA2541,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1019,MoustachedBouncer,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1020,Mustard Tempest,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1021,Cinnamon Tempest,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1022,ToddyCat,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1023,APT5,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1024,Akira,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1026,Malteiro,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1027,CyberAv3ngers,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1028,APT-C-23,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1029,UNC788,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1030,Agrius,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1031,Saint Bear,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1032,INC Ransom,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1033,Star Blizzard,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1034,Daggerfly,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1035,Winter Vivern,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1036,Moonstone Sleet,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1037,TA577,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1038,TA578,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1039,RedCurl,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1040,Play,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1041,Sea Turtle,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1042,RedEcho,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1043,BlackByte,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1044,APT42,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1045,Salt Typhoon,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1046,Storm-1811,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1047,Velvet Ant,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1048,UNC3886,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1049,AppleJeus,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1050,Water Galura,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1051,Medusa Group,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1052,Contagious Interview,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1053,Storm-0501,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1054,MirrorFace,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1055,VOID MANTICORE,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1056,TeamPCP,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1057,ShinyHunters,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1058,The Gentlemen,intrusion-set,,not_software,only malware objects carry a software label,{}
+G1059,NIMBUS MANTICORE,intrusion-set,,not_software,only malware objects carry a software label,{}
+S0001,Trojan.Mebromi,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0002,Mimikatz,tool,,not_software,only malware objects carry a software label,{}
+S0003,RIPTIDE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0004,TinyZBot,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0005,Windows Credential Editor,tool,,not_software,only malware objects carry a software label,{}
+S0006,pwdump,tool,,not_software,only malware objects carry a software label,{}
+S0007,Skeleton Key,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0008,gsecdump,tool,,not_software,only malware objects carry a software label,{}
+S0009,Hikit,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0010,Lurid,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0011,Taidoor,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0012,PoisonIvy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0013,PlugX,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0014,BS2005,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0015,Ixeshe,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0016,P2P ZeuS,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0017,BISCUIT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0018,Sykipot,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0019,Regin,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0020,China Chopper,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0021,Derusbi,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0022,Uroburos,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0023,CHOPSTICK,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0024,Dyre,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0025,CALENDAR,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0026,GLOOXMAIL,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0027,Zeroaccess,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0028,SHIPSHAPE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0029,PsExec,tool,,not_software,only malware objects carry a software label,{}
+S0030,Carbanak,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0031,BACKSPACE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0032,gh0st RAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0033,NetTraveler,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0034,NETEAGLE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0035,SPACESHIP,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0036,FLASHFLOOD,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0037,HAMMERTOSS,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0038,Duqu,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0039,Net,tool,,not_software,only malware objects carry a software label,{}
+S0040,HTRAN,tool,,not_software,only malware objects carry a software label,{}
+S0041,Wiper,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0042,LOWBALL,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0043,BUBBLEWRAP,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0044,JHUHUGIT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0045,ADVSTORESHELL,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0046,CozyCar,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0047,Hacking Team UEFI Rootkit,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0048,PinchDuke,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0049,GeminiDuke,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0050,CosmicDuke,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0051,MiniDuke,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0052,OnionDuke,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0053,SeaDuke,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0054,CloudDuke,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0055,RARSTONE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0056,Net Crawler,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0057,Tasklist,tool,,not_software,only malware objects carry a software label,{}
+S0058,SslMM,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0059,WinMM,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0060,Sys10,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0061,HDoor,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0062,DustySky,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0063,SHOTPUT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0064,ELMER,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0065,4H RAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0066,3PARA RAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0067,pngdowner,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0068,httpclient,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0069,BLACKCOFFEE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0070,HTTPBrowser,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0071,hcdLoader,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0072,OwaAuth,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0073,ASPXSpy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0074,Sakula,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0075,Reg,tool,,not_software,only malware objects carry a software label,{}
+S0076,FakeM,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0077,CallMe,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0078,Psylo,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0079,MobileOrder,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0080,Mivast,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0081,Elise,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0082,Emissary,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0083,Misdat,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0084,Mis-Type,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0085,S-Type,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0086,ZLib,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0087,Hi-Zor,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0088,Kasidet,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0089,BlackEnergy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0090,Rover,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0091,Epic,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0092,Agent.btz,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0093,Backdoor.Oldrea,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0094,Trojan.Karagany,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0095,ftp,tool,,not_software,only malware objects carry a software label,{}
+S0096,Systeminfo,tool,,not_software,only malware objects carry a software label,{}
+S0097,Ping,tool,,not_software,only malware objects carry a software label,{}
+S0098,T9000,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0099,Arp,tool,,not_software,only malware objects carry a software label,{}
+S0100,ipconfig,tool,,not_software,only malware objects carry a software label,{}
+S0101,ifconfig,tool,,not_software,only malware objects carry a software label,{}
+S0102,nbtstat,tool,,not_software,only malware objects carry a software label,{}
+S0103,route,tool,,not_software,only malware objects carry a software label,{}
+S0104,netstat,tool,,not_software,only malware objects carry a software label,{}
+S0105,dsquery,tool,,not_software,only malware objects carry a software label,{}
+S0106,cmd,tool,,not_software,only malware objects carry a software label,{}
+S0107,Cherry Picker,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0108,netsh,tool,,not_software,only malware objects carry a software label,{}
+S0109,WEBC2,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0110,at,tool,,not_software,only malware objects carry a software label,{}
+S0111,schtasks,tool,,not_software,only malware objects carry a software label,{}
+S0112,ROCKBOOT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0113,Prikormka,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0114,BOOTRASH,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0115,Crimson,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0116,UACMe,tool,,not_software,only malware objects carry a software label,{}
+S0117,XTunnel,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0118,Nidiran,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0119,Cachedump,tool,,not_software,only malware objects carry a software label,{}
+S0120,Fgdump,tool,,not_software,only malware objects carry a software label,{}
+S0121,Lslsass,tool,,not_software,only malware objects carry a software label,{}
+S0122,Pass-The-Hash Toolkit,tool,,not_software,only malware objects carry a software label,{}
+S0123,xCmd,tool,,not_software,only malware objects carry a software label,{}
+S0124,Pisloader,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0125,Remsec,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0126,ComRAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0127,BBSRAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0128,BADNEWS,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0129,AutoIt backdoor,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0130,Unknown Logger,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0131,TINYTYPHON,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0132,H1N1,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0133,Miner-C,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0134,Downdelph,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0135,HIDEDRV,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0136,USBStealer,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0137,CORESHELL,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0138,OLDBAIT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0139,PowerDuke,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0140,Shamoon,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0141,Winnti for Windows,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0142,StreamEx,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0143,Flame,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0144,ChChes,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0145,POWERSOURCE,malware,,excluded,dual_use_excluded,"{""first_sentence"": [""publicly available""]}"
+S0146,TEXTMATE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0147,Pteranodon,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0148,RTM,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0149,MoonWind,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0150,POSHSPY,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0151,HALFBAKED,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0152,EvilGrab,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0153,RedLeaves,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0154,Cobalt Strike,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0155,WINDSHIELD,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0156,KOMPROGO,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0157,SOUNDBITE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0158,PHOREAL,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0159,SNUGRIDE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0160,certutil,tool,,not_software,only malware objects carry a software label,{}
+S0161,XAgentOSX,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0162,Komplex,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0163,Janicab,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0164,TDTESS,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0165,OSInfo,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0166,RemoteCMD,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0167,Matryoshka,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0168,Gazer,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0169,RawPOS,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0170,Helminth,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0171,Felismus,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0172,Reaver,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0173,FLIPSIDE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0174,Responder,tool,,not_software,only malware objects carry a software label,{}
+S0175,meek,tool,,not_software,only malware objects carry a software label,{}
+S0176,Wingbird,malware,,excluded,dual_use_excluded,"{""first_sentence"": [""commercial software""]}"
+S0177,Power Loader,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0178,Truvasys,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0179,MimiPenguin,tool,,not_software,only malware objects carry a software label,{}
+S0180,Volgmer,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0181,FALLCHILL,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0182,FinFisher,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0183,Tor,tool,,not_software,only malware objects carry a software label,{}
+S0184,POWRUNER,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0185,SEASHARPEE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0186,DownPaper,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0187,Daserf,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0188,Starloader,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0189,ISMInjector,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0190,BITSAdmin,tool,,not_software,only malware objects carry a software label,{}
+S0191,Winexe,tool,,not_software,only malware objects carry a software label,{}
+S0192,Pupy,tool,,not_software,only malware objects carry a software label,{}
+S0193,Forfiles,tool,,not_software,only malware objects carry a software label,{}
+S0194,PowerSploit,tool,,not_software,only malware objects carry a software label,{}
+S0195,SDelete,tool,,not_software,only malware objects carry a software label,{}
+S0196,PUNCHBUGGY,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0197,PUNCHTRACK,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0198,NETWIRE,malware,,excluded,dual_use_excluded,"{""first_sentence"": [""publicly available""]}"
+S0199,TURNEDUP,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0200,Dipsind,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0201,JPIN,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0202,adbupd,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0203,Hydraq,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0204,Briba,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0205,Naid,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0206,Wiarp,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0207,Vasport,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0208,Pasam,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0210,Nerex,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0211,Linfo,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0212,CORALDECK,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0213,DOGCALL,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0214,HAPPYWORK,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0215,KARAE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0216,POORAIM,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0217,SHUTTERSPEED,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0218,SLOWDRIFT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0219,WINERACK,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0220,Chaos,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0221,Umbreon,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0222,CCBkdr,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0223,POWERSTATS,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0224,Havij,tool,,not_software,only malware objects carry a software label,{}
+S0225,sqlmap,tool,,not_software,only malware objects carry a software label,{}
+S0226,Smoke Loader,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0227,spwebmember,tool,,not_software,only malware objects carry a software label,{}
+S0228,NanHaiShu,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0229,Orz,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0230,ZeroT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0231,Invoke-PSImage,tool,,not_software,only malware objects carry a software label,{}
+S0232,HOMEFRY,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0233,MURKYTOP,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0234,Bandook,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0235,CrossRAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0236,Kwampirs,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0237,GravityRAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0238,Proxysvc,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0239,Bankshot,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0240,ROKRAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0241,RATANKBA,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0242,SynAck,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""SynAck is variant of Trojan ransomware targeting mainly English-speaking users since at least fall 2017.""]}"
+S0243,DealersChoice,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0244,Comnie,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0245,BADCALL,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0246,HARDRAIN,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0247,NavRAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0248,yty,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0249,Gold Dragon,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0250,Koadic,tool,,not_software,only malware objects carry a software label,{}
+S0251,Zebrocy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0252,Brave Prince,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0253,RunningRAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0254,PLAINTEE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0255,DDKONG,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0256,Mosquito,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0257,VERMIN,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0258,RGDoor,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0259,InnaputRAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0260,InvisiMole,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0261,Catchamas,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0262,QuasarRAT,tool,,not_software,only malware objects carry a software label,{}
+S0263,TYPEFRAME,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0264,OopsIE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0265,Kazuar,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0266,TrickBot,malware,,ambiguous,ransomware_mentioned_outside_first_sentence,{}
+S0267,FELIXROOT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0268,Bisonal,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0269,QUADAGENT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0270,RogueRobin,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0271,KEYMARBLE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0272,NDiskMonitor,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0273,Socksbot,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0274,Calisto,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0275,UPPERCUT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0276,Keydnap,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0277,FruitFly,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0278,iKitten,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0279,Proton,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0280,MirageFox,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0281,Dok,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0282,MacSpy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0283,jRAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0284,More_eggs,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0285,OldBoot,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0286,OBAD,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0287,ZergHelper,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0288,KeyRaider,malware,,ambiguous,ransomware_mentioned_outside_first_sentence,{}
+S0289,Pegasus for iOS,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0290,Gooligan,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0291,PJApps,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0292,AndroRAT,malware,,excluded,dual_use_excluded,"{""first_sentence"": [""open-source""]}"
+S0293,BrainTest,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0294,ShiftyBug,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0295,RCSAndroid,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0297,XcodeGhost,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0298,Xbot,tool,,not_software,only malware objects carry a software label,{}
+S0299,NotCompatible,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0300,DressCode,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0301,Dendroid,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0302,Twitoor,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0303,MazarBOT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0304,Android/Chuli.A,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0305,SpyNote RAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0306,Trojan-SMS.AndroidOS.FakeInst.a,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0307,Trojan-SMS.AndroidOS.Agent.ao,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0308,Trojan-SMS.AndroidOS.OpFake.a,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0309,Adups,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0310,ANDROIDOS_ANSERVER.A,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0311,YiSpecter,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0312,WireLurker,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0313,RuMMS,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0314,X-Agent for Android,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0315,DualToy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0316,Pegasus for Android,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0318,XLoader for Android,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0319,Allwinner,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0320,DroidJack,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0321,HummingWhale,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0322,HummingBad,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0323,Charger,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0324,SpyDealer,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0325,Judy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0326,RedDrop,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0327,Skygofree,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0328,Stealth Mango,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0329,Tangelo,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0330,Zeus Panda,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0331,Agent Tesla,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0332,Remcos,tool,,not_software,only malware objects carry a software label,{}
+S0333,UBoatRAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0334,DarkComet,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0335,Carbon,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0336,NanoCore,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0337,BadPatch,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0338,Cobian RAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0339,Micropsia,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0340,Octopus,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0341,Xbash,malware,,ambiguous,ransomware_mentioned_outside_first_sentence,{}
+S0342,GreyEnergy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0343,Exaramel for Windows,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0344,Azorult,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0345,Seasalt,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0346,OceanSalt,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0347,AuditCred,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0348,Cardinal RAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0349,LaZagne,tool,,not_software,only malware objects carry a software label,{}
+S0350,zwShell,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0351,Cannon,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0352,OSX_OCEANLOTUS.D,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0353,NOKKI,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0354,Denis,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0355,Final1stspy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0356,KONNI,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0357,Impacket,tool,,not_software,only malware objects carry a software label,{}
+S0358,Ruler,tool,,not_software,only malware objects carry a software label,{}
+S0359,Nltest,tool,,not_software,only malware objects carry a software label,{}
+S0360,BONDUPDATER,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0361,Expand,tool,,not_software,only malware objects carry a software label,{}
+S0362,Linux Rabbit,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0363,Empire,tool,,not_software,only malware objects carry a software label,{}
+S0364,RawDisk,tool,,not_software,only malware objects carry a software label,{}
+S0365,Olympic Destroyer,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0366,WannaCry,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""WannaCry is ransomware that was first seen in a global attack during May 2017, which affected more than 150 countries.""]}"
+S0367,Emotet,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0368,NotPetya,malware,,ambiguous,ransomware_mentioned_outside_first_sentence,{}
+S0369,CoinTicker,malware,,excluded,dual_use_excluded,"{""first_sentence"": [""open source""]}"
+S0370,SamSam,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""SamSam is ransomware that appeared in early 2016.""]}"
+S0371,POWERTON,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0372,LockerGoga,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""LockerGoga is ransomware that was first reported in January 2019, and has been tied to various attacks on European companies, including industrial and manufacturing firms.""]}"
+S0373,Astaroth,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0374,SpeakUp,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0375,Remexi,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0376,HOPLIGHT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0377,Ebury,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0378,PoshC2,tool,,not_software,only malware objects carry a software label,{}
+S0379,Revenge RAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0380,StoneDrill,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0381,FlawedAmmyy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0382,ServHelper,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0383,FlawedGrace,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0384,Dridex,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0385,njRAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0386,Ursnif,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0387,KeyBoy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0388,YAHOYAH,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0389,JCry,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""JCry is ransomware written in Go.""]}"
+S0390,SQLRat,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0391,HAWKBALL,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0393,PowerStallion,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0394,HiddenWasp,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0395,LightNeuron,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0396,EvilBunny,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0397,LoJax,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0398,HyperBro,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0399,Pallas,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0400,RobbinHood,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""RobbinHood is ransomware that was first observed being used in an attack against the Baltimore city government's computer network.""]}"
+S0401,Exaramel for Linux,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0402,OSX/Shlayer,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0403,Riltok,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0404,esentutl,tool,,not_software,only malware objects carry a software label,{}
+S0405,Exodus,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0406,Gustuff,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0407,Monokle,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0408,FlexiSpy,tool,,not_software,only malware objects carry a software label,{}
+S0409,Machete,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0410,Fysbis,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0411,Rotexy,malware,,ambiguous,ransomware_mentioned_outside_first_sentence,{}
+S0412,ZxShell,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0413,MailSniper,tool,,not_software,only malware objects carry a software label,{}
+S0414,BabyShark,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0415,BOOSTWRITE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0416,RDFSNIFFER,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0417,GRIFFON,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0418,ViceLeaker,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0419,SimBad,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0420,Dvmap,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0421,GolfSpy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0422,Anubis,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0423,Ginp,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0424,Triada,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0425,Corona Updates,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0426,Concipit1248,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0427,TrickMo,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0428,PoetRAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0430,Winnti for Linux,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0431,HotCroissant,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0432,Bread,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0433,Rifdoor,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0434,Imminent Monitor,tool,,not_software,only malware objects carry a software label,{}
+S0435,PLEAD,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0436,TSCookie,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0437,Kivars,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0438,Attor,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0439,Okrum,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0440,Agent Smith,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0441,PowerShower,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0442,VBShower,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0443,MESSAGETAP,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0444,ShimRat,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0445,ShimRatReporter,tool,,not_software,only malware objects carry a software label,{}
+S0446,Ryuk,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Ryuk is a ransomware designed to target enterprise environments that has been used in attacks since at least 2018.""]}"
+S0447,Lokibot,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0448,Rising Sun,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0449,Maze,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Maze ransomware, previously known as \""ChaCha\"", was discovered in May 2019.""]}"
+S0450,SHARPSTATS,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0451,LoudMiner,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0452,USBferry,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0453,Pony,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0454,Cadelspy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0455,Metamorfo,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0456,Aria-body,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0457,Netwalker,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Netwalker is fileless ransomware written in PowerShell and executed directly in memory.""]}"
+S0458,Ramsay,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0459,MechaFlounder,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0460,Get2,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0461,SDBbot,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0462,CARROTBAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0463,INSOMNIA,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0464,SYSCON,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0465,CARROTBALL,tool,,not_software,only malware objects carry a software label,{}
+S0466,WindTail,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0467,TajMahal,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0468,Skidmap,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0469,ABK,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0470,BBK,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0471,build_downer,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0472,down_new,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0473,Avenger,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0475,BackConfig,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0476,Valak,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0477,Goopy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0478,EventBot,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0479,DEFENSOR ID,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0480,Cerberus,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0481,Ragnar Locker,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Ragnar Locker is a ransomware that has been in use since at least December 2019.""]}"
+S0482,Bundlore,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0483,IcedID,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0484,Carberp,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0485,Mandrake,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0486,Bonadan,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0487,Kessel,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0488,CrackMapExec,tool,,not_software,only malware objects carry a software label,{}
+S0489,WolfRAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0490,XLoader for iOS,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0491,StrongPity,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0492,CookieMiner,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0493,GoldenSpy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0494,Zen,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0495,RDAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0496,REvil,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""REvil is a ransomware family that has been linked to the GOLD SOUTHFIELD group and operated as ransomware-as-a-service (RaaS) since at least April 2019.""]}"
+S0497,Dacls,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0498,Cryptoistic,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0499,Hancitor,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0500,MCMD,tool,,not_software,only malware objects carry a software label,{}
+S0501,PipeMon,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0502,Drovorub,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0503,FrameworkPOS,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0504,Anchor,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0505,Desert Scorpion,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0506,ViperRAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0507,eSurv,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0508,ngrok,tool,,not_software,only malware objects carry a software label,{}
+S0509,FakeSpy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0511,RegDuke,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0512,FatDuke,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0513,LiteDuke,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0514,WellMess,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0515,WellMail,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0516,SoreFang,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0517,Pillowmint,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0518,PolyglotDuke,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0519,SYNful Knock,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0520,BLINDINGCAN,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0521,BloodHound,tool,,not_software,only malware objects carry a software label,{}
+S0522,Exobot,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0524,AndroidOS/MalLocker.B,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""AndroidOS/MalLocker.B is a variant of a ransomware family targeting Android devices.""]}"
+S0525,Android/AdDisplay.Ashas,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0526,KGH_SPY,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0527,CSPY Downloader,tool,,not_software,only malware objects carry a software label,{}
+S0528,Javali,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0529,CarbonSteal,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0530,Melcoz,malware,,excluded,dual_use_excluded,"{""first_sentence"": [""open source""]}"
+S0531,Grandoreiro,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0532,Lucifer,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0533,SLOTHFULMEDIA,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0534,Bazar,malware,,ambiguous,ransomware_mentioned_outside_first_sentence,{}
+S0535,Golden Cup,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0536,GPlayed,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0537,HyperStack,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0538,Crutch,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0539,Red Alert 2.0,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0540,Asacub,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0543,Spark,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0544,HenBox,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0545,TERRACOTTA,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0546,SharpStage,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0547,DropBook,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0549,SilkBean,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0550,DoubleAgent,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0551,GoldenEagle,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0552,AdFind,tool,,not_software,only malware objects carry a software label,{}
+S0553,MoleNet,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0554,Egregor,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Egregor is a Ransomware-as-a-Service (RaaS) tool that was first observed in September 2020.""]}"
+S0555,CHEMISTGAMES,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0556,Pay2Key,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Pay2Key is a ransomware written in C++ that has been used by Fox Kitten since at least July 2020 including campaigns against Israeli companies.""]}"
+S0558,Tiktok Pro,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0559,SUNBURST,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0560,TEARDROP,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0561,GuLoader,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0562,SUNSPOT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0564,BlackMould,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0565,Raindrop,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0567,Dtrack,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0568,EVILNUM,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0569,Explosive,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0570,BitPaymer,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""BitPaymer is a ransomware variant first observed in August 2017 targeting hospitals in the U.K.""]}"
+S0572,Caterpillar WebShell,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0574,BendyBear,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0575,Conti,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Conti is a Ransomware-as-a-Service (RaaS) that was first observed in December 2019.""]}"
+S0576,MegaCortex,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""MegaCortex is ransomware that first appeared in May 2019.""]}"
+S0577,FrozenCell,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0578,SUPERNOVA,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0579,Waterbear,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0581,IronNetInjector,tool,,not_software,only malware objects carry a software label,{}
+S0582,LookBack,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0583,Pysa,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Pysa is a ransomware that was first used in October 2018 and has been seen to target particularly high-value finance, government and healthcare organizations.""]}"
+S0584,AppleJeus,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0585,Kerrdown,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0586,TAINTEDSCRIBE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0587,Penquin,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0588,GoldMax,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0589,Sibot,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0590,NBTscan,tool,,not_software,only malware objects carry a software label,{}
+S0591,ConnectWise,tool,,not_software,only malware objects carry a software label,{}
+S0592,RemoteUtilities,tool,,not_software,only malware objects carry a software label,{}
+S0593,ECCENTRICBANDWAGON,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0594,Out1,tool,,not_software,only malware objects carry a software label,{}
+S0595,ThiefQuest,malware,,excluded,manual_override: stealer and wiper presenting itself as ransomware,"{""first_sentence"": [""ThiefQuest is a virus, data stealer, and wiper that presents itself as ransomware targeting macOS systems.""]}"
+S0596,ShadowPad,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0597,GoldFinder,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0598,P.A.S. Webshell,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0599,Kinsing,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0600,Doki,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0601,Hildegard,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0602,Circles,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0603,Stuxnet,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0604,Industroyer,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0605,EKANS,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""EKANS is ransomware variant written in Golang that first appeared in mid-December 2019 and has been used against multiple sectors, including energy, healthcare, and automotive manufacturing, which in ""]}"
+S0606,Bad Rabbit,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Bad Rabbit is a self-propagating ransomware that affected the Ukrainian transportation sector in 2017.""]}"
+S0607,KillDisk,malware,,ambiguous,ransomware_mentioned_outside_first_sentence,{}
+S0608,Conficker,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0610,SideTwist,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0611,Clop,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Clop is a ransomware family that was first observed in February 2019 and has been used against retail, transportation and logistics, education, manufacturing, engineering, automotive, energy, financia""]}"
+S0612,WastedLocker,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""WastedLocker is a ransomware family attributed to Indrik Spider that has been used since at least May 2020.""]}"
+S0613,PS1,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0614,CostaBricks,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0615,SombRAT,malware,malware,reviewed_override,manual_override: backdoor deployed alongside ransomware; not ransomware itself,"{""first_sentence"": [""SombRAT is a modular backdoor written in C++ that has been used since at least 2019 to download and execute malicious payloads, including FIVEHANDS ransomware.""]}"
+S0616,DEATHRANSOM,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""DEATHRANSOM is ransomware written in C that has been used since at least 2020, and has potential overlap with FIVEHANDS and HELLOKITTY.""]}"
+S0617,HELLOKITTY,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""HELLOKITTY is a ransomware written in C++ that shares similar code structure and functionality with DEATHRANSOM and FIVEHANDS.""]}"
+S0618,FIVEHANDS,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""FIVEHANDS is a customized version of DEATHRANSOM ransomware written in C++.""]}"
+S0622,AppleSeed,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0623,Siloscape,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0624,Ecipekac,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0625,Cuba,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Cuba is a Windows-based ransomware family that has been used against financial institutions, technology, and logistics organizations in North and South America as well as Europe since at least Decembe""]}"
+S0626,P8RAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0627,SodaMaster,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0628,FYAnti,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0629,RainyDay,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0630,Nebulae,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0631,Chaes,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0632,GrimAgent,malware,malware,reviewed_override,manual_override: backdoor used before Ryuk deployment; not ransomware itself,"{""first_sentence"": [""GrimAgent is a backdoor that has been used before the deployment of Ryuk ransomware since at least 2020; it is likely used by FIN6 and Wizard Spider.""]}"
+S0633,Sliver,tool,,not_software,only malware objects carry a software label,{}
+S0634,EnvyScout,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0635,BoomBox,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0636,VaporRage,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0637,NativeZone,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0638,Babuk,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Babuk is a Ransomware-as-a-service (RaaS) malware that has been used since at least 2021.""]}"
+S0639,Seth-Locker,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Seth-Locker is a ransomware with some remote control capabilities that has been in use since at least 2021.""]}"
+S0640,Avaddon,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Avaddon is ransomware written in C++ that has been offered as Ransomware-as-a-Service (RaaS) since at least June 2020.""]}"
+S0641,Kobalos,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0642,BADFLICK,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0643,Peppy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0644,ObliqueRAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0645,Wevtutil,tool,,not_software,only malware objects carry a software label,{}
+S0646,SpicyOmelette,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0647,Turian,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0648,JSS Loader,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0649,SMOKEDHAM,malware,malware,reviewed_override,manual_override: backdoor used by a ransomware affiliate; not ransomware itself,"{""first_sentence"": [""SMOKEDHAM is a Powershell-based .NET backdoor that was first reported in May 2021; it has been used by at least one ransomware-as-a-service affiliate.""]}"
+S0650,QakBot,malware,,ambiguous,ransomware_mentioned_outside_first_sentence,{}
+S0651,BoxCaon,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0652,MarkiRAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0653,xCaon,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0654,ProLock,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""ProLock is a ransomware strain that has been used in Big Game Hunting (BGH) operations since at least 2020, often obtaining initial access with QakBot.""]}"
+S0655,BusyGasper,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0657,BLUELIGHT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0658,XCSSET,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0659,Diavol,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Diavol is a ransomware variant first observed in June 2021 that is capable of prioritizing file types to encrypt based on a pre-configured list of extensions defined by the attacker.""]}"
+S0660,Clambling,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0661,FoggyWeb,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0662,RCSession,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0663,SysUpdate,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0664,Pandora,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0665,ThreatNeedle,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0666,Gelsemium,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0667,Chrommme,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0668,TinyTurla,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0669,KOCTOPUS,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0670,WarzoneRAT,malware,,excluded,dual_use_excluded,"{""first_sentence"": [""publicly available""]}"
+S0671,Tomiris,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0672,Zox,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0673,DarkWatchman,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0674,CharmPower,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0677,AADInternals,tool,,not_software,only malware objects carry a software label,{}
+S0678,Torisma,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0679,Ferocious,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0680,LitePower,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0681,Lizar,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0682,TrailBlazer,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0683,Peirates,tool,,not_software,only malware objects carry a software label,{}
+S0684,ROADTools,tool,,not_software,only malware objects carry a software label,{}
+S0685,PowerPunch,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0686,QuietSieve,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0687,Cyclops Blink,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0688,Meteor,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0689,WhisperGate,malware,malware,reviewed_override,manual_override: wiper designed to look like ransomware; no recovery or ransom objective,"{""first_sentence"": [""WhisperGate is a multi-stage wiper designed to look like ransomware that has been used against multiple government, non-profit, and information technology organizations in Ukraine since at least Janua""]}"
+S0690,Green Lambert,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0691,Neoichor,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0692,SILENTTRINITY,tool,,not_software,only malware objects carry a software label,{}
+S0693,CaddyWiper,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0694,DRATzarus,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0695,Donut,tool,,not_software,only malware objects carry a software label,{}
+S0696,Flagpro,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0697,HermeticWiper,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0698,HermeticWizard,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S0699,Mythic,tool,,not_software,only malware objects carry a software label,{}
+S1000,ACAD/Medre.A,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1006,PLC-Blaster,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1009,Triton,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1010,VPNFilter,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1011,Tarrask,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1012,PowerLess,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1013,ZxxZ,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1014,DanBot,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1015,Milan,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1016,MacMa,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1017,OutSteel,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1018,Saint Bot,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1019,Shark,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1020,Kevin,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1021,DnsSystem,malware,,excluded,dual_use_excluded,"{""first_sentence"": [""open source""]}"
+S1022,IceApple,malware,,excluded,dual_use_excluded,"{""first_sentence"": [""post-exploitation framework""]}"
+S1023,CreepyDrive,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1024,CreepySnail,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1025,Amadey,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1026,Mongall,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1027,Heyoka Backdoor,malware,,excluded,dual_use_excluded,"{""first_sentence"": [""open source""]}"
+S1028,Action RAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1029,AuTo Stealer,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1030,Squirrelwaffle,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1031,PingPull,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1032,PyDCrypt,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1033,DCSrv,malware,,ambiguous,ransomware_mentioned_outside_first_sentence,{}
+S1034,StrifeWater,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1035,Small Sieve,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1037,STARWHALE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1039,Bumblebee,malware,,ambiguous,ransomware_mentioned_outside_first_sentence,{}
+S1040,Rclone,tool,,not_software,only malware objects carry a software label,{}
+S1041,Chinoxy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1042,SUGARDUMP,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1043,ccf32,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1044,FunnyDream,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1045,INCONTROLLER,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1046,PowGoop,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1047,Mori,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1048,macOS.OSAMiner,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1049,SUGARUSH,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1050,PcShare,tool,,not_software,only malware objects carry a software label,{}
+S1051,KEYPLUG,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1052,DEADEYE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1053,AvosLocker,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""AvosLocker is ransomware written in C++ that has been offered via the Ransomware-as-a-Service (RaaS) model.""]}"
+S1054,Drinik,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1055,SharkBot,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1056,TianySpy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1058,Prestige,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Prestige ransomware has been used by Sandworm Team since at least March 2022, including against transportation and related logistics industries in Ukraine and Poland in October 2022.""]}"
+S1059,metaMain,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1060,Mafalda,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1061,AbstractEmu,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1062,S.O.V.A.,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1063,Brute Ratel C4,tool,,not_software,only malware objects carry a software label,{}
+S1064,SVCReady,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1065,Woody RAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1066,DarkTortilla,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1067,FluBot,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1068,BlackCat,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""BlackCat is ransomware written in Rust that has been offered via the Ransomware-as-a-Service (RaaS) model.""]}"
+S1069,TangleBot,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1070,Black Basta,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Black Basta is ransomware written in C++ that has been offered within the ransomware-as-a-service (RaaS) model since at least April 2022; there are variants that target Windows and VMWare ESXi servers""]}"
+S1071,Rubeus,tool,,not_software,only malware objects carry a software label,{}
+S1072,Industroyer2,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1073,Royal,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Royal is ransomware that first appeared in early 2022; a version that also targets ESXi servers was later observed in February 2023.""]}"
+S1074,ANDROMEDA,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1075,KOPILUWAK,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1076,QUIETCANARY,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1077,Hornbill,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1078,RotaJakiro,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1079,BOULDSPY,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1080,Fakecalls,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1081,BADHATCH,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1082,Sunbird,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1083,Chameleon,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1084,QUIETEXIT,malware,,excluded,dual_use_excluded,"{""first_sentence"": [""open-source""]}"
+S1085,Sardonic,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1086,Snip3,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1087,AsyncRAT,tool,,not_software,only malware objects carry a software label,{}
+S1088,Disco,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1089,SharpDisco,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1090,NightClub,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1091,Pacu,tool,,not_software,only malware objects carry a software label,{}
+S1092,Escobar,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1093,FlyTrap,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1094,BRATA,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1095,AhRat,malware,,excluded,dual_use_excluded,"{""first_sentence"": [""open-source""]}"
+S1096,Cheerscrypt,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Cheerscrypt is a ransomware that was developed by Cinnamon Tempest and has been used in attacks against ESXi and Windows environments since at least 2022.""]}"
+S1097,HUI Loader,malware,,ambiguous,ransomware_mentioned_outside_first_sentence,{}
+S1099,Samurai,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1100,Ninja,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1101,LoFiSe,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1102,Pcexter,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1103,FlixOnline,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1104,SLOWPULSE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1105,COATHANGER,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1106,NGLite,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1107,NKAbuse,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1108,PULSECHECK,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1109,PACEMAKER,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1110,SLIGHTPULSE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1111,DarkGate,malware,,ambiguous,ransomware_mentioned_outside_first_sentence,{}
+S1112,STEADYPULSE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1113,RAPIDPULSE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1114,ZIPLINE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1115,WIREFIRE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1116,WARPWIRE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1117,GLASSTOKEN,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1118,BUSHWALK,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1119,LIGHTWIRE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1120,FRAMESTING,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1121,LITTLELAMB.WOOLTEA,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1122,Mispadu,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1123,PITSTOP,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1124,SocGholish,malware,,ambiguous,ransomware_mentioned_outside_first_sentence,{}
+S1125,AcidRain,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1126,Phenakite,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1128,HilalRAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1129,Akira,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Akira ransomware, written in C++, is most prominently (but not exclusively) associated with the ransomware-as-a-service entity Akira.""]}"
+S1130,Raspberry Robin,malware,,ambiguous,ransomware_mentioned_outside_first_sentence,{}
+S1131,NPPSPY,tool,,not_software,only malware objects carry a software label,{}
+S1132,IPsec Helper,malware,,ambiguous,ransomware_mentioned_outside_first_sentence,{}
+S1133,Apostle,malware,,excluded,manual_override: functioned both as a wiper and as ransomware,"{""first_sentence"": [""Apostle is malware that has functioned as both a wiper and, in more recent versions, as ransomware.""]}"
+S1134,DEADWOOD,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1135,MultiLayer Wiper,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1136,BFG Agonizer,malware,,excluded,dual_use_excluded,"{""first_sentence"": [""open-source""]}"
+S1137,Moneybird,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Moneybird is a ransomware variant written in C++ associated with Agrius operations.""]}"
+S1138,Gootloader,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1139,INC Ransomware,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""INC Ransomware is a ransomware strain that has been used by the INC Ransom group since at least 2023 against multiple industry sectors worldwide.""]}"
+S1140,Spica,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1141,LunarWeb,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1142,LunarMail,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1143,LunarLoader,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1144,FRP,tool,,not_software,only malware objects carry a software label,{}
+S1145,Pikabot,malware,,ambiguous,ransomware_mentioned_outside_first_sentence,{}
+S1146,MgBot,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1147,Nightdoor,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1148,Raccoon Stealer,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1149,CHIMNEYSWEEP,malware,malware,reviewed_override,manual_override: backdoor deployed along with ROADSWEEP ransomware; not ransomware itself,"{""first_sentence"": [""CHIMNEYSWEEP is a backdoor malware that was deployed during HomeLand Justice along with ROADSWEEP ransomware, and has been used to target Farsi and Arabic speakers since at least 2012.""]}"
+S1150,ROADSWEEP,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""ROADSWEEP is a ransomware that was deployed against Albanian government networks during HomeLand Justice along with the CHIMNEYSWEEP backdoor.""]}"
+S1151,ZeroCleare,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1152,IMAPLoader,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1153,Cuckoo Stealer,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1154,VersaMem,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1155,Covenant,tool,,not_software,only malware objects carry a software label,{}
+S1156,Manjusaka,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1157,Fuxnet,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1158,DUSTPAN,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1159,DUSTTRAP,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1160,Latrodectus,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1161,BPFDoor,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1162,Playcrypt,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Playcrypt is a ransomware that has been used by Play since at least 2022 in attacks against against the business, government, critical infrastructure, healthcare, and media sectors in North America, S""]}"
+S1163,SnappyTCP,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1164,UPSTYLE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1165,FrostyGoop,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1166,Solar,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1167,AcidPour,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1168,SampleCheck5000,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1169,Mango,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1170,ODAgent,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1171,OilCheck,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1172,OilBooster,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1173,PowerExchange,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1176,attrib,tool,,not_software,only malware objects carry a software label,{}
+S1178,ShrinkLocker,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1179,Exbyte,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1180,BlackByte Ransomware,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""BlackByte Ransomware is uniquely associated with BlackByte operations.""]}"
+S1181,BlackByte 2.0 Ransomware,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""BlackByte 2.0 Ransomware is a replacement for BlackByte Ransomware.""]}"
+S1182,MagicRAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1183,StrelaStealer,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1184,BOLDMOVE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1185,LightSpy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1186,Line Dancer,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1187,reGeorg,malware,,excluded,dual_use_excluded,"{""first_sentence"": [""open-source""]}"
+S1188,Line Runner,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1189,Neo-reGeorg,malware,,excluded,dual_use_excluded,"{""first_sentence"": [""open-source""]}"
+S1190,Kapeka,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1191,Megazord,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Megazord is a Rust-based variant of Akira ransomware that has been in use since at least August 2023 to target Windows environments.""]}"
+S1192,NICECURL,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1193,TAMECAT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1194,Akira _v2,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Akira _v2 is a Rust-based variant of Akira ransomware that has been in use since at least 2024.""]}"
+S1195,SpyC23,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1196,Troll Stealer,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1197,GoBear,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1198,Gomir,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1199,LockBit 2.0,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""LockBit 2.0 is an affiliate-based Ransomware-as-a-Service (RaaS) that has been in use since at least June 2021 as the successor to LockBit Ransomware.""]}"
+S1200,StealBit,malware,,excluded,manual_override: exfiltration tool of the LockBit programme: ransomware operation without encryption,"{""first_sentence"": [""StealBit is a data exfiltration tool that is developed and maintained by the operators of the the LockBit Ransomware-as-a-Service (RaaS) and offered to affiliates to exfiltrate data from compromised s""]}"
+S1201,TRANSLATEXT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1202,LockBit 3.0,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""LockBit 3.0 is an evolution of the LockBit Ransomware-as-a-Service (RaaS) offering with similarities to BlackMatter and BlackCat ransomware.""]}"
+S1203,J-magic,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1204,cd00r,malware,,excluded,dual_use_excluded,"{""first_sentence"": [""open-source""]}"
+S1205,cipher.exe,tool,,not_software,only malware objects carry a software label,{}
+S1206,JumbledPath,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1207,XLoader,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1208,FjordPhantom,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1209,Quick Assist,tool,,not_software,only malware objects carry a software label,{}
+S1210,Sagerunex,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1211,Hannotog,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1212,RansomHub,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""RansomHub is a ransomware-as-a-service (RaaS) offering with Windows, ESXi, Linux, and FreeBSD versions that has been in use since at least 2024 to target organizations in multiple sectors globally.""]}"
+S1213,Lumma Stealer,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1214,Android/SpyAgent,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1215,Binary Validator,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1216,TriangleDB,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1217,VIRTUALPITA,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1218,VIRTUALPIE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1219,REPTILE,malware,,excluded,dual_use_excluded,"{""first_sentence"": [""open-source""]}"
+S1220,MEDUSA,malware,,excluded,dual_use_excluded,"{""first_sentence"": [""open-source""]}"
+S1221,MOPSLED,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1222,RIFLESPINE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1223,THINCRUST,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1224,CASTLETAP,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1225,CherryBlos,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1226,BOOKWORM,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1227,StarProxy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1228,PUBLOAD,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1229,Havoc,malware,,excluded,dual_use_excluded,"{""first_sentence"": [""open-source""]}"
+S1230,HIUPAN,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1231,GodFather,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1232,SplatDropper,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1233,PAKLOG,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1234,SplatCloak,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1235,CorKLOG,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1236,CLAIMLOADER,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1237,CANONSTAGER,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1238,STATICPLUGIN,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1239,TONESHELL,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1240,RedLine Stealer,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1241,RatMilad,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1242,Qilin,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Qilin is a ransomware family operated as a ransomware-as-a-service (RaaS) that has been active since at least 2022.""]}"
+S1243,DCHSpy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1244,Medusa Ransomware,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Medusa Ransomware has been utilized in attacks since at least 2021.""]}"
+S1245,InvisibleFerret,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1246,BeaverTail,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1247,Embargo,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""Embargo is a ransomware variant written in Rust that has been active since at least May 2024.""]}"
+S1248,XORIndex Loader,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S1249,HexEval Loader,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9001,SystemBC,malware,malware,reviewed_override,manual_override: proxy/loader malware used by ransomware operators; it does not encrypt data itself,"{""first_sentence"": [""SystemBC is a malware family offered as a malware-as-a-service (MaaS) that is used to establish command and control and facilitate follow-on activity, including ransomware deployment.SystemBC executes""]}"
+S9002,Diskpart,tool,,not_software,only malware objects carry a software label,{}
+S9003,evilginx2,tool,,not_software,only malware objects carry a software label,{}
+S9004,Crocodilus,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9005,DocSwap,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9006,VajraSpy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9007,HTTPTroy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9008,Shai-Hulud,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9009,TruffleHog,tool,,not_software,only malware objects carry a software label,{}
+S9010,GlassWorm,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9011,BRUSHFIRE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9012,TRAILBLAZE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9013,DRYHOOK,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9014,PHASEJAM,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9015,BRICKSTORM,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9016,Caminho,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9017,DCRAT,tool,,not_software,only malware objects carry a software label,{}
+S9018,HeartCrypt,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9019,PureCrypter,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9020,LODEINFO,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9021,DOWNIISSA,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9022,MirrorStealer,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9023,HiddenFace,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9024,SPAWNCHIMERA,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9025,NOOPLDR,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9026,ROAMINGHOUSE,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9027,ANELLDR,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9028,PHPsert,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9029,IronWind,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9030,SameCoin,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9031,AshTag,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9032,MuddyViper,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9033,Fooder,malware,,excluded,dual_use_excluded,"{""first_sentence"": [""open-source""]}"
+S9034,Tsundere Botnet,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9035,LAMEHUG,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9036,LP-Notes,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9037,RustyWater,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9038,DynoWiper,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9039,LazyWiper,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9040,NGate,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9041,TeamPCP Cloud Stealer,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9042,CanisterWorm,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9043,Mini Shai-Hulud,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9044,Kali365,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9045,BACKUPOSINT v9.0 APEX PREDATOR,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9046,IOControl,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9048,KoSpy,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9050,Vidar,malware,,ambiguous,ransomware_mentioned_outside_first_sentence,{}
+S9051,The Gentlemen Ransomware,malware,ransomware,silver_rule_description,first_sentence_says_ransomware,"{""first_sentence"": [""The Gentlemen Ransomware is a ransomware-as-a-service (RaaS).""]}"
+S9052,MiniFast,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9053,MiniJunk,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9057,CRASHPAD,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9058,SIGHTGRAB,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9059,MiniBike,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9060,MiniBus,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9061,LIGHTRAIL,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9062,MiniBrowse,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9063,DEEPROOT,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9064,TRUSTTRAP,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9065,DCSYNCER.SLICK,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9066,POLLBLEND,malware,malware,silver_attack_type,attack_object_type_malware,{}
+S9067,TWOSTROKE,malware,malware,silver_attack_type,attack_object_type_malware,{}

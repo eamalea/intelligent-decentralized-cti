@@ -1,0 +1,381 @@
+{
+  "model": "random_forest",
+  "family": "classical_ml",
+  "train_time_s_total": 29.3162461000029,
+  "model_size_bytes": 2061645,
+  "rss_delta_mb_training": 17.96915199999998,
+  "cv": {
+    "cv": "StratifiedGroupKFold(n_splits=5) on training groups",
+    "grid": {
+      "clf__min_samples_leaf": [
+        "1",
+        "3"
+      ],
+      "clf__max_features": [
+        "sqrt",
+        "0.05"
+      ]
+    },
+    "best_params": {
+      "clf__max_features": "0.05",
+      "clf__min_samples_leaf": "3"
+    },
+    "best_cv_macro_f1": 0.9201648843492289,
+    "cv_results": [
+      {
+        "params": {
+          "clf__max_features": "sqrt",
+          "clf__min_samples_leaf": "1"
+        },
+        "mean_macro_f1": 0.911299759354877,
+        "std": 0.013412961906042492
+      },
+      {
+        "params": {
+          "clf__max_features": "sqrt",
+          "clf__min_samples_leaf": "3"
+        },
+        "mean_macro_f1": 0.9170323140666637,
+        "std": 0.01321526307672941
+      },
+      {
+        "params": {
+          "clf__max_features": "0.05",
+          "clf__min_samples_leaf": "1"
+        },
+        "mean_macro_f1": 0.912595302828666,
+        "std": 0.019704723971416534
+      },
+      {
+        "params": {
+          "clf__max_features": "0.05",
+          "clf__min_samples_leaf": "3"
+        },
+        "mean_macro_f1": 0.9201648843492289,
+        "std": 0.0191342156733447
+      }
+    ],
+    "tuning_time_s": 16.298243999990518,
+    "final_fit_time_s": 12.942806299994118,
+    "calibration": "temperature scaling (T=0.656) fitted on out-of-fold logits of the same group folds",
+    "temperature": 0.6560570376001833
+  },
+  "val": {
+    "n": 197,
+    "accuracy": 0.9289340101522843,
+    "macro_precision": 0.9451279527559056,
+    "macro_recall": 0.8714954636007267,
+    "macro_f1": 0.9045202065693869,
+    "weighted_f1": 0.9277239112722178,
+    "per_class": {
+      "phishing": {
+        "precision": 1.0,
+        "recall": 0.9090909090909091,
+        "f1": 0.9523809523809523,
+        "support": 33
+      },
+      "ransomware": {
+        "precision": 0.875,
+        "recall": 0.7368421052631579,
+        "f1": 0.8,
+        "support": 19
+      },
+      "malware": {
+        "precision": 0.905511811023622,
+        "recall": 0.9829059829059829,
+        "f1": 0.9426229508196722,
+        "support": 117
+      },
+      "vulnerability_exploitation": {
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1": 0.9230769230769231,
+        "support": 28
+      }
+    },
+    "confusion_matrix": [
+      [
+        30,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        14,
+        5,
+        0
+      ],
+      [
+        0,
+        2,
+        115,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        24
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "phishing",
+      "ransomware",
+      "malware",
+      "vulnerability_exploitation"
+    ],
+    "ece": 0.01778579357344405,
+    "brier": 0.10792644565129948,
+    "log_loss": 0.21822272449976304,
+    "inference_time_s": 0.1734364000003552,
+    "inference_ms_per_doc": 0.8803878172606864,
+    "rss_delta_mb_during_inference": 3.0638079999999945
+  },
+  "test": {
+    "n": 197,
+    "accuracy": 0.9289340101522843,
+    "macro_precision": 0.931154921358683,
+    "macro_recall": 0.8862887843151002,
+    "macro_f1": 0.9039544047283985,
+    "weighted_f1": 0.9269728924771277,
+    "per_class": {
+      "phishing": {
+        "precision": 0.9393939393939394,
+        "recall": 0.9393939393939394,
+        "f1": 0.9393939393939394,
+        "support": 33
+      },
+      "ransomware": {
+        "precision": 0.9285714285714286,
+        "recall": 0.6842105263157895,
+        "f1": 0.7878787878787878,
+        "support": 19
+      },
+      "malware": {
+        "precision": 0.9256198347107438,
+        "recall": 0.9572649572649573,
+        "f1": 0.9411764705882353,
+        "support": 117
+      },
+      "vulnerability_exploitation": {
+        "precision": 0.9310344827586207,
+        "recall": 0.9642857142857143,
+        "f1": 0.9473684210526315,
+        "support": 28
+      }
+    },
+    "confusion_matrix": [
+      [
+        31,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        13,
+        6,
+        0
+      ],
+      [
+        2,
+        1,
+        112,
+        2
+      ],
+      [
+        0,
+        0,
+        1,
+        27
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "phishing",
+      "ransomware",
+      "malware",
+      "vulnerability_exploitation"
+    ],
+    "ece": 0.023978938105176723,
+    "brier": 0.11855110743424566,
+    "log_loss": 0.215856402266995,
+    "inference_time_s": 0.16922340000746772,
+    "inference_ms_per_doc": 0.85900203049476,
+    "rss_delta_mb_during_inference": 0.7086079999999981,
+    "selective_with_val_thresholds": {
+      "min_confidence": 0.85,
+      "min_margin": 0.0,
+      "coverage": 0.8477157360406091,
+      "selective_accuracy": 0.9640718562874252,
+      "selective_macro_f1": 0.957174023455536
+    }
+  },
+  "cisa_dev": {
+    "n": 54,
+    "accuracy": 0.8148148148148148,
+    "macro_precision": 0.8053977272727273,
+    "macro_recall": 0.7410714285714286,
+    "macro_f1": 0.7408045977011494,
+    "weighted_f1": 0.8069816943380161,
+    "per_class": {
+      "phishing": {
+        "precision": 0.5,
+        "recall": 0.75,
+        "f1": 0.6,
+        "support": 4
+      },
+      "ransomware": {
+        "precision": 0.9090909090909091,
+        "recall": 0.7142857142857143,
+        "f1": 0.8,
+        "support": 14
+      },
+      "malware": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "support": 10
+      },
+      "vulnerability_exploitation": {
+        "precision": 0.8125,
+        "recall": 1.0,
+        "f1": 0.896551724137931,
+        "support": 26
+      }
+    },
+    "confusion_matrix": [
+      [
+        3,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        10,
+        0,
+        3
+      ],
+      [
+        2,
+        1,
+        5,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        26
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "phishing",
+      "ransomware",
+      "malware",
+      "vulnerability_exploitation"
+    ],
+    "ece": 0.14490571512324754,
+    "brier": 0.28342754081299965,
+    "log_loss": 0.5230293189707967,
+    "inference_time_s": 4.212579900005949,
+    "inference_ms_per_doc": 78.01073888899906,
+    "rss_delta_mb_during_inference": 2.5722880000000146,
+    "selective_with_val_thresholds": {
+      "min_confidence": 0.85,
+      "min_margin": 0.0,
+      "coverage": 0.4444444444444444,
+      "selective_accuracy": 1.0,
+      "selective_macro_f1": 0.75
+    }
+  },
+  "cisa_test": {
+    "n": 40,
+    "accuracy": 0.85,
+    "macro_precision": 0.7407051282051282,
+    "macro_recall": 0.8315217391304348,
+    "macro_f1": 0.7596207087486156,
+    "weighted_f1": 0.8506990586932446,
+    "per_class": {
+      "phishing": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "support": 2
+      },
+      "ransomware": {
+        "precision": 0.95,
+        "recall": 0.8260869565217391,
+        "f1": 0.8837209302325582,
+        "support": 23
+      },
+      "malware": {
+        "precision": 0.6666666666666666,
+        "recall": 0.5,
+        "f1": 0.5714285714285714,
+        "support": 4
+      },
+      "vulnerability_exploitation": {
+        "precision": 0.8461538461538461,
+        "recall": 1.0,
+        "f1": 0.9166666666666666,
+        "support": 11
+      }
+    },
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        19,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        11
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "phishing",
+      "ransomware",
+      "malware",
+      "vulnerability_exploitation"
+    ],
+    "ece": 0.19063263806874373,
+    "brier": 0.31484830597682273,
+    "log_loss": 0.5968883341692163,
+    "inference_time_s": 3.0682071000046562,
+    "inference_ms_per_doc": 76.7051775001164,
+    "rss_delta_mb_during_inference": 1.5482880000000137,
+    "selective_with_val_thresholds": {
+      "min_confidence": 0.85,
+      "min_margin": 0.0,
+      "coverage": 0.25,
+      "selective_accuracy": 1.0,
+      "selective_macro_f1": 0.5
+    }
+  },
+  "abstention_thresholds_from_val": {
+    "min_confidence": 0.85,
+    "min_margin": 0.0,
+    "coverage": 0.868020304568528,
+    "selective_accuracy": 0.9766081871345029,
+    "selective_macro_f1": 0.9764417989417989,
+    "rule": "max selective accuracy s.t. coverage >= 0.7",
+    "base_accuracy_no_abstention": 0.9289340101522843
+  }
+}

@@ -1,0 +1,893 @@
+{
+  "schema_version": "1.0",
+  "report_id": "demo-001",
+  "predicted_category": "uncertain",
+  "category_probabilities": {
+    "phishing": 0.03846541374033152,
+    "ransomware": 0.9278563893360394,
+    "malware": 0.03302464793359836,
+    "vulnerability_exploitation": 0.0006535489900305754
+  },
+  "classification_confidence": 0.9278563893360394,
+  "classification": {
+    "top_category": "ransomware",
+    "margin": 0.8893909755957079,
+    "normalized_entropy": 0.22521884042820706,
+    "uncertain": true,
+    "uncertainty_reasons": [
+      "top probability 0.93 < 0.950 (short_report threshold)"
+    ],
+    "members_disagree": false,
+    "member_predictions": {
+      "logreg": {
+        "category": "ransomware",
+        "probabilities": {
+          "phishing": 0.03846541374033152,
+          "ransomware": 0.9278563893360394,
+          "malware": 0.03302464793359836,
+          "vulnerability_exploitation": 0.0006535489900305754
+        }
+      }
+    },
+    "member_std_of_top_class": 0.0,
+    "fusion_method": "soft_voting"
+  },
+  "extracted_iocs": [
+    {
+      "type": "url",
+      "value": "https://update-check.net/api/v2/ping",
+      "raw": "hxxps://update-check[.]net/api/v2/ping",
+      "start": 266,
+      "end": 304,
+      "context": "victims who enabled macros executed a PowerShell loader. The loader beaconed to hxxps://update-check[.]net/api/v2/ping and to 45.137.21[.]9 over HTTPS for command and control. The operators used Mim",
+      "confidence": 1.0,
+      "defanged": true,
+      "flags": [
+        "context_cue",
+        "defanged"
+      ],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "scheme": "https",
+        "host": "update-check.net",
+        "port": null,
+        "host_type": "domain",
+        "registered_domain": "update-check.net",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 266,
+          "end": 304,
+          "raw": "hxxps://update-check[.]net/api/v2/ping"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "demo-001",
+        "source": "synthetic demo",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 266,
+        "char_end": 304
+      },
+      "enrichment": {
+        "sentence": "The loader beaconed to hxxps://update-check[.]net/api/v2/ping and to\n45.137.21[.]9 over HTTPS for command and control.",
+        "sentence_index": 1,
+        "inferred_roles": [
+          {
+            "role": "command_and_control",
+            "cue": "beaconed"
+          },
+          {
+            "role": "malware_sample",
+            "cue": "loader"
+          }
+        ],
+        "related_techniques": [
+          "T1003.001",
+          "T1021.001",
+          "T1059.001",
+          "T1059.005",
+          "T1071.001",
+          "T1204.002",
+          "T1569.002"
+        ],
+        "relation_basis": "co-occurrence in the same or adjacent sentence (not a confirmed link)"
+      }
+    },
+    {
+      "type": "ipv4",
+      "value": "45.137.21.9",
+      "raw": "45.137.21[.]9",
+      "start": 312,
+      "end": 325,
+      "context": "ll loader. The loader beaconed to hxxps://update-check[.]net/api/v2/ping and to 45.137.21[.]9 over HTTPS for command and control. The operators used Mimikatz to dump credent",
+      "confidence": 1.0,
+      "defanged": true,
+      "flags": [
+        "context_cue",
+        "defanged"
+      ],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "ip_class": "public",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 312,
+          "end": 325,
+          "raw": "45.137.21[.]9"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "demo-001",
+        "source": "synthetic demo",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 312,
+        "char_end": 325
+      },
+      "enrichment": {
+        "sentence": "The loader beaconed to hxxps://update-check[.]net/api/v2/ping and to\n45.137.21[.]9 over HTTPS for command and control.",
+        "sentence_index": 1,
+        "inferred_roles": [
+          {
+            "role": "command_and_control",
+            "cue": "beaconed"
+          },
+          {
+            "role": "malware_sample",
+            "cue": "loader"
+          }
+        ],
+        "related_techniques": [
+          "T1003.001",
+          "T1021.001",
+          "T1059.001",
+          "T1059.005",
+          "T1071.001",
+          "T1204.002",
+          "T1569.002"
+        ],
+        "relation_basis": "co-occurrence in the same or adjacent sentence (not a confirmed link)"
+      }
+    },
+    {
+      "type": "sha256",
+      "value": "9f2c3a1b7d4e5f60718293a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4",
+      "raw": "9f2c3a1b7d4e5f60718293a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4",
+      "start": 670,
+      "end": 734,
+      "context": "then encrypted and a ransom note demanding payment was dropped. Payload SHA256: 9f2c3a1b7d4e5f60718293a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4 Dropper MD5: 5d41402abc4b2a76b9719d911017c592 Internal host 10.0.0.5 was also u",
+      "confidence": 1.0,
+      "defanged": false,
+      "flags": [
+        "context_cue",
+        "hash_label_match"
+      ],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "algorithm": "sha256",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 670,
+          "end": 734,
+          "raw": "9f2c3a1b7d4e5f60718293a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "demo-001",
+        "source": "synthetic demo",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 670,
+        "char_end": 734
+      },
+      "enrichment": {
+        "sentence": "Payload SHA256: 9f2c3a1b7d4e5f60718293a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4\nDropper MD5: 5d41402abc4b2a76b9719d911017c592\nInternal host 10.0.0.5 was also used for staging.",
+        "sentence_index": 5,
+        "inferred_roles": [
+          {
+            "role": "payload_delivery",
+            "cue": "Payload"
+          },
+          {
+            "role": "malware_sample",
+            "cue": "sha256 file hash"
+          }
+        ],
+        "related_techniques": [
+          "T1486"
+        ],
+        "relation_basis": "co-occurrence in the same or adjacent sentence (not a confirmed link)"
+      }
+    },
+    {
+      "type": "md5",
+      "value": "5d41402abc4b2a76b9719d911017c592",
+      "raw": "5d41402abc4b2a76b9719d911017c592",
+      "start": 748,
+      "end": 780,
+      "context": ": 9f2c3a1b7d4e5f60718293a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4 Dropper MD5: 5d41402abc4b2a76b9719d911017c592 Internal host 10.0.0.5 was also used for staging.",
+      "confidence": 1.0,
+      "defanged": false,
+      "flags": [
+        "context_cue",
+        "hash_label_match"
+      ],
+      "suspected_false_positive": false,
+      "false_positive_reasons": [],
+      "attributes": {
+        "algorithm": "md5",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 748,
+          "end": 780,
+          "raw": "5d41402abc4b2a76b9719d911017c592"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "demo-001",
+        "source": "synthetic demo",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 748,
+        "char_end": 780
+      },
+      "enrichment": {
+        "sentence": "Payload SHA256: 9f2c3a1b7d4e5f60718293a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4\nDropper MD5: 5d41402abc4b2a76b9719d911017c592\nInternal host 10.0.0.5 was also used for staging.",
+        "sentence_index": 5,
+        "inferred_roles": [
+          {
+            "role": "payload_delivery",
+            "cue": "Payload"
+          },
+          {
+            "role": "malware_sample",
+            "cue": "md5 file hash"
+          }
+        ],
+        "related_techniques": [
+          "T1486"
+        ],
+        "relation_basis": "co-occurrence in the same or adjacent sentence (not a confirmed link)"
+      }
+    },
+    {
+      "type": "ipv4",
+      "value": "10.0.0.5",
+      "raw": "10.0.0.5",
+      "start": 795,
+      "end": 803,
+      "context": "5a6b7c8d9e0f1a2b3c4 Dropper MD5: 5d41402abc4b2a76b9719d911017c592 Internal host 10.0.0.5 was also used for staging.",
+      "confidence": 0.0,
+      "defanged": false,
+      "flags": [
+        "context_cue",
+        "private_range",
+        "small_octets"
+      ],
+      "suspected_false_positive": true,
+      "false_positive_reasons": [
+        "private_range",
+        "small_octets"
+      ],
+      "attributes": {
+        "ip_class": "private",
+        "distinct_surface_forms": 1
+      },
+      "occurrences": [
+        {
+          "start": 795,
+          "end": 803,
+          "raw": "10.0.0.5"
+        }
+      ],
+      "count": 1,
+      "provenance": {
+        "report_id": "demo-001",
+        "source": "synthetic demo",
+        "extractor": "ioc-hybrid-1.0",
+        "char_start": 795,
+        "char_end": 803
+      },
+      "enrichment": {
+        "sentence": "Payload SHA256: 9f2c3a1b7d4e5f60718293a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4\nDropper MD5: 5d41402abc4b2a76b9719d911017c592\nInternal host 10.0.0.5 was also used for staging.",
+        "sentence_index": 5,
+        "inferred_roles": [
+          {
+            "role": "payload_delivery",
+            "cue": "Payload"
+          }
+        ],
+        "related_techniques": [
+          "T1486"
+        ],
+        "relation_basis": "co-occurrence in the same or adjacent sentence (not a confirmed link)"
+      }
+    }
+  ],
+  "ioc_inconsistencies": [
+    {
+      "code": "non_routable_ip",
+      "ioc": "10.0.0.5",
+      "type": "ipv4",
+      "message": "IPv4 is in a private range: not a valid Internet indicator"
+    }
+  ],
+  "ioc_clusters": [],
+  "mitre_suggestions": [
+    {
+      "technique_id": "T1003.001",
+      "technique_name": "OS Credential Dumping: LSASS Memory",
+      "tactics": [
+        "Credential Access"
+      ],
+      "description": "Adversaries may attempt to access credential material stored in the process memory of the Local Security Authority Subsystem Service (LSASS). After a user logs on, the system generates and stores a variety of credential materials in LSASS process memory. These credential materials can be harvested by an administrative user or SYSTEM and used to conduct Lateral Movement using Use Alternate Authenti",
+      "url": "https://attack.mitre.org/techniques/T1003/001",
+      "confidence": 0.9898,
+      "status": "confirmed",
+      "match_types": [
+        "expert_rule",
+        "ml_model",
+        "technique_name"
+      ],
+      "evidence": [
+        {
+          "source": "ml_model",
+          "score": 0.886,
+          "text": "The operators used Mimikatz to dump credentials from LSASS memory\nand moved laterally with PsExec and RDP.",
+          "char_start": 362,
+          "char_end": 468,
+          "detail": "sentence classifier p=0.89"
+        },
+        {
+          "source": "expert_rule",
+          "score": 0.8,
+          "text": "The operators used Mimikatz to dump credentials from LSASS memory\nand moved laterally with PsExec and RDP.",
+          "char_start": 362,
+          "char_end": 468,
+          "detail": "LSASS memory dumping (matched 'LSASS', high precision rule)"
+        },
+        {
+          "source": "technique_name",
+          "score": 0.55,
+          "text": "The operators used Mimikatz to dump credentials from LSASS memory\nand moved laterally with PsExec and RDP.",
+          "char_start": 362,
+          "char_end": 468,
+          "detail": "official technique name 'LSASS memory' mentioned"
+        }
+      ],
+      "justification": "Confirmed by ml_model: sentence classifier p=0.89; expert_rule: LSASS memory dumping (matched 'LSASS', high precision rule); technique_name: official technique name 'LSASS memory' mentioned.",
+      "parent_technique_id": "T1003",
+      "mitre_source": {
+        "name": "MITRE ATT&CK",
+        "version": "20.1",
+        "url": "https://attack.mitre.org/techniques/T1003/001"
+      }
+    },
+    {
+      "technique_id": "T1490",
+      "technique_name": "Inhibit System Recovery",
+      "tactics": [
+        "Impact"
+      ],
+      "description": "Adversaries may delete or remove built-in data and turn off services designed to aid in the recovery of a corrupted system to prevent recovery. This may deny access to available backups and recovery options. Operating systems may contain features that can help fix corrupted systems, such as a backup catalog, volume shadow copies, and automatic repair features. Adversaries may disable or delete sys",
+      "url": "https://attack.mitre.org/techniques/T1490",
+      "confidence": 0.9134,
+      "status": "confirmed",
+      "match_types": [
+        "expert_rule",
+        "ml_model"
+      ],
+      "evidence": [
+        {
+          "source": "expert_rule",
+          "score": 0.8,
+          "text": "Before encryption, they deleted volume shadow copies with vssadmin and\nexfiltrated data to MEGA using rclone.",
+          "char_start": 469,
+          "char_end": 578,
+          "detail": "inhibiting system recovery (matched 'shadow copies', high precision rule)"
+        },
+        {
+          "source": "ml_model",
+          "score": 0.567,
+          "text": "Before encryption, they deleted volume shadow copies with vssadmin and\nexfiltrated data to MEGA using rclone.",
+          "char_start": 469,
+          "char_end": 578,
+          "detail": "sentence classifier p=0.57"
+        }
+      ],
+      "justification": "Confirmed by expert_rule: inhibiting system recovery (matched 'shadow copies', high precision rule); ml_model: sentence classifier p=0.57.",
+      "parent_technique_id": null,
+      "mitre_source": {
+        "name": "MITRE ATT&CK",
+        "version": "20.1",
+        "url": "https://attack.mitre.org/techniques/T1490"
+      }
+    },
+    {
+      "technique_id": "T1059.001",
+      "technique_name": "Command and Scripting Interpreter: PowerShell",
+      "tactics": [
+        "Execution"
+      ],
+      "description": "Adversaries may abuse PowerShell commands and scripts for execution. PowerShell is a powerful interactive command-line interface and scripting environment included in the Windows operating system. PowerShell can also be installed on Linux and macOS. Adversaries can use PowerShell to perform a number of actions, including discovery of information and execution of code. Examples include the Start-Pr",
+      "url": "https://attack.mitre.org/techniques/T1059/001",
+      "confidence": 0.91,
+      "status": "confirmed",
+      "match_types": [
+        "expert_rule",
+        "technique_name"
+      ],
+      "evidence": [
+        {
+          "source": "expert_rule",
+          "score": 0.8,
+          "text": "[SYNTHETIC DEMO REPORT - written for P1 integration tests, not real threat intelligence]\nThe threat actor gained initial access through spearphishing emails with a malicious attachment; victims who\nenabled macros executed a PowerShell loader.",
+          "char_start": 0,
+          "char_end": 242,
+          "detail": "PowerShell (matched 'PowerShell', high precision rule)"
+        },
+        {
+          "source": "technique_name",
+          "score": 0.55,
+          "text": "[SYNTHETIC DEMO REPORT - written for P1 integration tests, not real threat intelligence]\nThe threat actor gained initial access through spearphishing emails with a malicious attachment; victims who\nenabled macros executed a PowerShell loader.",
+          "char_start": 0,
+          "char_end": 242,
+          "detail": "official technique name 'PowerShell' mentioned"
+        }
+      ],
+      "justification": "Confirmed by expert_rule: PowerShell (matched 'PowerShell', high precision rule); technique_name: official technique name 'PowerShell' mentioned.",
+      "parent_technique_id": "T1059",
+      "mitre_source": {
+        "name": "MITRE ATT&CK",
+        "version": "20.1",
+        "url": "https://attack.mitre.org/techniques/T1059/001"
+      }
+    },
+    {
+      "technique_id": "T1071.001",
+      "technique_name": "Application Layer Protocol: Web Protocols",
+      "tactics": [
+        "Command and Control"
+      ],
+      "description": "Adversaries may communicate using application layer protocols associated with web traffic to avoid detection/network filtering by blending in with existing traffic. Commands to the remote system, and often the results of those commands, will be embedded within the protocol traffic between the client and server. Protocols such as HTTP/S and WebSocket that carry web traffic may be very common in env",
+      "url": "https://attack.mitre.org/techniques/T1071/001",
+      "confidence": 0.9018,
+      "status": "confirmed",
+      "match_types": [
+        "expert_rule",
+        "ml_model"
+      ],
+      "evidence": [
+        {
+          "source": "ml_model",
+          "score": 0.755,
+          "text": "The loader beaconed to hxxps://update-check[.]net/api/v2/ping and to\n45.137.21[.]9 over HTTPS for command and control.",
+          "char_start": 243,
+          "char_end": 361,
+          "detail": "sentence classifier p=0.75"
+        },
+        {
+          "source": "expert_rule",
+          "score": 0.6,
+          "text": "The loader beaconed to hxxps://update-check[.]net/api/v2/ping and to\n45.137.21[.]9 over HTTPS for command and control.",
+          "char_start": 243,
+          "char_end": 361,
+          "detail": "web protocols for C2 (matched 'HTTPS for command and control', medium precision rule)"
+        }
+      ],
+      "justification": "Confirmed by ml_model: sentence classifier p=0.75; expert_rule: web protocols for C2 (matched 'HTTPS for command and control', medium precision rule).",
+      "parent_technique_id": "T1071",
+      "mitre_source": {
+        "name": "MITRE ATT&CK",
+        "version": "20.1",
+        "url": "https://attack.mitre.org/techniques/T1071/001"
+      }
+    },
+    {
+      "technique_id": "T1486",
+      "technique_name": "Data Encrypted for Impact",
+      "tactics": [
+        "Impact"
+      ],
+      "description": "Adversaries may encrypt data on target systems or on large numbers of systems in a network to interrupt availability to system and network resources. They can attempt to render stored data inaccessible by encrypting files or data on local and remote drives and withholding access to a decryption key. This may be done in order to extract monetary compensation from a victim in exchange for decryption",
+      "url": "https://attack.mitre.org/techniques/T1486",
+      "confidence": 0.8953,
+      "status": "confirmed",
+      "match_types": [
+        "expert_rule",
+        "ml_model"
+      ],
+      "evidence": [
+        {
+          "source": "ml_model",
+          "score": 0.738,
+          "text": "Files were then encrypted and a ransom note demanding payment was dropped.",
+          "char_start": 579,
+          "char_end": 653,
+          "detail": "sentence classifier p=0.74"
+        },
+        {
+          "source": "expert_rule",
+          "score": 0.6,
+          "text": "Files were then encrypted and a ransom note demanding payment was dropped.",
+          "char_start": 579,
+          "char_end": 653,
+          "detail": "encryption of victim data (matched 'ransom note', medium precision rule)"
+        }
+      ],
+      "justification": "Confirmed by ml_model: sentence classifier p=0.74; expert_rule: encryption of victim data (matched 'ransom note', medium precision rule).",
+      "parent_technique_id": null,
+      "mitre_source": {
+        "name": "MITRE ATT&CK",
+        "version": "20.1",
+        "url": "https://attack.mitre.org/techniques/T1486"
+      }
+    },
+    {
+      "technique_id": "T1567.002",
+      "technique_name": "Exfiltration Over Web Service: Exfiltration to Cloud Storage",
+      "tactics": [
+        "Exfiltration"
+      ],
+      "description": "Adversaries may exfiltrate data to a cloud storage service rather than over their primary command and control channel. Cloud storage services allow for the storage, edit, and retrieval of data from a remote cloud storage server over the Internet. Examples of cloud storage services include Dropbox and Google Docs. Exfiltration to these cloud storage services can provide a significant amount of cove",
+      "url": "https://attack.mitre.org/techniques/T1567/002",
+      "confidence": 0.8669,
+      "status": "suggested",
+      "match_types": [
+        "expert_rule",
+        "ml_model"
+      ],
+      "evidence": [
+        {
+          "source": "expert_rule",
+          "score": 0.8,
+          "text": "Before encryption, they deleted volume shadow copies with vssadmin and\nexfiltrated data to MEGA using rclone.",
+          "char_start": 469,
+          "char_end": 578,
+          "detail": "exfiltration to cloud storage (matched 'rclone', high precision rule)"
+        },
+        {
+          "source": "ml_model",
+          "score": 0.335,
+          "text": "Before encryption, they deleted volume shadow copies with vssadmin and\nexfiltrated data to MEGA using rclone.",
+          "char_start": 469,
+          "char_end": 578,
+          "detail": "sentence classifier p=0.33"
+        }
+      ],
+      "justification": "Suggested by expert_rule: exfiltration to cloud storage (matched 'rclone', high precision rule); ml_model: sentence classifier p=0.33. Candidate to be validated by an analyst.",
+      "parent_technique_id": "T1567",
+      "mitre_source": {
+        "name": "MITRE ATT&CK",
+        "version": "20.1",
+        "url": "https://attack.mitre.org/techniques/T1567/002"
+      }
+    },
+    {
+      "technique_id": "T1059.005",
+      "technique_name": "Command and Scripting Interpreter: Visual Basic",
+      "tactics": [
+        "Execution"
+      ],
+      "description": "Adversaries may abuse Visual Basic (VB) for execution. VB is a programming language created by Microsoft with interoperability with many Windows technologies such as Component Object Model and the Native API through the Windows API. Although tagged as legacy with no planned future evolutions, VB is integrated and supported in the .NET Framework and cross-platform .NET Core. Derivative languages ba",
+      "url": "https://attack.mitre.org/techniques/T1059/005",
+      "confidence": 0.8,
+      "status": "suggested",
+      "match_types": [
+        "expert_rule"
+      ],
+      "evidence": [
+        {
+          "source": "expert_rule",
+          "score": 0.8,
+          "text": "[SYNTHETIC DEMO REPORT - written for P1 integration tests, not real threat intelligence]\nThe threat actor gained initial access through spearphishing emails with a malicious attachment; victims who\nenabled macros executed a PowerShell loader.",
+          "char_start": 0,
+          "char_end": 242,
+          "detail": "Visual Basic / macros (matched 'macros', high precision rule)"
+        }
+      ],
+      "justification": "Suggested by expert_rule: Visual Basic / macros (matched 'macros', high precision rule). Candidate to be validated by an analyst.",
+      "parent_technique_id": "T1059",
+      "mitre_source": {
+        "name": "MITRE ATT&CK",
+        "version": "20.1",
+        "url": "https://attack.mitre.org/techniques/T1059/005"
+      }
+    },
+    {
+      "technique_id": "T1569.002",
+      "technique_name": "System Services: Service Execution",
+      "tactics": [
+        "Execution"
+      ],
+      "description": "Adversaries may abuse the Windows service control manager to execute malicious commands or payloads. The Windows service control manager (services.exe) is an interface to manage and manipulate services. The service control manager is accessible to users via GUI components as well as system utilities such as sc.exe and Net. PsExec can also be used to execute commands or payloads via a temporary Win",
+      "url": "https://attack.mitre.org/techniques/T1569/002",
+      "confidence": 0.8,
+      "status": "suggested",
+      "match_types": [
+        "expert_rule"
+      ],
+      "evidence": [
+        {
+          "source": "expert_rule",
+          "score": 0.8,
+          "text": "The operators used Mimikatz to dump credentials from LSASS memory\nand moved laterally with PsExec and RDP.",
+          "char_start": 362,
+          "char_end": 468,
+          "detail": "service execution (PsExec-like) (matched 'PsExec', high precision rule)"
+        }
+      ],
+      "justification": "Suggested by expert_rule: service execution (PsExec-like) (matched 'PsExec', high precision rule). Candidate to be validated by an analyst.",
+      "parent_technique_id": "T1569",
+      "mitre_source": {
+        "name": "MITRE ATT&CK",
+        "version": "20.1",
+        "url": "https://attack.mitre.org/techniques/T1569/002"
+      }
+    },
+    {
+      "technique_id": "T1021.001",
+      "technique_name": "Remote Services: Remote Desktop Protocol",
+      "tactics": [
+        "Lateral Movement"
+      ],
+      "description": "Adversaries may use Valid Accounts to log into a computer using the Remote Desktop Protocol (RDP). The adversary may then perform actions as the logged-on user. Remote desktop is a common feature in operating systems. It allows a user to log into an interactive session with a system desktop graphical user interface on a remote system. Microsoft refers to its implementation of the Remote Desktop Pr",
+      "url": "https://attack.mitre.org/techniques/T1021/001",
+      "confidence": 0.8,
+      "status": "suggested",
+      "match_types": [
+        "expert_rule"
+      ],
+      "evidence": [
+        {
+          "source": "expert_rule",
+          "score": 0.8,
+          "text": "The operators used Mimikatz to dump credentials from LSASS memory\nand moved laterally with PsExec and RDP.",
+          "char_start": 362,
+          "char_end": 468,
+          "detail": "remote desktop protocol (matched 'RDP', high precision rule)"
+        }
+      ],
+      "justification": "Suggested by expert_rule: remote desktop protocol (matched 'RDP', high precision rule). Candidate to be validated by an analyst.",
+      "parent_technique_id": "T1021",
+      "mitre_source": {
+        "name": "MITRE ATT&CK",
+        "version": "20.1",
+        "url": "https://attack.mitre.org/techniques/T1021/001"
+      }
+    },
+    {
+      "technique_id": "T1204.002",
+      "technique_name": "User Execution: Malicious File",
+      "tactics": [
+        "Execution"
+      ],
+      "description": "An adversary may rely upon a user opening a malicious file in order to gain execution. Users may be subjected to social engineering to get them to open a file that will lead to code execution. This user action will typically be observed as follow-on behavior from Spearphishing Attachment. Adversaries may use several types of files that require a user to execute them, including .doc, .pdf, .xls, .r",
+      "url": "https://attack.mitre.org/techniques/T1204/002",
+      "confidence": 0.7854,
+      "status": "suggested",
+      "match_types": [
+        "ml_model"
+      ],
+      "evidence": [
+        {
+          "source": "ml_model",
+          "score": 0.785,
+          "text": "[SYNTHETIC DEMO REPORT - written for P1 integration tests, not real threat intelligence]\nThe threat actor gained initial access through spearphishing emails with a malicious attachment; victims who\nenabled macros executed a PowerShell loader.",
+          "char_start": 0,
+          "char_end": 242,
+          "detail": "sentence classifier p=0.79"
+        }
+      ],
+      "justification": "Suggested by ml_model: sentence classifier p=0.79. Candidate to be validated by an analyst.",
+      "parent_technique_id": "T1204",
+      "mitre_source": {
+        "name": "MITRE ATT&CK",
+        "version": "20.1",
+        "url": "https://attack.mitre.org/techniques/T1204/002"
+      }
+    }
+  ],
+  "explanations": {
+    "mitre": "each suggestion carries its evidence sentences, sources and justification",
+    "classification": {
+      "category": "ransomware",
+      "methods": [
+        {
+          "method": "exact_linear_contributions",
+          "class": "ransomware",
+          "top_supporting_features": [
+            {
+              "feature": "encryption",
+              "group": "word",
+              "contribution": 0.13206740762065539
+            },
+            {
+              "feature": "shadow",
+              "group": "word",
+              "contribution": 0.13014650959533663
+            },
+            {
+              "feature": "shadow copies",
+              "group": "word",
+              "contribution": 0.12219533008334638
+            },
+            {
+              "feature": "copies",
+              "group": "word",
+              "contribution": 0.10808038202875364
+            },
+            {
+              "feature": "ransom",
+              "group": "word",
+              "contribution": 0.09472638143191765
+            },
+            {
+              "feature": "vssadmin",
+              "group": "word",
+              "contribution": 0.07093246785931955
+            },
+            {
+              "feature": "volume shadow",
+              "group": "word",
+              "contribution": 0.06554330715558307
+            },
+            {
+              "feature": "note",
+              "group": "word",
+              "contribution": 0.05820826201348406
+            },
+            {
+              "feature": "and",
+              "group": "word",
+              "contribution": 0.05564301309401528
+            },
+            {
+              "feature": "ransom note",
+              "group": "word",
+              "contribution": 0.0541974086756997
+            },
+            {
+              "feature": "volume",
+              "group": "word",
+              "contribution": 0.04972954227215417
+            },
+            {
+              "feature": "using",
+              "group": "word",
+              "contribution": 0.04578914783418078
+            }
+          ],
+          "top_opposing_features": [
+            {
+              "feature": "access",
+              "group": "word",
+              "contribution": -0.03461312683896504
+            },
+            {
+              "feature": "malicious",
+              "group": "word",
+              "contribution": -0.02879468904765898
+            },
+            {
+              "feature": "credentials",
+              "group": "word",
+              "contribution": -0.025592833248943247
+            },
+            {
+              "feature": "initial",
+              "group": "word",
+              "contribution": -0.025076696834216646
+            },
+            {
+              "feature": "internal",
+              "group": "word",
+              "contribution": -0.021673698654589194
+            },
+            {
+              "feature": "payload",
+              "group": "word",
+              "contribution": -0.018900896799610406
+            }
+          ],
+          "logit_share": {
+            "word_ngrams": 0.887536575443149,
+            "char_ngrams": 1.640388612909946
+          },
+          "note": "contribution = tf-idf value x class weight (exact decomposition of the linear logit)"
+        },
+        {
+          "method": "sentence_occlusion",
+          "class": "ransomware",
+          "base_probability": 0.9278563893360394,
+          "passages": [
+            {
+              "text": "Before encryption, they deleted volume shadow copies with vssadmin and\nexfiltrated data to MEGA using rclone.",
+              "char_start": 469,
+              "char_end": 578,
+              "probability_drop_when_removed": 0.8821079006321982
+            },
+            {
+              "text": "Files were then encrypted and a ransom note demanding payment was dropped.",
+              "char_start": 579,
+              "char_end": 653,
+              "probability_drop_when_removed": 0.4533565841208865
+            }
+          ],
+          "note": "probability drop of the predicted class when the passage is removed (model-agnostic, faithful)"
+        }
+      ],
+      "explained_model": "logreg"
+    },
+    "category_definition": "Ransomware and data-extortion operations: encryption of victim data for ransom, inhibition of recovery, double extortion, ransomware-as-a-service."
+  },
+  "model_metadata": {
+    "p1_version": "1.0.0",
+    "classifier": {
+      "name": "logreg",
+      "fusion_method": "soft_voting",
+      "members": [
+        "logreg"
+      ],
+      "weights": null,
+      "selection": "highest validation macro-F1 (0.9504; fitted fusions scored by 5-fold CV within validation); simplest/fastest among candidates within 0.01 of the best (0.9504); restricted to models small enough to be versioned in Git (best overall: securebert_s13, 0.9847)",
+      "thresholds": {
+        "min_confidence": 0.95,
+        "min_margin": 0.0,
+        "long_min_confidence": 0.6,
+        "long_min_margin": 0.0,
+        "long_doc_chars": 2500
+      }
+    },
+    "ioc_extractor": "ioc-hybrid-1.0",
+    "mitre": {
+      "attack_version": "20.1",
+      "sentence_model": {
+        "n_sentences": 13649,
+        "n_classes": 541,
+        "min_examples": 3,
+        "train_time_s": 9.769210200000089,
+        "model": "TF-IDF word(1-2)+char(3-5) + SGD log-loss OvR",
+        "excluded_heldout_entity_procedures": 5202,
+        "excluded_cisa_citing_procedures": 272,
+        "attack_version": "20.1",
+        "sha256": "f271575ab31316339442b1134faf213e3076ff362bea2159291f9cbca9b285b4"
+      }
+    }
+  },
+  "analysis_metadata": {
+    "analyzed_at": "2026-12-15T19:31:33.125404+00:00",
+    "processing_time_ms": 6018.4,
+    "input_chars": 831,
+    "truncated": false,
+    "security_flags": [],
+    "input_sha256": "18dce9a2d734e85974459edd257e75045ff4ee3a0603cba0b2b85c3a323e944e",
+    "source": "synthetic demo",
+    "ioc_stats": {
+      "n_candidates": 5,
+      "n_unique": 5,
+      "by_type": {
+        "ipv4": 2,
+        "domain": 0,
+        "url": 1,
+        "md5": 1,
+        "sha256": 1
+      },
+      "n_suspected_false_positives": 1,
+      "extractor_version": "ioc-hybrid-1.0"
+    },
+    "warnings": [],
+    "content_policy": "report content is treated as data only; nothing in it is executed or followed"
+  }
+}

@@ -1,0 +1,10 @@
+attack_id,name,category,rationale
+S9001,SystemBC,malware,"proxy/loader malware used by ransomware operators; it does not encrypt data itself"
+S0615,SombRAT,malware,"backdoor deployed alongside ransomware; not ransomware itself"
+S1149,CHIMNEYSWEEP,malware,"backdoor deployed along with ROADSWEEP ransomware; not ransomware itself"
+S0649,SMOKEDHAM,malware,"backdoor used by a ransomware affiliate; not ransomware itself"
+S0632,GrimAgent,malware,"backdoor used before Ryuk deployment; not ransomware itself"
+S0689,WhisperGate,malware,"wiper designed to look like ransomware; no recovery or ransom objective"
+S1200,StealBit,EXCLUDE,"exfiltration tool of the LockBit programme: ransomware operation without encryption"
+S1133,Apostle,EXCLUDE,"functioned both as a wiper and as ransomware"
+S0595,ThiefQuest,EXCLUDE,"stealer and wiper presenting itself as ransomware"
