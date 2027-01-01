@@ -1,76 +1,64 @@
-# Blockchain module
+# Module blockchain
 
-The Hardhat project in this directory implements the first CTI validation MVP.
-The contract stores a SHA-256 report commitment, the submitting organization,
-votes, and the resulting status. Full reports remain off-chain.
+Le contrat `CTIValidation` enregistre l'empreinte SHA-256 d'un rapport, son émetteur, les votes, la décision et la réputation des
+organisations. Aucun contenu de rapport n'est écrit sur la chaîne.
 
-## Validation rules
+## Commandes
 
-- The deployer is the contract owner and the only account that can register
-  organizations.
-- Exactly three organizations must be registered before a report can be
-  submitted.
-- The submitter is excluded from voting; the other two organizations are
-  recorded as the eligible voters for that report.
-- Each eligible organization can vote once.
-- The report stays `Pending` until both eligible organizations vote.
-- Two approvals produce `Validated`, two rejections produce `Rejected`, and
-  split votes produce `Disputed`. The second vote finalizes the status.
-- A report hash must be non-zero. The contract treats it as an opaque `bytes32`;
-  the application is responsible for canonicalizing the report and calculating
-  its SHA-256 digest consistently at submission and verification time.
-
-`Status` enum values are `Pending = 0`, `Validated = 1`, `Rejected = 2`, and
-`Disputed = 3`.
-
-## Local development
-
-Run these commands from this directory:
-
-```powershell
-npm install
-npm test
-npm run compile
+```bash
+npm ci                  # installation, compilateur Solidity compris
+npm test                # 20 tests, sans nœud à lancer
+npm run node            # nœud local, à laisser ouvert
+npm run deploy:local    # déploiement, dans un second terminal
 ```
 
-For a persistent local node, use two terminals:
+Le déploiement utilise le premier compte Hardhat comme administrateur et les trois suivants comme organisations A, B et C.
+Il écrit `deployments/localhost.json` (adresse, ABI, comptes). Ces comptes sont publics : ne jamais les utiliser sur un vrai réseau.
 
-```powershell
-npm run node
-```
+Le délai de vote est de 7 jours. Pour le changer, définir `VOTING_PERIOD_SECONDS` avant le déploiement.
 
-```powershell
-npm run deploy:local
-```
+## Règles de validation
 
-The deployment script uses the first Hardhat account as the administrator and
-the next three accounts as organizations A, B, and C. These are local
-development accounts only; never use their keys on a public network.
+1. Seul l'administrateur enregistre les organisations, au nombre de trois exactement.
+2. L'émetteur ne vote pas. Les deux autres organisations sont les validateurs, fixés à la soumission.
+3. Un seul vote par organisation, non modifiable.
+4. La décision est prise au second vote :
 
-## Contract interface
+| Votes | Statut |
+|---|---|
+| 2 favorables | `Validated` |
+| 2 défavorables | `Rejected` |
+| 1 favorable, 1 défavorable | `Disputed` |
+| Moins de 2 votes après le délai, puis `finalizeReport` | `Incomplete` |
 
-- `registerOrganization(address)`: owner-only organization registration.
-- `submitReport(bytes32)`: submit a SHA-256 digest and receive a sequential
-  report ID.
-- `voteReport(uint256, bool)`: record an eligible organization's vote.
-- `getReport(uint256)`: read the commitment, submitter, vote totals, and status.
-- `getReportStatus(uint256)`: read the report status.
-- `getOrganizations()`: read the registered organization addresses.
+5. Une empreinte n'est acceptée qu'une fois. Après `Disputed` ou `Incomplete`, l'émetteur peut relancer **un** second tour. Un
+   second désaccord est définitif.
 
-The contract emits `OrganizationRegistered`, `ReportSubmitted`, `VoteCast`, and
-`ReportFinalized` events for the application adapter and audit trail.
+## Réputation
 
-## Python hash helper
+Départ à 50, bornée entre 10 et 90 : personne ne domine durablement ni n'est exclu définitivement.
 
-`python/cti_hash.py` canonicalizes a JSON report object with RFC 8785 and
-computes its SHA-256 digest. It does not define which report fields belong in
-the object; that schema must be agreed with the application team before
-integration. Keep mutable validation data such as votes and status outside the
-hashed object.
+| Événement | Variation |
+|---|---|
+| Rapport validé | émetteur +5 |
+| Rapport rejeté | émetteur −8 |
+| Vote conforme à la décision | validateur +2 |
+| Vote manquant à l'échéance | validateur −2 |
+| Désaccord | aucune : rien ne dit qui a tort |
 
-From this directory, install the isolated helper dependency and run its tests:
+Chaque variation émet `ReputationChanged` avec son motif, ce qui permet d'expliquer l'évolution.
 
-```powershell
-python -m pip install -r python/requirements.txt
-python -m unittest discover -s python -p "test_*.py"
-```
+## Interface du contrat
+
+| Fonction | Rôle |
+|---|---|
+| `registerOrganization(address)` | Enregistrer une organisation (administrateur) |
+| `submitReport(bytes32)` | Soumettre une empreinte |
+| `voteReport(uint256, bool)` | Voter |
+| `finalizeReport(uint256)` | Clôturer un vote incomplet après le délai |
+| `verifyReport(uint256, bytes32)` | Comparer une empreinte recalculée |
+| `getReport`, `getReportStatus`, `getVote`, `getReputation`, `getOrganizations` | Lire |
+
+Événements : `OrganizationRegistered`, `ReportSubmitted`, `VoteCast`, `ReportFinalized`, `ReputationChanged`.
+
+L'adaptateur Python est dans `backend/blockchain/client.py` et la canonicalisation dans `backend/blockchain/canonical.py`.
