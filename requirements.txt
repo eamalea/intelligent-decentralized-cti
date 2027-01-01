@@ -1,0 +1,27 @@
+# Plateforme complète (API, interface, IA, MISP, blockchain) - Python 3.11 à 3.13
+# Les réseaux profonds de p1_ai (torch, transformers) sont facultatifs : voir p1_ai/requirements.txt
+
+# API et configuration
+fastapi==0.168.5
+uvicorn==0.58.0
+pydantic==2.14.4
+python-dotenv==1.2.5
+requests==2.34.2
+
+# Interface
+streamlit==1.69.0
+pandas==3.1.1
+
+# IA : NLP, classification, MITRE ATT&CK
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+joblib==1.6.0
+tldextract==5.4.0
+jsonschema==4.26.0
+psutil==7.2.2
+
+# MISP et Ethereum
+pymisp==3.0.0
+web3==8.0.0
+rfc8785==0.1.4

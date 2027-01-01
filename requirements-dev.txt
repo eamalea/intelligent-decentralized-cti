@@ -1,0 +1,6 @@
+# Tests et évaluation
+-r requirements.txt
+pytest==9.2.0
+httpx==0.29.0
+matplotlib==3.11.2
+lightgbm==4.7.0

@@ -224,3 +224,8 @@ node_modules/
 blockchain/artifacts/
 blockchain/cache/
 blockchain/coverage/
+
+# Plateforme CTI : données locales
+/var/
+blockchain/deployments/
+blockchain/artifacts-zk/

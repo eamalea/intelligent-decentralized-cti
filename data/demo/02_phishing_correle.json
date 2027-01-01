@@ -1,0 +1,9 @@
+{
+  "title": "Credential harvesting page reused in payroll phishing emails",
+  "text": "A new wave of phishing emails targets payroll departments. The messages contain a malicious link to hxxps://portal[.]secure-invoice[.]example/payroll, a fake login page that steals credentials. Employees who entered their password then received a request for a one-time code.\n\nThe page is served from portal[.]secure-invoice[.]example. The phishing kit sends the stolen credentials to collect[.]kit-panel[.]example.",
+  "source": "Exercice de démonstration (rapport synthétique)",
+  "source_url": "https://reports.example/phishing-payroll",
+  "published_at": "2026-12-19",
+  "language": "en",
+  "is_synthetic": true
+}

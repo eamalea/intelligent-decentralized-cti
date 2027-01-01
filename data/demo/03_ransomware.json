@@ -1,0 +1,9 @@
+{
+  "title": "LockNova ransomware encrypts hospital file servers",
+  "text": "LockNova ransomware operators encrypted file servers and demanded a ransom in bitcoin. Before encryption, the ransomware deleted volume shadow copies with vssadmin and the operators exfiltrated data for double extortion.\n\nThe payload was downloaded with PowerShell from hxxp://cdn[.]locknova[.]example/payload.exe. Its SHA-256 hash is 4e1f0b9c7d3a6528e90b4c1fa7d2835e6c0f91b4a8d7e2635f1c0a9b8d7e4f32.",
+  "source": "Exercice de démonstration (rapport synthétique)",
+  "source_url": null,
+  "published_at": "2026-12-20",
+  "language": "en",
+  "is_synthetic": true
+}

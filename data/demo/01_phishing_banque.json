@@ -1,0 +1,9 @@
+{
+  "title": "Invoice phishing campaign against bank employees",
+  "text": "Attackers sent spearphishing emails with a malicious attachment to finance employees of several banks. Victims who opened the document were redirected to a fake login page hosted at hxxps://portal[.]secure-invoice[.]example/verify, built to harvest credentials.\n\nThe same domain, portal[.]secure-invoice[.]example, was reused in a second wave of phishing emails. Mail gateways logged requests to PORTAL[.]Secure-Invoice[.]example during both waves. The attached document has the MD5 hash 3f9a1c7be2d84560a7f1e6c3928b4d05 and the SHA-256 hash b7c41e90d2fa6835c1e07a94bd52f6830e19c7a4528df06b3a91e5d7c84f2016.\n\nThe analyst workstation used during the investigation was 192.168.10.24.",
+  "source": "Exercice de démonstration (rapport synthétique)",
+  "source_url": "https://reports.example/phishing-invoice",
+  "published_at": "2026-12-14",
+  "language": "en",
+  "is_synthetic": true
+}
