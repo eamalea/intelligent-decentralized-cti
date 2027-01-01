@@ -9,7 +9,7 @@ or, to keep models in memory across calls (e.g. inside a P4 FastAPI app)::
     result = analyzer.analyze(text, report_id="r-42")
 
 The production classifier is described by ``models/selected_classifier.json``
-(written by ``scripts/select_model.py`` from validation results). If the
+(written by ``scripts/train_ensemble.py`` from validation results). If the
 classifier artefacts are missing, ``ModelNotAvailableError`` is raised — P1
 never returns a fabricated category.
 """

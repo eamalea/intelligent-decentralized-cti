@@ -1,0 +1,41 @@
+report_id_1,report_id_2,relation_type,relation_label,evidence
+attack-G0049-phishing-00,attack-G0049-vulnerability_exploitation-00,same_threat,1,même objet ATT&CK G0049
+attack-G0094-phishing-00,attack-G0094-phishing-01,same_threat,1,même objet ATT&CK G0094
+cisa-aa22-187a,cisa-aa23-040a,shared_hash,1,2d02f5499d35a8dffb4c8bc0b7fec5c2 3b9fe1713f638f85f20ea56fd09d20a96cd6d288732b04b073248b56cdaef878 4118d9adce7350c3eedeb056a3335346
+cisa-aa23-158a,cisa-aa23-187a,shared_hash,1,0e3a14638456f4451fe8d76fdc04e591fba942c2f16da31857ca66293a58a4c3 c042ad2947caf4449295a51f9d640d722b5a6ec6957523ebf68cddb87ef3545c c9b874d54c18e895face055eeb6faa2da7965a336d70303d0bd6047bec27a29d
+attack-S0638-ransomware-00,attack-S0638-ransomware-02,same_threat,1,même objet ATT&CK S0638
+attack-S0659-ransomware-00,attack-S0659-ransomware-01,same_threat,1,même objet ATT&CK S0659
+attack-S0625-ransomware-00,attack-S0625-ransomware-01,same_threat,1,même objet ATT&CK S0625
+attack-S1244-ransomware-00,attack-S1244-ransomware-01,same_threat,1,même objet ATT&CK S1244
+cisa-aa23-187a,cisa-aa23-131a,shared_hash,1,92.118.36.199 ber6vjyb.com c0f8aeeb2d11c6e751ee87c40ee609aceb1c1036706a5af0d3d78738b6cc4125
+attack-G0007-vulnerability_exploitation-00,attack-G0007-vulnerability_exploitation-01,same_threat,1,même objet ATT&CK G0007
+attack-S0638-ransomware-02,attack-S1244-ransomware-01,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-S1194-ransomware-00,attack-S0612-ransomware-01,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-G1012-phishing-00,attack-G1052-phishing-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-S0625-ransomware-00,attack-S0372-ransomware-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-S0638-ransomware-00,attack-S0659-ransomware-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-G0094-phishing-01,attack-G1052-phishing-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-G0007-vulnerability_exploitation-00,attack-G0080-vulnerability_exploitation-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-G0125-vulnerability_exploitation-00,attack-C0062-vulnerability_exploitation-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-G0049-phishing-00,attack-S0198-phishing-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-G0007-vulnerability_exploitation-00,attack-G0045-vulnerability_exploitation-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-S0020-malware-00,attack-S9008-malware-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-G0061-phishing-00,attack-G0128-phishing-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-G0016-vulnerability_exploitation-00,attack-C0062-vulnerability_exploitation-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+cisa-aa20-099a,cisa-aa20-227a,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-G1052-phishing-00,attack-S0266-phishing-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-S1153-malware-00,attack-S0020-malware-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-G0128-phishing-00,attack-G1052-phishing-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+cisa-aa23-201a,cisa-aa24-060b,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-S0301-malware-00,attack-S0313-malware-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-S0498-malware-00,attack-S0069-malware-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-G0059-phishing-00,attack-G1012-phishing-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-C0039-vulnerability_exploitation-00,attack-S0484-vulnerability_exploitation-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-G0016-vulnerability_exploitation-00,attack-C0058-vulnerability_exploitation-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-S1105-malware-00,attack-S0425-malware-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-G0049-phishing-00,attack-G0140-phishing-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+cisa-aa20-099a,cisa-aa21-148a,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-S1153-malware-00,attack-S0313-malware-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-S0020-malware-00,attack-S0313-malware-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-S0366-ransomware-01,attack-S1150-ransomware-02,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
+attack-G0040-vulnerability_exploitation-00,attack-G0016-vulnerability_exploitation-00,none,0,"aucun IOC annoté commun, groupes ATT&CK différents"
