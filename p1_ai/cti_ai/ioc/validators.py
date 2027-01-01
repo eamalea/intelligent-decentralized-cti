@@ -71,6 +71,9 @@ IP_LOOKUP_SERVICES = {
     "checkip.amazonaws.com", "ifconfig.me", "ip-api.com", "checkip.dyndns.org", "wtfismyip.com",
     "ipapi.co", "api.myip.com", "myip.opendns.com",
 }
+# RFC 2606 / RFC 6761 names: absent from the Public Suffix List, but they are the correct way to
+# write fictitious indicators (e.g. "attack.example" in the specification). Kept and flagged.
+RESERVED_TLDS = {"example", "test", "invalid"}
 PUBLIC_DNS_RESOLVERS = {
     "8.8.8.8", "8.8.4.4", "1.1.1.1", "1.0.0.1", "9.9.9.9", "149.112.112.112", "208.67.222.222",
     "208.67.220.220", "4.2.2.1", "4.2.2.2", "64.6.64.6", "94.140.14.14",
@@ -148,9 +151,12 @@ def validate_domain(raw_domain: str) -> Validation:
                                                       "public_suffix": "onion", "subdomain": ".".join(labels[:-2])})
         return Validation(False, reason="malformed .onion address")
     sub, reg, suffix = split_domain(d)
+    flags: list[str] = []
+    if not suffix and labels[-1] in RESERVED_TLDS:
+        sub, reg, suffix = ".".join(labels[:-2]), labels[-2], labels[-1]
+        flags.append("reserved_tld")
     if not suffix or not reg:
         return Validation(False, reason="unknown public suffix")
-    flags: list[str] = []
     attrs = {}
     # canonical form: a leading "www." is not part of the indicator
     if sub == "www" or sub.startswith("www."):
@@ -198,7 +204,7 @@ def validate_url(refanged: str, schemeless: bool = False) -> Validation:
     for f in host_v.flags:
         if f in {"private_range", "documentation_range", "loopback", "common_benign_domain",
                  "shared_hosting_service", "reserved_range", "unspecified_address", "punycode",
-                 "government_domain"}:
+                 "government_domain", "reserved_tld"}:
             flags.append(f"host_{f}")
     attrs.update({k: v for k, v in host_v.attributes.items() if k in ("registered_domain", "ip_class")})
     canon_host = host_v.value if attrs["host_type"] == "ipv4" else host.lower().rstrip(".")

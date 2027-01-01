@@ -54,8 +54,10 @@ Request body = `cti_ai/schemas/analyze_request.schema.json`; response = `analysi
 | `predicted_category` | tag e.g. `cti-p1:category="ransomware"` |
 | `report_id`, `analysis_metadata.input_sha256` | event info / provenance attributes |
 
+Implemented in `backend/misp/mapping.py` (see `docs/ARCHITECTURE.md` at the repository root).
+
 ### For P3
 
 P1 does not hash reports for the blockchain. `analysis_metadata.input_sha256` is
 the SHA-256 of the *sanitised text P1 analysed*; the canonical representation
-to anchor on-chain is defined by P3/P4.
+to anchor on-chain is defined by P3/P4 (`backend/blockchain/canonical.py`).

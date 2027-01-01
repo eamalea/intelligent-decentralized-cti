@@ -120,3 +120,13 @@ def test_synthetic_gold_set_is_perfect(settings):
     docs = [json.loads(l) for l in path.read_text("utf-8").splitlines()]
     res = evaluate_ioc_extraction(docs)
     assert res["micro"]["f1"] == 1.0, res["errors_sample"]
+
+
+def test_reserved_example_domains_are_kept_and_flagged():
+    """RFC 2606 names (used by the project specification) are extracted, and flagged as fictitious."""
+    res = extract_iocs("A phishing campaign used attack.example and hxxps://login[.]attack[.]example/verify")
+    found = {(i.type, i.value): i for i in res.iocs}
+    dom = found[("domain", "attack.example")]
+    assert "reserved_tld" in dom.flags
+    assert found[("url", "https://login.attack.example/verify")].suspected_false_positive is False
+    assert not extract_iocs("see the file notes.unknowntld").iocs

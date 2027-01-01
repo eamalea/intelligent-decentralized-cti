@@ -43,6 +43,7 @@ PENALTIES = {
     "hash_label_mismatch": 0.25, "mixed_case_identifier": 0.25, "code_identifier": 0.45, "from_email": 0.10,
     "not_defanged_in_defanged_report": 0.30, "government_domain": 0.40, "host_government_domain": 0.35,
     "webmail_provider": 0.40, "public_ip_lookup_service": 0.35, "single_char_label": 0.35, "small_octets": 0.30,
+    "reserved_tld": 0.05,
 }
 # dotted programming identifiers whose last label happens to be a valid TLD
 CODE_IDENTIFIER = re.compile(
@@ -243,7 +244,7 @@ class IOCExtractor:
         )
 
     def _score(self, c: IOC) -> None:
-        """Transparent additive confidence model (see docs/IOC_ENGINE.md)."""
+        """Transparent additive confidence model (see docs/ARCHITECTURE.md, "IOC engine details")."""
         conf = BASE_CONFIDENCE[c.type]
         applied = []
         for f in c.flags:
